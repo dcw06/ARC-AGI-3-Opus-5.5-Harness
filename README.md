@@ -146,6 +146,8 @@ Useful starting points:
 - `reports/memory_fix_v1/bp35_rule_trace.json`: what the baseline's notes said about the fatal tiles of bp35
   level 2, reply by reply, between its first two game overs.
 - `reports/baseline_continue_v1/README.md`: how the baseline was run.
+- `reports/logic_test_v1/README.md`: tests made after the paper of a "fresh look" at levels that run long. No
+  version did better than the unchanged harness by the rule fixed before each test; it is not part of the harness.
 
 ## Running it
 

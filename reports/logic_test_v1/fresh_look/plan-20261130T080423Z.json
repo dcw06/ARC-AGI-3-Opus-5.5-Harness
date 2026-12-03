@@ -1,0 +1,280 @@
+{
+ "written": "2026-11-30T08:04:23Z",
+ "stamp": "20261130T080423Z",
+ "rule": "Sixteen positions, one run each with the fresh look and one without (the control), both from the same position with the same notes, both ended when the level is completed or after 100 more actions. Compared: the run with the fresh look and the control. Measure: whether the level was completed. Counted: the 14 positions the solve test counted; sc25 level 4 and sk48 level 4, the levels that test was designed from, are given apart. \"better\": the fresh look completes the level at 4 or more positions beyond those where only the other side does. \"worse\": the reverse. Anything else: \"no detectable difference\". Beside it, not part of the rule: the actions each side needed where both completed the level. One run a position on each side: a difference at a single position may be chance. All 16 positions were used to design the switch, so the reading is about these positions only. No run is played again because of its result; a run that stops early is continued from its own saved replies.",
+ "compared_with": "control",
+ "further_actions": 100,
+ "net_positions_for_a_reading": 4,
+ "arms": [
+  "fresh_look",
+  "control"
+ ],
+ "switch": {
+  "fresh_look_floor": 100,
+  "fresh_look_ratio": 1.5,
+  "fresh_look_seconds": 780,
+  "longest_list": 200,
+  "most_actions_shown": 300
+ },
+ "positions": [
+  {
+   "name": "ka59-L6-second",
+   "game": "ka59-38d34dbb",
+   "level": 6,
+   "run": "second",
+   "log": ".cache/claude_arc_runs/whole-ka59-20261127T200731Z-c1",
+   "frozen_after_action": 378,
+   "after_actions_on_level": 198,
+   "human_count": 132,
+   "designed_on": false,
+   "other_run": "completed it in 115",
+   "saved_run_itself": {
+    "completed": true,
+    "further_actions": 53
+   }
+  },
+  {
+   "name": "lf52-L6-scored",
+   "game": "lf52-271a04aa",
+   "level": 6,
+   "run": "scored",
+   "log": ".cache/claude_arc_runs/whole-lf52-20261121T235533Z",
+   "frozen_after_action": 465,
+   "after_actions_on_level": 222,
+   "human_count": 148,
+   "designed_on": false,
+   "other_run": "completed it in 156",
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 885
+   }
+  },
+  {
+   "name": "lf52-L9-second",
+   "game": "lf52-271a04aa",
+   "level": 9,
+   "run": "second",
+   "log": ".cache/claude_arc_runs/whole-lf52-20261128T053528Z-c3",
+   "frozen_after_action": 1038,
+   "after_actions_on_level": 246,
+   "human_count": 164,
+   "designed_on": false,
+   "other_run": "did not reach it",
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 269
+   }
+  },
+  {
+   "name": "ls20-L5-scored",
+   "game": "ls20-9607627b",
+   "level": 5,
+   "run": "scored",
+   "log": ".cache/claude_arc_runs/whole-ls20-20261121T235533Z-c1",
+   "frozen_after_action": 347,
+   "after_actions_on_level": 144,
+   "human_count": 96,
+   "designed_on": false,
+   "other_run": "completed it in 48",
+   "saved_run_itself": {
+    "completed": true,
+    "further_actions": 35
+   }
+  },
+  {
+   "name": "ls20-L7-scored",
+   "game": "ls20-9607627b",
+   "level": 7,
+   "run": "scored",
+   "log": ".cache/claude_arc_runs/whole-ls20-20261121T235533Z-c1",
+   "frozen_after_action": 795,
+   "after_actions_on_level": 279,
+   "human_count": 186,
+   "designed_on": false,
+   "other_run": "completed it in 262",
+   "saved_run_itself": null
+  },
+  {
+   "name": "sc25-L4-scored",
+   "game": "sc25-635fd71a",
+   "level": 4,
+   "run": "scored",
+   "log": ".cache/claude_arc_runs/whole-sc25-20261121T235533Z",
+   "frozen_after_action": 208,
+   "after_actions_on_level": 125,
+   "human_count": 83,
+   "designed_on": true,
+   "other_run": "did not reach it",
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 142
+   }
+  },
+  {
+   "name": "sc25-L1-second",
+   "game": "sc25-635fd71a",
+   "level": 1,
+   "run": "second",
+   "log": ".cache/claude_arc_runs/whole-sc25-20261128T150500Z",
+   "frozen_after_action": 100,
+   "after_actions_on_level": 100,
+   "human_count": 36,
+   "designed_on": false,
+   "other_run": "completed it in 51",
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 250
+   }
+  },
+  {
+   "name": "sk48-L4-second",
+   "game": "sk48-d8078629",
+   "level": 4,
+   "run": "second",
+   "log": ".cache/claude_arc_runs/whole-sk48-20261128T150500Z",
+   "frozen_after_action": 286,
+   "after_actions_on_level": 155,
+   "human_count": 103,
+   "designed_on": true,
+   "other_run": "completed it in 87",
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 814
+   }
+  },
+  {
+   "name": "sp80-L4-scored",
+   "game": "sp80-589a99af",
+   "level": 4,
+   "run": "scored",
+   "log": ".cache/claude_arc_runs/whole-sp80-20261122T071626Z-c3",
+   "frozen_after_action": 245,
+   "after_actions_on_level": 222,
+   "human_count": 148,
+   "designed_on": false,
+   "other_run": "completed it in 105",
+   "saved_run_itself": {
+    "completed": true,
+    "further_actions": 40
+   }
+  },
+  {
+   "name": "su15-L5-scored",
+   "game": "su15-1944f8ab",
+   "level": 5,
+   "run": "scored",
+   "log": ".cache/claude_arc_runs/whole-su15-20261122T071626Z",
+   "frozen_after_action": 172,
+   "after_actions_on_level": 100,
+   "human_count": 36,
+   "designed_on": false,
+   "other_run": "completed it in 59",
+   "saved_run_itself": {
+    "completed": true,
+    "further_actions": 26
+   }
+  },
+  {
+   "name": "tn36-L1-scored",
+   "game": "tn36-ef4dde99",
+   "level": 1,
+   "run": "scored",
+   "log": ".cache/claude_arc_runs/whole-tn36-20261121T235533Z",
+   "frozen_after_action": 100,
+   "after_actions_on_level": 100,
+   "human_count": 32,
+   "designed_on": false,
+   "other_run": "completed it in 34",
+   "saved_run_itself": {
+    "completed": true,
+    "further_actions": 22
+   }
+  },
+  {
+   "name": "tn36-L7-scored",
+   "game": "tn36-ef4dde99",
+   "level": 7,
+   "run": "scored",
+   "log": ".cache/claude_arc_runs/whole-tn36-20261121T235533Z",
+   "frozen_after_action": 340,
+   "after_actions_on_level": 100,
+   "human_count": 62,
+   "designed_on": false,
+   "other_run": "completed it in 62",
+   "saved_run_itself": null
+  },
+  {
+   "name": "tr87-L2-second",
+   "game": "tr87-cd924810",
+   "level": 2,
+   "run": "second",
+   "log": ".cache/claude_arc_runs/whole-tr87-20261128T150500Z-c3",
+   "frozen_after_action": 161,
+   "after_actions_on_level": 100,
+   "human_count": 58,
+   "designed_on": false,
+   "other_run": "completed it in 43",
+   "saved_run_itself": {
+    "completed": true,
+    "further_actions": 17
+   }
+  },
+  {
+   "name": "tr87-L3-second",
+   "game": "tr87-cd924810",
+   "level": 3,
+   "run": "second",
+   "log": ".cache/claude_arc_runs/whole-tr87-20261128T150500Z-c3",
+   "frozen_after_action": 278,
+   "after_actions_on_level": 100,
+   "human_count": 40,
+   "designed_on": false,
+   "other_run": "completed it in 43",
+   "saved_run_itself": {
+    "completed": true,
+    "further_actions": 80
+   }
+  },
+  {
+   "name": "wa30-L7-scored",
+   "game": "wa30-ee6fef47",
+   "level": 7,
+   "run": "scored",
+   "log": ".cache/claude_arc_runs/whole-wa30-20261122T173235Z-c1",
+   "frozen_after_action": 758,
+   "after_actions_on_level": 119,
+   "human_count": 79,
+   "designed_on": false,
+   "other_run": "completed it in 500",
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 802
+   }
+  },
+  {
+   "name": "wa30-L7-second",
+   "game": "wa30-ee6fef47",
+   "level": 7,
+   "run": "second",
+   "log": ".cache/claude_arc_runs/whole-wa30-20261128T150500Z-c1",
+   "frozen_after_action": 661,
+   "after_actions_on_level": 119,
+   "human_count": 79,
+   "designed_on": false,
+   "other_run": "completed it in 921",
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 381
+   }
+  }
+ ],
+ "code_sha256": {
+  "research/claude_arc_v1/policy.py": "5f469bcae72d83e0d1b7b4ed8b6f6f1806507ab14d3ab71da55a6dc20d22ef76",
+  "research/claude_arc_v1/things.py": "dd259f05072b8bd9907420300ec74c1003f90785bac5ad629cb2cc3542b62fac",
+  "research/claude_arc_v1/config.py": "3ff61bb01f6c175d10d4f0bd6ddcbff903f8e5f1672fe0248f5f89bfeef3e1da",
+  "research/claude_arc_v1/run.py": "29a5feedd0313bc0c26ad52e54ae2de4a0b4b9cc0c43bb88d97609ac18c7a70e",
+  "research/claude_arc_v1/backends.py": "7e0ce3c06593eafb8fb9f28dd9e024c875fef15700653721a3b87a0f9d17bc4b",
+  "research/action_waste_v1/local_game.py": "fa4e1eb606db2094f1b15bb5deb99a982384e8a0aad9f833b1916c1740afaace",
+  "research/logic_test_v1/fresh_look_runs.py": "4f2b4789c3c725e0390548d7db83e8347eb913bee0e1fb415ce2e5d883e7d159"
+ }
+}

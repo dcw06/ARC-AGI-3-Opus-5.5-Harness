@@ -1,0 +1,41 @@
+{
+ "written": "2026-11-30T20:08:59Z",
+ "stamp": "20261130T200859Z",
+ "set": "solved",
+ "rule": "Eight positions: those where the run with the first fresh look completed the level within 100 actions (stamp 20261130T080423Z); the unchanged harness completed it at six of them. One run each with the fresh look in cycles, from the same position with the same notes, ended when the level is completed or after 100 more actions. Measure: whether the level was completed. \"worse\": the cycles complete the level at 4 or more positions fewer than the first fresh look did, that is at 4 or fewer of the eight. Anything else: \"no detectable difference\"; \"better\" cannot occur against 8 of 8. Beside it, not part of the rule: the same count against the unchanged harness, and the actions each side needed at the positions both completed. These eight positions were not used to write the cycles, which were written from the other eight, so this is a check of what the change costs where the first fresh look already worked. All sixteen were used to design the first fresh look, and every one is a level that was already running long, so this says nothing about levels the harness completes without trouble. One run a position: a single level may be chance. No run is played again because of its result; a run that stops early is continued from its own saved replies.",
+ "compared_with": "the first runs from the same positions, stamp 20261130T080423Z",
+ "further_actions": 100,
+ "positions_for_a_reading": 4,
+ "arms": [
+  "cycles"
+ ],
+ "positions": [
+  "ka59-L6-second",
+  "ls20-L5-scored",
+  "sp80-L4-scored",
+  "su15-L5-scored",
+  "tn36-L1-scored",
+  "tn36-L7-scored",
+  "tr87-L2-second",
+  "tr87-L3-second"
+ ],
+ "switch": {
+  "fresh_look_floor": 100,
+  "fresh_look_ratio": 1.5,
+  "fresh_look_cycles": true,
+  "fresh_look_seconds": 780,
+  "longest_list": 40,
+  "unchanged_actions_that_end_a_list": 3,
+  "most_actions_shown": 300
+ },
+ "code_sha256": {
+  "research/claude_arc_v1/policy.py": "9777bc81b38e6923eda741112c04ff1087cc272e300e7253f3ee29e46e38779d",
+  "research/claude_arc_v1/things.py": "dd259f05072b8bd9907420300ec74c1003f90785bac5ad629cb2cc3542b62fac",
+  "research/claude_arc_v1/config.py": "08720250d66ed08654e216188e6a7ce347ad206bcc8cfefba463631982abcb82",
+  "research/claude_arc_v1/run.py": "cfa04c7fb255af13f7fb2382729f05bb366101607fb4d88eca6da3fb8d01d202",
+  "research/claude_arc_v1/backends.py": "5037367d70233eae0422dcea399bf3c5760f03ae2bb85a53cfe4a77ab2d86310",
+  "research/action_waste_v1/local_game.py": "fa4e1eb606db2094f1b15bb5deb99a982384e8a0aad9f833b1916c1740afaace",
+  "research/logic_test_v1/fresh_look_runs.py": "4f2b4789c3c725e0390548d7db83e8347eb913bee0e1fb415ce2e5d883e7d159",
+  "research/logic_test_v1/cycle_runs.py": "659f0cfd5b54e64c439ecd1b7ad547759df281a82b984dd920387bada721e9f0"
+ }
+}

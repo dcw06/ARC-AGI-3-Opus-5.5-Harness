@@ -1,0 +1,654 @@
+{
+ "stamp": "20261130T185933Z",
+ "rule": "Eight positions: those where neither the first fresh look nor the unchanged harness completed the level in 100 actions (one run each, stamp 20261130T080423Z). One run each with the fresh look in cycles, from the same position with the same notes, ended when the level is completed or after 100 more actions. Measure: whether the level was completed. Both earlier sides completed 0 of 8. \"better\": the cycles complete the level at 4 or more of the eight positions. Anything else: \"no detectable difference\". All eight positions are the ones the change was written from, on the user's reading of the first runs, so the reading says only whether the change does what it was built for at these positions. It cannot show that the change helps elsewhere, and the eight positions the first fresh look solved are not played with it. One run a position: a single level may be chance. No run is played again because of its result; a run that stops early is continued from its own saved replies.",
+ "further": 100,
+ "runs": [
+  {
+   "position": "lf52-L6-scored",
+   "designed_on_for_the_solve_test": false,
+   "cycles": {
+    "run": "fresh-lf52-L6-scored-cycles-20261130T185933Z",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 565,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 9,
+    "tokens_of_normal_turns": 201955,
+    "thinking_tokens_of_normal_turns": 4060,
+    "looks": [
+     {
+      "at_action": 465,
+      "passed_over": "TransportFailure: Claude Code reported an error: API Error: Opus 5.5's safeguards flagged this message (https://www.anthropic.com/legal/aup). This sometimes happens with safe, no"
+     },
+     {
+      "at_action": 473,
+      "listed": 27,
+      "seconds": 87,
+      "thinking_tokens": 6616,
+      "sent": 27,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 500,
+      "listed": 4,
+      "seconds": 52,
+      "thinking_tokens": 3451,
+      "sent": 4,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 504,
+      "listed": 4,
+      "seconds": 121,
+      "thinking_tokens": 10053,
+      "sent": 5,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 509,
+      "listed": 23,
+      "seconds": 89,
+      "thinking_tokens": 6270,
+      "sent": 24,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 533,
+      "listed": 31,
+      "seconds": 69,
+      "thinking_tokens": 5175,
+      "sent": 32,
+      "ended": "every action of the list was sent"
+     }
+    ],
+    "parts": 1
+   },
+   "first_fresh_look": {
+    "completed": false,
+    "further_actions": 100
+   },
+   "control": {
+    "completed": false,
+    "further_actions": 100
+   },
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 885
+   }
+  },
+  {
+   "position": "lf52-L9-second",
+   "designed_on_for_the_solve_test": false,
+   "cycles": {
+    "run": "fresh-lf52-L9-second-cycles-20261130T185933Z",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 1138,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 24,
+    "tokens_of_normal_turns": 604368,
+    "thinking_tokens_of_normal_turns": 59139,
+    "looks": [
+     {
+      "at_action": 1038,
+      "listed": 12,
+      "seconds": 133,
+      "thinking_tokens": 11738,
+      "sent": 12,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 1050,
+      "passed_over": "TransportFailure: Claude Code reported an error: API Error: Opus 5.5's safeguards flagged this message (https://www.anthropic.com/legal/aup). This sometimes happens with safe, no"
+     },
+     {
+      "at_action": 1058,
+      "listed": 6,
+      "seconds": 107,
+      "thinking_tokens": 9040,
+      "sent": 7,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 1065,
+      "passed_over": "TransportFailure: Claude Code reported an error: API Error: Opus 5.5's safeguards flagged this message (https://www.anthropic.com/legal/aup). This sometimes happens with safe, no"
+     },
+     {
+      "at_action": 1073,
+      "passed_over": "TransportFailure: Claude Code reported an error: API Error: Opus 5.5's safeguards flagged this message (https://www.anthropic.com/legal/aup). This sometimes happens with safe, no"
+     },
+     {
+      "at_action": 1081,
+      "listed": 27,
+      "seconds": 104,
+      "thinking_tokens": 8745,
+      "sent": 27,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 1108,
+      "listed": 7,
+      "seconds": 79,
+      "thinking_tokens": 6337,
+      "sent": 4,
+      "ended": "3 of its actions in a row left the board as it was"
+     },
+     {
+      "at_action": 1112,
+      "listed": 4,
+      "seconds": 127,
+      "thinking_tokens": 10831,
+      "sent": 4,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 1116,
+      "listed": 3,
+      "seconds": 74,
+      "thinking_tokens": 5528,
+      "sent": 3,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 1119,
+      "listed": 5,
+      "seconds": 165,
+      "thinking_tokens": 14231,
+      "sent": 5,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 1124,
+      "listed": 4,
+      "seconds": 66,
+      "thinking_tokens": 5333,
+      "sent": 4,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 1128,
+      "listed": 4,
+      "seconds": 199,
+      "thinking_tokens": 18256,
+      "sent": 4,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 1132,
+      "listed": 5,
+      "seconds": 101,
+      "thinking_tokens": 7985,
+      "sent": 5,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 1137,
+      "listed": 3,
+      "seconds": 81,
+      "thinking_tokens": 6370,
+      "sent": 1
+     }
+    ],
+    "parts": 1
+   },
+   "first_fresh_look": {
+    "completed": false,
+    "further_actions": 100
+   },
+   "control": {
+    "completed": false,
+    "further_actions": 100
+   },
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 269
+   }
+  },
+  {
+   "position": "ls20-L7-scored",
+   "designed_on_for_the_solve_test": false,
+   "cycles": {
+    "run": "fresh-ls20-L7-scored-cycles-20261130T185933Z",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 895,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 0,
+    "tokens_of_normal_turns": 0,
+    "thinking_tokens_of_normal_turns": 0,
+    "looks": [
+     {
+      "at_action": 795,
+      "listed": 5,
+      "seconds": 119,
+      "thinking_tokens": 10176,
+      "sent": 5,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 800,
+      "listed": 5,
+      "seconds": 99,
+      "thinking_tokens": 8212,
+      "sent": 5,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 805,
+      "listed": 4,
+      "seconds": 46,
+      "thinking_tokens": 3650,
+      "sent": 4,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 809,
+      "listed": 36,
+      "seconds": 118,
+      "thinking_tokens": 9631,
+      "sent": 37,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 846,
+      "listed": 5,
+      "seconds": 75,
+      "thinking_tokens": 6055,
+      "sent": 5,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 851,
+      "listed": 7,
+      "seconds": 101,
+      "thinking_tokens": 8391,
+      "sent": 7,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 858,
+      "listed": 40,
+      "seconds": 81,
+      "thinking_tokens": 5999,
+      "sent": 37
+     }
+    ],
+    "parts": 1
+   },
+   "first_fresh_look": {
+    "completed": false,
+    "further_actions": 100
+   },
+   "control": {
+    "completed": false,
+    "further_actions": 100
+   },
+   "saved_run_itself": null
+  },
+  {
+   "position": "sc25-L4-scored",
+   "designed_on_for_the_solve_test": true,
+   "cycles": {
+    "run": "fresh-sc25-L4-scored-cycles-20261130T185933Z",
+    "state": "done",
+    "completed": true,
+    "further_actions": 50,
+    "actions_in_all": 258,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 0,
+    "tokens_of_normal_turns": 0,
+    "thinking_tokens_of_normal_turns": 0,
+    "looks": [
+     {
+      "at_action": 208,
+      "listed": 23,
+      "seconds": 92,
+      "thinking_tokens": 7993,
+      "sent": 24,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 232,
+      "listed": 25,
+      "seconds": 97,
+      "thinking_tokens": 8059,
+      "sent": 26,
+      "ended": "the level was completed"
+     }
+    ],
+    "parts": 1
+   },
+   "first_fresh_look": {
+    "completed": false,
+    "further_actions": 100
+   },
+   "control": {
+    "completed": false,
+    "further_actions": 100
+   },
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 142
+   }
+  },
+  {
+   "position": "sc25-L1-second",
+   "designed_on_for_the_solve_test": false,
+   "cycles": {
+    "run": "fresh-sc25-L1-second-cycles-20261130T185933Z",
+    "state": "done",
+    "completed": true,
+    "further_actions": 19,
+    "actions_in_all": 119,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 0,
+    "tokens_of_normal_turns": 0,
+    "thinking_tokens_of_normal_turns": 0,
+    "looks": [
+     {
+      "at_action": 100,
+      "listed": 10,
+      "seconds": 63,
+      "thinking_tokens": 5062,
+      "sent": 11,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 111,
+      "listed": 11,
+      "seconds": 51,
+      "thinking_tokens": 4015,
+      "sent": 8,
+      "ended": "the level was completed"
+     }
+    ],
+    "parts": 1
+   },
+   "first_fresh_look": {
+    "completed": false,
+    "further_actions": 100
+   },
+   "control": {
+    "completed": false,
+    "further_actions": 100
+   },
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 250
+   }
+  },
+  {
+   "position": "sk48-L4-second",
+   "designed_on_for_the_solve_test": true,
+   "cycles": {
+    "run": "fresh-sk48-L4-second-cycles-20261130T185933Z",
+    "state": "done",
+    "completed": true,
+    "further_actions": 80,
+    "actions_in_all": 366,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 49,
+    "tokens_of_normal_turns": 1039302,
+    "thinking_tokens_of_normal_turns": 191970,
+    "looks": [
+     {
+      "at_action": 286,
+      "passed_over": "TransportFailure: Claude Code reported an error: API Error: Opus 5.5's safeguards flagged this message (https://www.anthropic.com/legal/aup). This sometimes happens with safe, no"
+     },
+     {
+      "at_action": 294,
+      "listed": 10,
+      "seconds": 108,
+      "thinking_tokens": 9588,
+      "sent": 11,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 305,
+      "listed": 4,
+      "seconds": 181,
+      "thinking_tokens": 16525,
+      "sent": 4,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 309,
+      "passed_over": "TransportFailure: Claude Code reported an error: API Error: Opus 5.5's safeguards flagged this message (https://www.anthropic.com/legal/aup). This sometimes happens with safe, no"
+     },
+     {
+      "at_action": 317,
+      "listed": 5,
+      "seconds": 125,
+      "thinking_tokens": 10724,
+      "sent": 3,
+      "ended": "3 of its actions in a row left the board as it was"
+     },
+     {
+      "at_action": 320,
+      "passed_over": "TransportFailure: Claude Code reported an error: API Error: Opus 5.5's safeguards flagged this message (https://www.anthropic.com/legal/aup). This sometimes happens with safe, no"
+     },
+     {
+      "at_action": 328,
+      "listed": 4,
+      "seconds": 106,
+      "thinking_tokens": 9485,
+      "sent": 4,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 332,
+      "passed_over": "TransportFailure: Claude Code reported an error: API Error: Opus 5.5's safeguards flagged this message (https://www.anthropic.com/legal/aup). This sometimes happens with safe, no"
+     },
+     {
+      "at_action": 340,
+      "listed": 5,
+      "seconds": 107,
+      "thinking_tokens": 9190,
+      "sent": 5,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 345,
+      "listed": 4,
+      "seconds": 94,
+      "thinking_tokens": 7995,
+      "sent": 4,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 349,
+      "passed_over": "TransportFailure: Claude Code reported an error: API Error: Opus 5.5's safeguards flagged this message (https://www.anthropic.com/legal/aup). This sometimes happens with safe, no"
+     },
+     {
+      "at_action": 357,
+      "passed_over": "TransportFailure: Claude Code reported an error: API Error: Opus 5.5's safeguards flagged this message (https://www.anthropic.com/legal/aup). This sometimes happens with safe, no"
+     },
+     {
+      "at_action": 365,
+      "listed": 7,
+      "seconds": 48,
+      "thinking_tokens": 3769,
+      "sent": 1,
+      "ended": "the level was completed"
+     }
+    ],
+    "parts": 1
+   },
+   "first_fresh_look": {
+    "completed": false,
+    "further_actions": 100
+   },
+   "control": {
+    "completed": false,
+    "further_actions": 100
+   },
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 814
+   }
+  },
+  {
+   "position": "wa30-L7-scored",
+   "designed_on_for_the_solve_test": false,
+   "cycles": {
+    "run": "fresh-wa30-L7-scored-cycles-20261130T185933Z",
+    "state": "done",
+    "completed": true,
+    "further_actions": 100,
+    "actions_in_all": 858,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 0,
+    "tokens_of_normal_turns": 0,
+    "thinking_tokens_of_normal_turns": 0,
+    "looks": [
+     {
+      "at_action": 758,
+      "listed": 7,
+      "seconds": 98,
+      "thinking_tokens": 8669,
+      "sent": 6,
+      "ended": "a GAME_OVER"
+     },
+     {
+      "at_action": 765,
+      "listed": 7,
+      "seconds": 197,
+      "thinking_tokens": 17646,
+      "sent": 7,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 772,
+      "listed": 18,
+      "seconds": 217,
+      "thinking_tokens": 19358,
+      "sent": 18,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 790,
+      "listed": 22,
+      "seconds": 191,
+      "thinking_tokens": 16508,
+      "sent": 22,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 812,
+      "listed": 15,
+      "seconds": 170,
+      "thinking_tokens": 14084,
+      "sent": 15,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 827,
+      "listed": 31,
+      "seconds": 57,
+      "thinking_tokens": 4157,
+      "sent": 31,
+      "ended": "the level was completed"
+     }
+    ],
+    "parts": 1
+   },
+   "first_fresh_look": {
+    "completed": false,
+    "further_actions": 100
+   },
+   "control": {
+    "completed": false,
+    "further_actions": 100
+   },
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 802
+   }
+  },
+  {
+   "position": "wa30-L7-second",
+   "designed_on_for_the_solve_test": false,
+   "cycles": {
+    "run": "fresh-wa30-L7-second-cycles-20261130T185933Z",
+    "state": "done",
+    "completed": true,
+    "further_actions": 100,
+    "actions_in_all": 761,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 0,
+    "tokens_of_normal_turns": 0,
+    "thinking_tokens_of_normal_turns": 0,
+    "looks": [
+     {
+      "at_action": 661,
+      "listed": 9,
+      "seconds": 233,
+      "thinking_tokens": 20952,
+      "sent": 10,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 671,
+      "listed": 39,
+      "seconds": 75,
+      "thinking_tokens": 5435,
+      "sent": 40,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 711,
+      "listed": 21,
+      "seconds": 335,
+      "thinking_tokens": 29083,
+      "sent": 21,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 732,
+      "listed": 9,
+      "seconds": 253,
+      "thinking_tokens": 22190,
+      "sent": 9,
+      "ended": "every action of the list was sent"
+     },
+     {
+      "at_action": 741,
+      "listed": 21,
+      "seconds": 59,
+      "thinking_tokens": 4556,
+      "sent": 20,
+      "ended": "the level was completed"
+     }
+    ],
+    "parts": 1
+   },
+   "first_fresh_look": {
+    "completed": false,
+    "further_actions": 100
+   },
+   "control": {
+    "completed": false,
+    "further_actions": 100
+   },
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 381
+   }
+  }
+ ],
+ "not_ended": [],
+ "result": {
+  "positions": 8,
+  "completed": {
+   "cycles": 5,
+   "first_fresh_look": 0,
+   "control": 0
+  },
+  "looks_made": 45,
+  "looks_passed_over": 10,
+  "reading": "better"
+ }
+}

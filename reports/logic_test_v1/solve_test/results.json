@@ -1,0 +1,2134 @@
+{
+ "trials": [
+  {
+   "position": "ka59-L6-second",
+   "input": "as_now",
+   "repeat": 0,
+   "solved": true,
+   "actions_used": 53,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 53,
+   "thinking_tokens": 13060,
+   "seconds": 150.5
+  },
+  {
+   "position": "ka59-L6-second",
+   "input": "as_now",
+   "repeat": 1,
+   "solved": true,
+   "actions_used": 53,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 53,
+   "thinking_tokens": 8770,
+   "seconds": 100.9
+  },
+  {
+   "position": "ka59-L6-second",
+   "input": "as_now",
+   "repeat": 2,
+   "solved": true,
+   "actions_used": 53,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 53,
+   "thinking_tokens": 8717,
+   "seconds": 109.1
+  },
+  {
+   "position": "ka59-L6-second",
+   "input": "whole_level",
+   "repeat": 0,
+   "solved": true,
+   "actions_used": 53,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 53,
+   "thinking_tokens": 16085,
+   "seconds": 200.3
+  },
+  {
+   "position": "ka59-L6-second",
+   "input": "whole_level",
+   "repeat": 1,
+   "solved": true,
+   "actions_used": 53,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 53,
+   "thinking_tokens": 12457,
+   "seconds": 156.3
+  },
+  {
+   "position": "ka59-L6-second",
+   "input": "whole_level",
+   "repeat": 2,
+   "solved": true,
+   "actions_used": 64,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 64,
+   "thinking_tokens": 46937,
+   "seconds": 562.5
+  },
+  {
+   "position": "ka59-L6-second",
+   "input": "whole_level_max",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "ka59-L6-second",
+   "input": "whole_level_max",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "ka59-L6-second",
+   "input": "whole_level_max",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "ka59-L6-second",
+   "input": "whole_level_no_notes",
+   "repeat": 0,
+   "solved": true,
+   "actions_used": 52,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 54,
+   "thinking_tokens": 24548,
+   "seconds": 270.6
+  },
+  {
+   "position": "ka59-L6-second",
+   "input": "whole_level_no_notes",
+   "repeat": 1,
+   "solved": true,
+   "actions_used": 52,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 52,
+   "thinking_tokens": 16497,
+   "seconds": 192.1
+  },
+  {
+   "position": "ka59-L6-second",
+   "input": "whole_level_no_notes",
+   "repeat": 2,
+   "solved": true,
+   "actions_used": 70,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 70,
+   "thinking_tokens": 27716,
+   "seconds": 323.4
+  },
+  {
+   "position": "lf52-L6-scored",
+   "input": "as_now",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 21,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 21,
+   "thinking_tokens": 4679,
+   "seconds": 60.0
+  },
+  {
+   "position": "lf52-L6-scored",
+   "input": "as_now",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 21,
+   "game_overs": 0,
+   "changed_nothing": 1,
+   "listed": 21,
+   "thinking_tokens": 9997,
+   "seconds": 120.7
+  },
+  {
+   "position": "lf52-L6-scored",
+   "input": "as_now",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 21,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 21,
+   "thinking_tokens": 4006,
+   "seconds": 51.2
+  },
+  {
+   "position": "lf52-L6-scored",
+   "input": "whole_level",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 26,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 26,
+   "thinking_tokens": 28358,
+   "seconds": 332.6
+  },
+  {
+   "position": "lf52-L6-scored",
+   "input": "whole_level",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 17,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 17,
+   "thinking_tokens": 9576,
+   "seconds": 120.5
+  },
+  {
+   "position": "lf52-L6-scored",
+   "input": "whole_level",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 17,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 17,
+   "thinking_tokens": 18238,
+   "seconds": 216.6
+  },
+  {
+   "position": "lf52-L6-scored",
+   "input": "whole_level_max",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "lf52-L6-scored",
+   "input": "whole_level_max",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "lf52-L6-scored",
+   "input": "whole_level_max",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "lf52-L6-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 38,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 38,
+   "thinking_tokens": 14041,
+   "seconds": 181.9
+  },
+  {
+   "position": "lf52-L6-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 38,
+   "game_overs": 0,
+   "changed_nothing": 2,
+   "listed": 38,
+   "thinking_tokens": 13603,
+   "seconds": 191.7
+  },
+  {
+   "position": "lf52-L6-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 38,
+   "game_overs": 0,
+   "changed_nothing": 2,
+   "listed": 38,
+   "thinking_tokens": 24297,
+   "seconds": 312.4
+  },
+  {
+   "position": "lf52-L9-second",
+   "input": "as_now",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 10,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 10,
+   "thinking_tokens": 10514,
+   "seconds": 130.9
+  },
+  {
+   "position": "lf52-L9-second",
+   "input": "as_now",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 10,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 10,
+   "thinking_tokens": 6509,
+   "seconds": 84.3
+  },
+  {
+   "position": "lf52-L9-second",
+   "input": "as_now",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 4,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 4,
+   "thinking_tokens": 8135,
+   "seconds": 99.9
+  },
+  {
+   "position": "lf52-L9-second",
+   "input": "whole_level",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 31,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 31,
+   "thinking_tokens": 26354,
+   "seconds": 333.9
+  },
+  {
+   "position": "lf52-L9-second",
+   "input": "whole_level",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 9,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 9,
+   "thinking_tokens": 26135,
+   "seconds": 288.9
+  },
+  {
+   "position": "lf52-L9-second",
+   "input": "whole_level",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 12,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 12,
+   "thinking_tokens": 20288,
+   "seconds": 227.5
+  },
+  {
+   "position": "lf52-L9-second",
+   "input": "whole_level_max",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "lf52-L9-second",
+   "input": "whole_level_max",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "lf52-L9-second",
+   "input": "whole_level_max",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "lf52-L9-second",
+   "input": "whole_level_no_notes",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 12,
+   "game_overs": 0,
+   "changed_nothing": 3,
+   "listed": 12,
+   "thinking_tokens": 10604,
+   "seconds": 136.3
+  },
+  {
+   "position": "lf52-L9-second",
+   "input": "whole_level_no_notes",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 36,
+   "game_overs": 0,
+   "changed_nothing": 13,
+   "listed": 36,
+   "thinking_tokens": 13719,
+   "seconds": 183.8
+  },
+  {
+   "position": "lf52-L9-second",
+   "input": "whole_level_no_notes",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 7,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 7,
+   "thinking_tokens": 11957,
+   "seconds": 154.0
+  },
+  {
+   "position": "ls20-L5-scored",
+   "input": "as_now",
+   "repeat": 0,
+   "solved": true,
+   "actions_used": 33,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 33,
+   "thinking_tokens": 13491,
+   "seconds": 140.5
+  },
+  {
+   "position": "ls20-L5-scored",
+   "input": "as_now",
+   "repeat": 1,
+   "solved": true,
+   "actions_used": 31,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 32,
+   "thinking_tokens": 13086,
+   "seconds": 139.2
+  },
+  {
+   "position": "ls20-L5-scored",
+   "input": "as_now",
+   "repeat": 2,
+   "solved": true,
+   "actions_used": 31,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 32,
+   "thinking_tokens": 16898,
+   "seconds": 171.6
+  },
+  {
+   "position": "ls20-L5-scored",
+   "input": "whole_level",
+   "repeat": 0,
+   "solved": true,
+   "actions_used": 33,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 35,
+   "thinking_tokens": 9391,
+   "seconds": 110.7
+  },
+  {
+   "position": "ls20-L5-scored",
+   "input": "whole_level",
+   "repeat": 1,
+   "solved": true,
+   "actions_used": 33,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 33,
+   "thinking_tokens": 12836,
+   "seconds": 142.4
+  },
+  {
+   "position": "ls20-L5-scored",
+   "input": "whole_level",
+   "repeat": 2,
+   "solved": true,
+   "actions_used": 33,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 33,
+   "thinking_tokens": 13445,
+   "seconds": 146.6
+  },
+  {
+   "position": "ls20-L5-scored",
+   "input": "whole_level_max",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "ls20-L5-scored",
+   "input": "whole_level_max",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "ls20-L5-scored",
+   "input": "whole_level_max",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "ls20-L5-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 0,
+   "solved": true,
+   "actions_used": 33,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 33,
+   "thinking_tokens": 17142,
+   "seconds": 194.0
+  },
+  {
+   "position": "ls20-L5-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 1,
+   "solved": true,
+   "actions_used": 37,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 37,
+   "thinking_tokens": 21755,
+   "seconds": 228.4
+  },
+  {
+   "position": "ls20-L5-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 2,
+   "solved": true,
+   "actions_used": 33,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 33,
+   "thinking_tokens": 19045,
+   "seconds": 214.0
+  },
+  {
+   "position": "ls20-L7-scored",
+   "input": "as_now",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 4,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 4,
+   "thinking_tokens": 3215,
+   "seconds": 44.5
+  },
+  {
+   "position": "ls20-L7-scored",
+   "input": "as_now",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 4,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 4,
+   "thinking_tokens": 3934,
+   "seconds": 52.2
+  },
+  {
+   "position": "ls20-L7-scored",
+   "input": "as_now",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 4,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 4,
+   "thinking_tokens": 4399,
+   "seconds": 59.5
+  },
+  {
+   "position": "ls20-L7-scored",
+   "input": "whole_level",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 12,
+   "game_overs": 0,
+   "changed_nothing": 1,
+   "listed": 12,
+   "thinking_tokens": 25070,
+   "seconds": 262.3
+  },
+  {
+   "position": "ls20-L7-scored",
+   "input": "whole_level",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 10,
+   "game_overs": 0,
+   "changed_nothing": 1,
+   "listed": 10,
+   "thinking_tokens": 38311,
+   "seconds": 401.6
+  },
+  {
+   "position": "ls20-L7-scored",
+   "input": "whole_level",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 20,
+   "game_overs": 0,
+   "changed_nothing": 1,
+   "listed": 20,
+   "thinking_tokens": 23847,
+   "seconds": 262.6
+  },
+  {
+   "position": "ls20-L7-scored",
+   "input": "whole_level_max",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "ls20-L7-scored",
+   "input": "whole_level_max",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "ls20-L7-scored",
+   "input": "whole_level_max",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "ls20-L7-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 18,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 18,
+   "thinking_tokens": 43434,
+   "seconds": 469.1
+  },
+  {
+   "position": "ls20-L7-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 14,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 14,
+   "thinking_tokens": 20516,
+   "seconds": 236.8
+  },
+  {
+   "position": "ls20-L7-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 13,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 13,
+   "thinking_tokens": 39626,
+   "seconds": 427.2
+  },
+  {
+   "position": "sc25-L4-scored",
+   "input": "as_now",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 11,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 11,
+   "thinking_tokens": 2643,
+   "seconds": 37.6
+  },
+  {
+   "position": "sc25-L4-scored",
+   "input": "as_now",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 11,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 11,
+   "thinking_tokens": 2549,
+   "seconds": 33.3
+  },
+  {
+   "position": "sc25-L4-scored",
+   "input": "as_now",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 17,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 17,
+   "thinking_tokens": 3761,
+   "seconds": 49.6
+  },
+  {
+   "position": "sc25-L4-scored",
+   "input": "whole_level",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 46,
+   "game_overs": 0,
+   "changed_nothing": 1,
+   "listed": 46,
+   "thinking_tokens": 26544,
+   "seconds": 306.9
+  },
+  {
+   "position": "sc25-L4-scored",
+   "input": "whole_level",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 51,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 51,
+   "thinking_tokens": 29186,
+   "seconds": 328.4
+  },
+  {
+   "position": "sc25-L4-scored",
+   "input": "whole_level",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 9,
+   "game_overs": 0,
+   "changed_nothing": 1,
+   "listed": 9,
+   "thinking_tokens": 17045,
+   "seconds": 187.3
+  },
+  {
+   "position": "sc25-L4-scored",
+   "input": "whole_level_max",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "sc25-L4-scored",
+   "input": "whole_level_max",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "sc25-L4-scored",
+   "input": "whole_level_max",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "sc25-L4-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 0,
+   "solved": true,
+   "actions_used": 19,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 20,
+   "thinking_tokens": 15877,
+   "seconds": 182.7
+  },
+  {
+   "position": "sc25-L4-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 1,
+   "solved": true,
+   "actions_used": 28,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 51,
+   "thinking_tokens": 18045,
+   "seconds": 207.7
+  },
+  {
+   "position": "sc25-L4-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 2,
+   "solved": true,
+   "actions_used": 36,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 38,
+   "thinking_tokens": 12018,
+   "seconds": 144.7
+  },
+  {
+   "position": "sc25-L1-second",
+   "input": "as_now",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 130,
+   "game_overs": 3,
+   "changed_nothing": 13,
+   "listed": 127,
+   "thinking_tokens": 12508,
+   "seconds": 158.9
+  },
+  {
+   "position": "sc25-L1-second",
+   "input": "as_now",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 26,
+   "game_overs": 1,
+   "changed_nothing": 3,
+   "listed": 25,
+   "thinking_tokens": 5251,
+   "seconds": 69.0
+  },
+  {
+   "position": "sc25-L1-second",
+   "input": "as_now",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 159,
+   "game_overs": 3,
+   "changed_nothing": 13,
+   "listed": 156,
+   "thinking_tokens": 6664,
+   "seconds": 101.7
+  },
+  {
+   "position": "sc25-L1-second",
+   "input": "whole_level",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 81,
+   "game_overs": 0,
+   "changed_nothing": 13,
+   "listed": 81,
+   "thinking_tokens": 18816,
+   "seconds": 223.0
+  },
+  {
+   "position": "sc25-L1-second",
+   "input": "whole_level",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 66,
+   "game_overs": 0,
+   "changed_nothing": 13,
+   "listed": 66,
+   "thinking_tokens": 22193,
+   "seconds": 251.0
+  },
+  {
+   "position": "sc25-L1-second",
+   "input": "whole_level",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 191,
+   "game_overs": 4,
+   "changed_nothing": 63,
+   "listed": 187,
+   "thinking_tokens": 12740,
+   "seconds": 165.3
+  },
+  {
+   "position": "sc25-L1-second",
+   "input": "whole_level_max",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "sc25-L1-second",
+   "input": "whole_level_max",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "sc25-L1-second",
+   "input": "whole_level_max",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "sc25-L1-second",
+   "input": "whole_level_no_notes",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 77,
+   "game_overs": 1,
+   "changed_nothing": 4,
+   "listed": 77,
+   "thinking_tokens": 22048,
+   "seconds": 249.3
+  },
+  {
+   "position": "sc25-L1-second",
+   "input": "whole_level_no_notes",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 36,
+   "game_overs": 0,
+   "changed_nothing": 11,
+   "listed": 36,
+   "thinking_tokens": 16073,
+   "seconds": 181.3
+  },
+  {
+   "position": "sc25-L1-second",
+   "input": "whole_level_no_notes",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 45,
+   "game_overs": 0,
+   "changed_nothing": 13,
+   "listed": 45,
+   "thinking_tokens": 21129,
+   "seconds": 256.8
+  },
+  {
+   "position": "sk48-L4-second",
+   "input": "as_now",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 3,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 3,
+   "thinking_tokens": 10393,
+   "seconds": 116.2
+  },
+  {
+   "position": "sk48-L4-second",
+   "input": "as_now",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 4,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 4,
+   "thinking_tokens": 5248,
+   "seconds": 62.1
+  },
+  {
+   "position": "sk48-L4-second",
+   "input": "as_now",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 8,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 8,
+   "thinking_tokens": 8479,
+   "seconds": 91.0
+  },
+  {
+   "position": "sk48-L4-second",
+   "input": "whole_level",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "sk48-L4-second",
+   "input": "whole_level",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "sk48-L4-second",
+   "input": "whole_level",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 35,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 35,
+   "thinking_tokens": 19849,
+   "seconds": 211.5
+  },
+  {
+   "position": "sk48-L4-second",
+   "input": "whole_level_max",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "sk48-L4-second",
+   "input": "whole_level_max",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "sk48-L4-second",
+   "input": "whole_level_max",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "sk48-L4-second",
+   "input": "whole_level_no_notes",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 14,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 14,
+   "thinking_tokens": 21289,
+   "seconds": 240.3
+  },
+  {
+   "position": "sk48-L4-second",
+   "input": "whole_level_no_notes",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "sk48-L4-second",
+   "input": "whole_level_no_notes",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 10,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 10,
+   "thinking_tokens": 63480,
+   "seconds": 690.7
+  },
+  {
+   "position": "sp80-L4-scored",
+   "input": "as_now",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 35,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 35,
+   "thinking_tokens": 2210,
+   "seconds": 40.7
+  },
+  {
+   "position": "sp80-L4-scored",
+   "input": "as_now",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 35,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 35,
+   "thinking_tokens": 2729,
+   "seconds": 36.1
+  },
+  {
+   "position": "sp80-L4-scored",
+   "input": "as_now",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 35,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 35,
+   "thinking_tokens": 4237,
+   "seconds": 50.6
+  },
+  {
+   "position": "sp80-L4-scored",
+   "input": "whole_level",
+   "repeat": 0,
+   "solved": true,
+   "actions_used": 43,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 43,
+   "thinking_tokens": 8273,
+   "seconds": 101.7
+  },
+  {
+   "position": "sp80-L4-scored",
+   "input": "whole_level",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 38,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 38,
+   "thinking_tokens": 5151,
+   "seconds": 71.7
+  },
+  {
+   "position": "sp80-L4-scored",
+   "input": "whole_level",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 35,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 35,
+   "thinking_tokens": 5800,
+   "seconds": 76.2
+  },
+  {
+   "position": "sp80-L4-scored",
+   "input": "whole_level_max",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "sp80-L4-scored",
+   "input": "whole_level_max",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "sp80-L4-scored",
+   "input": "whole_level_max",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "sp80-L4-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 0,
+   "solved": true,
+   "actions_used": 28,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 28,
+   "thinking_tokens": 19538,
+   "seconds": 217.7
+  },
+  {
+   "position": "sp80-L4-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 1,
+   "solved": true,
+   "actions_used": 29,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 29,
+   "thinking_tokens": 24567,
+   "seconds": 278.7
+  },
+  {
+   "position": "sp80-L4-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 33,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 33,
+   "thinking_tokens": 22171,
+   "seconds": 248.6
+  },
+  {
+   "position": "su15-L5-scored",
+   "input": "as_now",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 10,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 10,
+   "thinking_tokens": 2302,
+   "seconds": 39.7
+  },
+  {
+   "position": "su15-L5-scored",
+   "input": "as_now",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 9,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 9,
+   "thinking_tokens": 2198,
+   "seconds": 35.1
+  },
+  {
+   "position": "su15-L5-scored",
+   "input": "as_now",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 17,
+   "game_overs": 1,
+   "changed_nothing": 0,
+   "listed": 16,
+   "thinking_tokens": 3786,
+   "seconds": 53.8
+  },
+  {
+   "position": "su15-L5-scored",
+   "input": "whole_level",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "su15-L5-scored",
+   "input": "whole_level",
+   "repeat": 1,
+   "solved": true,
+   "actions_used": 8,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 16,
+   "thinking_tokens": 29514,
+   "seconds": 349.6
+  },
+  {
+   "position": "su15-L5-scored",
+   "input": "whole_level",
+   "repeat": 2,
+   "solved": true,
+   "actions_used": 8,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 16,
+   "thinking_tokens": 50686,
+   "seconds": 533.9
+  },
+  {
+   "position": "su15-L5-scored",
+   "input": "whole_level_max",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "su15-L5-scored",
+   "input": "whole_level_max",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "su15-L5-scored",
+   "input": "whole_level_max",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "su15-L5-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 21,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 21,
+   "thinking_tokens": 21337,
+   "seconds": 236.6
+  },
+  {
+   "position": "su15-L5-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 5,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 5,
+   "thinking_tokens": 28419,
+   "seconds": 299.5
+  },
+  {
+   "position": "su15-L5-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 2,
+   "solved": true,
+   "actions_used": 6,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 7,
+   "thinking_tokens": 50736,
+   "seconds": 532.1
+  },
+  {
+   "position": "tn36-L1-scored",
+   "input": "as_now",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 20,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 20,
+   "thinking_tokens": 12341,
+   "seconds": 141.4
+  },
+  {
+   "position": "tn36-L1-scored",
+   "input": "as_now",
+   "repeat": 1,
+   "solved": true,
+   "actions_used": 10,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 17,
+   "thinking_tokens": 4499,
+   "seconds": 58.1
+  },
+  {
+   "position": "tn36-L1-scored",
+   "input": "as_now",
+   "repeat": 2,
+   "solved": true,
+   "actions_used": 14,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 47,
+   "thinking_tokens": 8509,
+   "seconds": 108.1
+  },
+  {
+   "position": "tn36-L1-scored",
+   "input": "whole_level",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 18,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 18,
+   "thinking_tokens": 16266,
+   "seconds": 186.6
+  },
+  {
+   "position": "tn36-L1-scored",
+   "input": "whole_level",
+   "repeat": 1,
+   "solved": true,
+   "actions_used": 13,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 64,
+   "thinking_tokens": 28312,
+   "seconds": 308.9
+  },
+  {
+   "position": "tn36-L1-scored",
+   "input": "whole_level",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 85,
+   "game_overs": 2,
+   "changed_nothing": 0,
+   "listed": 84,
+   "thinking_tokens": 15067,
+   "seconds": 178.2
+  },
+  {
+   "position": "tn36-L1-scored",
+   "input": "whole_level_max",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "tn36-L1-scored",
+   "input": "whole_level_max",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "tn36-L1-scored",
+   "input": "whole_level_max",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "tn36-L1-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 0,
+   "solved": true,
+   "actions_used": 3,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 14,
+   "thinking_tokens": 8920,
+   "seconds": 105.5
+  },
+  {
+   "position": "tn36-L1-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 1,
+   "solved": true,
+   "actions_used": 3,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 69,
+   "thinking_tokens": 16110,
+   "seconds": 188.7
+  },
+  {
+   "position": "tn36-L1-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 2,
+   "solved": true,
+   "actions_used": 3,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 112,
+   "thinking_tokens": 27763,
+   "seconds": 344.8
+  },
+  {
+   "position": "tn36-L7-scored",
+   "input": "as_now",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 11,
+   "game_overs": 0,
+   "changed_nothing": 1,
+   "listed": 11,
+   "thinking_tokens": 7941,
+   "seconds": 84.4
+  },
+  {
+   "position": "tn36-L7-scored",
+   "input": "as_now",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 11,
+   "game_overs": 0,
+   "changed_nothing": 1,
+   "listed": 11,
+   "thinking_tokens": 7912,
+   "seconds": 81.4
+  },
+  {
+   "position": "tn36-L7-scored",
+   "input": "as_now",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 11,
+   "game_overs": 0,
+   "changed_nothing": 1,
+   "listed": 11,
+   "thinking_tokens": 6464,
+   "seconds": 75.6
+  },
+  {
+   "position": "tn36-L7-scored",
+   "input": "whole_level",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 36,
+   "game_overs": 0,
+   "changed_nothing": 2,
+   "listed": 36,
+   "thinking_tokens": 21875,
+   "seconds": 226.2
+  },
+  {
+   "position": "tn36-L7-scored",
+   "input": "whole_level",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 11,
+   "game_overs": 0,
+   "changed_nothing": 1,
+   "listed": 11,
+   "thinking_tokens": 15908,
+   "seconds": 172.2
+  },
+  {
+   "position": "tn36-L7-scored",
+   "input": "whole_level",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 11,
+   "game_overs": 0,
+   "changed_nothing": 1,
+   "listed": 11,
+   "thinking_tokens": 6331,
+   "seconds": 75.6
+  },
+  {
+   "position": "tn36-L7-scored",
+   "input": "whole_level_max",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "tn36-L7-scored",
+   "input": "whole_level_max",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "tn36-L7-scored",
+   "input": "whole_level_max",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "tn36-L7-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 9,
+   "game_overs": 0,
+   "changed_nothing": 1,
+   "listed": 9,
+   "thinking_tokens": 43607,
+   "seconds": 441.1
+  },
+  {
+   "position": "tn36-L7-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 30,
+   "game_overs": 0,
+   "changed_nothing": 2,
+   "listed": 30,
+   "thinking_tokens": 64421,
+   "seconds": 671.0
+  },
+  {
+   "position": "tn36-L7-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 37,
+   "game_overs": 0,
+   "changed_nothing": 4,
+   "listed": 37,
+   "thinking_tokens": 61064,
+   "seconds": 654.5
+  },
+  {
+   "position": "tr87-L2-second",
+   "input": "as_now",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 10,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 10,
+   "thinking_tokens": 24120,
+   "seconds": 247.4
+  },
+  {
+   "position": "tr87-L2-second",
+   "input": "as_now",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 18,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 18,
+   "thinking_tokens": 18262,
+   "seconds": 168.6
+  },
+  {
+   "position": "tr87-L2-second",
+   "input": "as_now",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 2,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 2,
+   "thinking_tokens": 19311,
+   "seconds": 174.9
+  },
+  {
+   "position": "tr87-L2-second",
+   "input": "whole_level",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 36,
+   "game_overs": 1,
+   "changed_nothing": 0,
+   "listed": 35,
+   "thinking_tokens": 44532,
+   "seconds": 397.4
+  },
+  {
+   "position": "tr87-L2-second",
+   "input": "whole_level",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 7,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 7,
+   "thinking_tokens": 21280,
+   "seconds": 211.3
+  },
+  {
+   "position": "tr87-L2-second",
+   "input": "whole_level",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 7,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 7,
+   "thinking_tokens": 19351,
+   "seconds": 207.6
+  },
+  {
+   "position": "tr87-L2-second",
+   "input": "whole_level_max",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "tr87-L2-second",
+   "input": "whole_level_max",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "tr87-L2-second",
+   "input": "whole_level_max",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "tr87-L2-second",
+   "input": "whole_level_no_notes",
+   "repeat": 0,
+   "solved": true,
+   "actions_used": 6,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 6,
+   "thinking_tokens": 28772,
+   "seconds": 252.9
+  },
+  {
+   "position": "tr87-L2-second",
+   "input": "whole_level_no_notes",
+   "repeat": 1,
+   "solved": true,
+   "actions_used": 7,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 7,
+   "thinking_tokens": 47899,
+   "seconds": 443.5
+  },
+  {
+   "position": "tr87-L2-second",
+   "input": "whole_level_no_notes",
+   "repeat": 2,
+   "solved": true,
+   "actions_used": 6,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 6,
+   "thinking_tokens": 53938,
+   "seconds": 487.8
+  },
+  {
+   "position": "tr87-L3-second",
+   "input": "as_now",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 8,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 8,
+   "thinking_tokens": 53207,
+   "seconds": 471.1
+  },
+  {
+   "position": "tr87-L3-second",
+   "input": "as_now",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 14,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 14,
+   "thinking_tokens": 48000,
+   "seconds": 480.7
+  },
+  {
+   "position": "tr87-L3-second",
+   "input": "as_now",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "tr87-L3-second",
+   "input": "whole_level",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "tr87-L3-second",
+   "input": "whole_level",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "tr87-L3-second",
+   "input": "whole_level",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "tr87-L3-second",
+   "input": "whole_level_max",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "tr87-L3-second",
+   "input": "whole_level_max",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "tr87-L3-second",
+   "input": "whole_level_max",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "tr87-L3-second",
+   "input": "whole_level_no_notes",
+   "repeat": 0,
+   "solved": true,
+   "actions_used": 5,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 14,
+   "thinking_tokens": 84858,
+   "seconds": 741.9
+  },
+  {
+   "position": "tr87-L3-second",
+   "input": "whole_level_no_notes",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "tr87-L3-second",
+   "input": "whole_level_no_notes",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "wa30-L7-scored",
+   "input": "as_now",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 8,
+   "game_overs": 1,
+   "changed_nothing": 0,
+   "listed": 7,
+   "thinking_tokens": 1197,
+   "seconds": 20.4
+  },
+  {
+   "position": "wa30-L7-scored",
+   "input": "as_now",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 8,
+   "game_overs": 1,
+   "changed_nothing": 0,
+   "listed": 7,
+   "thinking_tokens": 741,
+   "seconds": 18.7
+  },
+  {
+   "position": "wa30-L7-scored",
+   "input": "as_now",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 8,
+   "game_overs": 1,
+   "changed_nothing": 0,
+   "listed": 7,
+   "thinking_tokens": 1409,
+   "seconds": 25.1
+  },
+  {
+   "position": "wa30-L7-scored",
+   "input": "whole_level",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 29,
+   "game_overs": 1,
+   "changed_nothing": 1,
+   "listed": 28,
+   "thinking_tokens": 4654,
+   "seconds": 68.6
+  },
+  {
+   "position": "wa30-L7-scored",
+   "input": "whole_level",
+   "repeat": 1,
+   "solved": true,
+   "actions_used": 48,
+   "game_overs": 0,
+   "changed_nothing": 1,
+   "listed": 48,
+   "thinking_tokens": 27895,
+   "seconds": 319.8
+  },
+  {
+   "position": "wa30-L7-scored",
+   "input": "whole_level",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 30,
+   "game_overs": 1,
+   "changed_nothing": 1,
+   "listed": 29,
+   "thinking_tokens": 15052,
+   "seconds": 179.3
+  },
+  {
+   "position": "wa30-L7-scored",
+   "input": "whole_level_max",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "wa30-L7-scored",
+   "input": "whole_level_max",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "wa30-L7-scored",
+   "input": "whole_level_max",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "wa30-L7-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 8,
+   "game_overs": 1,
+   "changed_nothing": 0,
+   "listed": 7,
+   "thinking_tokens": 7580,
+   "seconds": 97.3
+  },
+  {
+   "position": "wa30-L7-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 33,
+   "game_overs": 1,
+   "changed_nothing": 0,
+   "listed": 32,
+   "thinking_tokens": 12480,
+   "seconds": 150.5
+  },
+  {
+   "position": "wa30-L7-scored",
+   "input": "whole_level_no_notes",
+   "repeat": 2,
+   "solved": true,
+   "actions_used": 130,
+   "game_overs": 1,
+   "changed_nothing": 0,
+   "listed": 129,
+   "thinking_tokens": 35038,
+   "seconds": 398.8
+  },
+  {
+   "position": "wa30-L7-second",
+   "input": "as_now",
+   "repeat": 0,
+   "solved": false,
+   "actions_used": 5,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 5,
+   "thinking_tokens": 1542,
+   "seconds": 24.9
+  },
+  {
+   "position": "wa30-L7-second",
+   "input": "as_now",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 9,
+   "game_overs": 1,
+   "changed_nothing": 0,
+   "listed": 8,
+   "thinking_tokens": 4465,
+   "seconds": 60.0
+  },
+  {
+   "position": "wa30-L7-second",
+   "input": "as_now",
+   "repeat": 2,
+   "solved": false,
+   "actions_used": 9,
+   "game_overs": 1,
+   "changed_nothing": 0,
+   "listed": 8,
+   "thinking_tokens": 2378,
+   "seconds": 36.1
+  },
+  {
+   "position": "wa30-L7-second",
+   "input": "whole_level",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "wa30-L7-second",
+   "input": "whole_level",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "wa30-L7-second",
+   "input": "whole_level",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "wa30-L7-second",
+   "input": "whole_level_max",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "wa30-L7-second",
+   "input": "whole_level_max",
+   "repeat": 1,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "wa30-L7-second",
+   "input": "whole_level_max",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "wa30-L7-second",
+   "input": "whole_level_no_notes",
+   "repeat": 0,
+   "solved": false,
+   "no_reply": true
+  },
+  {
+   "position": "wa30-L7-second",
+   "input": "whole_level_no_notes",
+   "repeat": 1,
+   "solved": false,
+   "actions_used": 1,
+   "game_overs": 0,
+   "changed_nothing": 0,
+   "listed": 1,
+   "thinking_tokens": 11143,
+   "seconds": 133.5
+  },
+  {
+   "position": "wa30-L7-second",
+   "input": "whole_level_no_notes",
+   "repeat": 2,
+   "solved": false,
+   "no_reply": true
+  }
+ ],
+ "solved_by_position": {
+  "ka59-L6-second": {
+   "as_now": 3,
+   "whole_level": 3,
+   "whole_level_max": 0,
+   "whole_level_no_notes": 3
+  },
+  "lf52-L6-scored": {
+   "as_now": 0,
+   "whole_level": 0,
+   "whole_level_max": 0,
+   "whole_level_no_notes": 0
+  },
+  "lf52-L9-second": {
+   "as_now": 0,
+   "whole_level": 0,
+   "whole_level_max": 0,
+   "whole_level_no_notes": 0
+  },
+  "ls20-L5-scored": {
+   "as_now": 3,
+   "whole_level": 3,
+   "whole_level_max": 0,
+   "whole_level_no_notes": 3
+  },
+  "ls20-L7-scored": {
+   "as_now": 0,
+   "whole_level": 0,
+   "whole_level_max": 0,
+   "whole_level_no_notes": 0
+  },
+  "sc25-L4-scored": {
+   "as_now": 0,
+   "whole_level": 0,
+   "whole_level_max": 0,
+   "whole_level_no_notes": 3
+  },
+  "sc25-L1-second": {
+   "as_now": 0,
+   "whole_level": 0,
+   "whole_level_max": 0,
+   "whole_level_no_notes": 0
+  },
+  "sk48-L4-second": {
+   "as_now": 0,
+   "whole_level": 0,
+   "whole_level_max": 0,
+   "whole_level_no_notes": 0
+  },
+  "sp80-L4-scored": {
+   "as_now": 0,
+   "whole_level": 1,
+   "whole_level_max": 0,
+   "whole_level_no_notes": 2
+  },
+  "su15-L5-scored": {
+   "as_now": 0,
+   "whole_level": 2,
+   "whole_level_max": 0,
+   "whole_level_no_notes": 1
+  },
+  "tn36-L1-scored": {
+   "as_now": 2,
+   "whole_level": 1,
+   "whole_level_max": 0,
+   "whole_level_no_notes": 3
+  },
+  "tn36-L7-scored": {
+   "as_now": 0,
+   "whole_level": 0,
+   "whole_level_max": 0,
+   "whole_level_no_notes": 0
+  },
+  "tr87-L2-second": {
+   "as_now": 0,
+   "whole_level": 0,
+   "whole_level_max": 0,
+   "whole_level_no_notes": 3
+  },
+  "tr87-L3-second": {
+   "as_now": 0,
+   "whole_level": 0,
+   "whole_level_max": 0,
+   "whole_level_no_notes": 1
+  },
+  "wa30-L7-scored": {
+   "as_now": 0,
+   "whole_level": 1,
+   "whole_level_max": 0,
+   "whole_level_no_notes": 1
+  },
+  "wa30-L7-second": {
+   "as_now": 0,
+   "whole_level": 0,
+   "whole_level_max": 0,
+   "whole_level_no_notes": 0
+  }
+ },
+ "solved_on_counted_positions": {
+  "as_now": 8,
+  "whole_level": 11,
+  "whole_level_max": 0,
+  "whole_level_no_notes": 17
+ },
+ "trials_each": 42,
+ "solved_on_designed_positions": {
+  "as_now": 0,
+  "whole_level": 0,
+  "whole_level_max": 0,
+  "whole_level_no_notes": 3
+ },
+ "no_reply": 63,
+ "refused": 0,
+ "no_headroom": false,
+ "too_hard": false,
+ "comparisons": [
+  {
+   "first": "whole_level",
+   "second": "as_now",
+   "positions_ahead": 3,
+   "positions_behind": 1,
+   "trials_more": 3,
+   "verdict": "no detectable difference"
+  },
+  {
+   "first": "whole_level_max",
+   "second": "whole_level",
+   "positions_ahead": 0,
+   "positions_behind": 6,
+   "trials_more": -11,
+   "verdict": "worse"
+  },
+  {
+   "first": "whole_level_no_notes",
+   "second": "whole_level",
+   "positions_ahead": 4,
+   "positions_behind": 1,
+   "trials_more": 6,
+   "verdict": "no detectable difference"
+  }
+ ]
+}

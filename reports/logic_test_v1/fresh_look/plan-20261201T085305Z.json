@@ -1,0 +1,51 @@
+{
+ "written": "2026-12-01T08:53:05Z",
+ "stamp": "20261201T085305Z",
+ "set": "all",
+ "rule": "Sixteen positions: all those of the solve test. One run each with the cycles and turns of the agent's own in between (fresh_look_own_turns), from the same position with the same notes, ended when the level is completed or after 100 more actions. Measure: whether the level was completed. Compared position by position with the one run each that three earlier sides made from the same position: the unchanged harness and the first fresh look (stamp 20261130T080423Z), and the cycles without turns in between (stamps 20261130T185933Z and 20261130T200859Z). Against each side: \"better\" if this side completes the level at 4 or more positions beyond those where only the other side does, \"worse\" if the other side is that far ahead, anything else \"no detectable difference\". Beside the rule: the actions each side needed where both completed. All sixteen positions have been used to write this layer: the first fresh look from the solve test at all of them, the cycles from the eight the first fresh look left unsolved, and the turns in between from the cycles' runs at the other eight (tn36 level 7 and both tr87 positions most of all). So the reading says only whether the change does what it was built for where it was built. It cannot show that the change helps elsewhere. One run a position: a single level may be chance (the unchanged harness played twice differed by about 27 points a game). No run is played again because of its result; a run that stops early is continued from its own saved replies.",
+ "compared_with": "the first runs from the same positions, stamp 20261130T080423Z",
+ "further_actions": 100,
+ "positions_for_a_reading": 4,
+ "arms": [
+  "cycles"
+ ],
+ "positions": [
+  "ka59-L6-second",
+  "lf52-L6-scored",
+  "lf52-L9-second",
+  "ls20-L5-scored",
+  "ls20-L7-scored",
+  "sc25-L4-scored",
+  "sc25-L1-second",
+  "sk48-L4-second",
+  "sp80-L4-scored",
+  "su15-L5-scored",
+  "tn36-L1-scored",
+  "tn36-L7-scored",
+  "tr87-L2-second",
+  "tr87-L3-second",
+  "wa30-L7-scored",
+  "wa30-L7-second"
+ ],
+ "switch": {
+  "fresh_look_floor": 100,
+  "fresh_look_ratio": 1.5,
+  "fresh_look_cycles": true,
+  "fresh_look_own_turns": 40,
+  "longest_first_list": 200,
+  "fresh_look_seconds": 780,
+  "longest_list": 40,
+  "unchanged_actions_that_end_a_list": 3,
+  "most_actions_shown": 300
+ },
+ "code_sha256": {
+  "research/claude_arc_v1/policy.py": "dd6725916e701fb292d4fa302e94e64d38d76162c4203fe37cb8d9e375e9ee3b",
+  "research/claude_arc_v1/things.py": "dd259f05072b8bd9907420300ec74c1003f90785bac5ad629cb2cc3542b62fac",
+  "research/claude_arc_v1/config.py": "1a840d336b297da2bcf034cc7efb490c3eb56d0bbacca9199e4a200e070628a8",
+  "research/claude_arc_v1/run.py": "4dd3c92a5798afd9a19d6fad649ba39439ebb837da2119373686b98e89e62f93",
+  "research/claude_arc_v1/backends.py": "5037367d70233eae0422dcea399bf3c5760f03ae2bb85a53cfe4a77ab2d86310",
+  "research/action_waste_v1/local_game.py": "fa4e1eb606db2094f1b15bb5deb99a982384e8a0aad9f833b1916c1740afaace",
+  "research/logic_test_v1/fresh_look_runs.py": "4f2b4789c3c725e0390548d7db83e8347eb913bee0e1fb415ce2e5d883e7d159",
+  "research/logic_test_v1/cycle_runs.py": "0c6d35b877b030a2b0091a5454c5491fe31fa9ef6d038fb165d4d207cd04e6b2"
+ }
+}

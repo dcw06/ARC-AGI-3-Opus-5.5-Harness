@@ -1,0 +1,191 @@
+{
+ "stamp": "20261201T184611Z",
+ "what_this_is": "Four whole games (lf52, sk48, tr87, sc25) played from the first action with the fresh look in cycles (floor 100, ratio 1.5, looks one after another). The runs were stopped on 2026-12-02 with three games unfinished, so the rule fixed before them gives no reading. Written for this repository from the run logs: each game where it stood, beside the scored run of the same game. score is the game score by the scorecard rule for the levels completed so far.",
+ "runs": [
+  {
+   "game": "lf52",
+   "state": "stopped unfinished",
+   "cap": 1350,
+   "with_looks": {
+    "actions": 952,
+    "levels_completed": 5,
+    "levels_in_the_game": 10,
+    "won": false,
+    "level_actions": [
+     8,
+     42,
+     46,
+     52,
+     119,
+     685,
+     0,
+     0,
+     0,
+     0
+    ],
+    "score": 27.272727272727273,
+    "game_overs": 0,
+    "looks_by_level": {
+     "6": {
+      "asked": 50,
+      "made": 49,
+      "refused": 0,
+      "actions_from_lists": 463
+     }
+    }
+   },
+   "scored_run": {
+    "actions": 1350,
+    "levels_completed": 5,
+    "levels_in_the_game": 10,
+    "won": false,
+    "level_actions": [
+     8,
+     37,
+     46,
+     50,
+     102,
+     1107,
+     0,
+     0,
+     0,
+     0
+    ],
+    "score": 27.272727272727273,
+    "game_overs": 0
+   }
+  },
+  {
+   "game": "sk48",
+   "state": "stopped unfinished",
+   "cap": 1100,
+   "with_looks": {
+    "actions": 285,
+    "levels_completed": 4,
+    "levels_in_the_game": 8,
+    "won": false,
+    "level_actions": [
+     71,
+     78,
+     53,
+     45,
+     38,
+     0,
+     0,
+     0
+    ],
+    "score": 27.77777777777778,
+    "game_overs": 0,
+    "looks_by_level": {}
+   },
+   "scored_run": {
+    "actions": 494,
+    "levels_completed": 8,
+    "levels_in_the_game": 8,
+    "won": true,
+    "level_actions": [
+     26,
+     100,
+     44,
+     87,
+     58,
+     54,
+     58,
+     67
+    ],
+    "score": 100.0,
+    "game_overs": 0
+   }
+  },
+  {
+   "game": "tr87",
+   "state": "stopped unfinished",
+   "cap": 450,
+   "with_looks": {
+    "actions": 242,
+    "levels_completed": 1,
+    "levels_in_the_game": 6,
+    "won": false,
+    "level_actions": [
+     53,
+     189,
+     0,
+     0,
+     0,
+     0
+    ],
+    "score": 4.761904761904762,
+    "game_overs": 1,
+    "looks_by_level": {
+     "2": {
+      "asked": 12,
+      "made": 1,
+      "refused": 11,
+      "actions_from_lists": 9
+     }
+    }
+   },
+   "scored_run": {
+    "actions": 259,
+    "levels_completed": 4,
+    "levels_in_the_game": 6,
+    "won": false,
+    "level_actions": [
+     55,
+     43,
+     43,
+     40,
+     78,
+     0
+    ],
+    "score": 47.61904761904762,
+    "game_overs": 0
+   }
+  },
+  {
+   "game": "sc25",
+   "state": "ended at its cap",
+   "cap": 350,
+   "with_looks": {
+    "actions": 350,
+    "levels_completed": 4,
+    "levels_in_the_game": 6,
+    "won": false,
+    "level_actions": [
+     28,
+     6,
+     20,
+     147,
+     149,
+     0
+    ],
+    "score": 37.500997159472796,
+    "game_overs": 5,
+    "looks_by_level": {
+     "4": {
+      "asked": 2,
+      "made": 2,
+      "refused": 0,
+      "actions_from_lists": 22
+     }
+    }
+   },
+   "scored_run": {
+    "actions": 350,
+    "levels_completed": 3,
+    "levels_in_the_game": 6,
+    "won": false,
+    "level_actions": [
+     51,
+     5,
+     27,
+     267,
+     0,
+     0
+    ],
+    "score": 28.571428571428573,
+    "game_overs": 7
+   }
+  }
+ ]
+}

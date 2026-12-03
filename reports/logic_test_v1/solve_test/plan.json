@@ -1,0 +1,1588 @@
+{
+ "what": "one reply with the whole list of actions that finishes a level the run was stuck on, played on the local game from the frozen position",
+ "written": "2026-11-30T01:34:59Z",
+ "positions": [
+  {
+   "game": "ka59-38d34dbb",
+   "level": 6,
+   "run": "second",
+   "after_actions_on_level": 198,
+   "run_spent_on_level": 251,
+   "run_completed_it": true,
+   "human_count": 132,
+   "other_run": "completed it in 115",
+   "designed_on": false,
+   "name": "ka59-L6-second",
+   "log": ".cache/claude_arc_runs/whole-ka59-20261127T200731Z-c1",
+   "level_starts_after_action": 180,
+   "frozen_after_action": 378,
+   "actions_on_level_at_the_moment": 198,
+   "requests": {
+    "as_now": {
+     "sha256": "5f5d8a8643c762288af85008189bfc6062e4411189c0bf82923e9364bab38b4e",
+     "characters": 30070
+    },
+    "whole_level": {
+     "sha256": "085c77210f3ca6f179890c789a1cf2cbe689c9cd07d245c467b62e0426f4d785",
+     "characters": 155329
+    },
+    "whole_level_max": {
+     "sha256": "085c77210f3ca6f179890c789a1cf2cbe689c9cd07d245c467b62e0426f4d785",
+     "characters": 155329
+    },
+    "whole_level_no_notes": {
+     "sha256": "874ca8c132ecbb142c6b044a63925a4435062480cff737659e5d2118d988f2f0",
+     "characters": 148803
+    }
+   }
+  },
+  {
+   "game": "lf52-271a04aa",
+   "level": 6,
+   "run": "scored",
+   "after_actions_on_level": 222,
+   "run_spent_on_level": 1107,
+   "run_completed_it": false,
+   "human_count": 148,
+   "other_run": "completed it in 156",
+   "designed_on": false,
+   "name": "lf52-L6-scored",
+   "log": ".cache/claude_arc_runs/whole-lf52-20261121T235533Z",
+   "level_starts_after_action": 243,
+   "frozen_after_action": 465,
+   "actions_on_level_at_the_moment": 222,
+   "requests": {
+    "as_now": {
+     "sha256": "b5fd3df5b0e87cb9895fed05de132ce1e531f91c6e7e87e445bbde9be11be6b5",
+     "characters": 30912
+    },
+    "whole_level": {
+     "sha256": "d49863a86a5b7e231f9d5ba812f149b9756851eb8d4826551d16277925208c0d",
+     "characters": 196006
+    },
+    "whole_level_max": {
+     "sha256": "d49863a86a5b7e231f9d5ba812f149b9756851eb8d4826551d16277925208c0d",
+     "characters": 196006
+    },
+    "whole_level_no_notes": {
+     "sha256": "4284e3bfc752933f4372f36a49a58ec9dd41c79307a609229cac4e80d9ac61a2",
+     "characters": 189874
+    }
+   }
+  },
+  {
+   "game": "lf52-271a04aa",
+   "level": 9,
+   "run": "second",
+   "after_actions_on_level": 246,
+   "run_spent_on_level": 515,
+   "run_completed_it": true,
+   "human_count": 164,
+   "other_run": "did not reach it",
+   "designed_on": false,
+   "name": "lf52-L9-second",
+   "log": ".cache/claude_arc_runs/whole-lf52-20261128T053528Z-c3",
+   "level_starts_after_action": 792,
+   "frozen_after_action": 1038,
+   "actions_on_level_at_the_moment": 246,
+   "requests": {
+    "as_now": {
+     "sha256": "670388da7308817eb091fc7c5b2db7d339614cd1b0c36619d2672dfdd2731895",
+     "characters": 30993
+    },
+    "whole_level": {
+     "sha256": "bacaf39f879c27945b943111d1ed0d81c69d182d2cbe156a3c47f09c9e5bea5a",
+     "characters": 180844
+    },
+    "whole_level_max": {
+     "sha256": "bacaf39f879c27945b943111d1ed0d81c69d182d2cbe156a3c47f09c9e5bea5a",
+     "characters": 180844
+    },
+    "whole_level_no_notes": {
+     "sha256": "1e3e502644ae8995a2942087805579afb631dafb28ff00cad2ce2fba9b379054",
+     "characters": 173326
+    }
+   }
+  },
+  {
+   "game": "ls20-9607627b",
+   "level": 5,
+   "run": "scored",
+   "after_actions_on_level": 144,
+   "run_spent_on_level": 179,
+   "run_completed_it": true,
+   "human_count": 96,
+   "other_run": "completed it in 48",
+   "designed_on": false,
+   "name": "ls20-L5-scored",
+   "log": ".cache/claude_arc_runs/whole-ls20-20261121T235533Z-c1",
+   "level_starts_after_action": 203,
+   "frozen_after_action": 347,
+   "actions_on_level_at_the_moment": 144,
+   "requests": {
+    "as_now": {
+     "sha256": "15b387057babccda0ba112aa6d71e406346efc9c0b31c1143a6b6461d1e824b6",
+     "characters": 30906
+    },
+    "whole_level": {
+     "sha256": "1f98f24299d920eca8234ac247b6ffb8bebf6a63506353f442777d932bea304f",
+     "characters": 149316
+    },
+    "whole_level_max": {
+     "sha256": "1f98f24299d920eca8234ac247b6ffb8bebf6a63506353f442777d932bea304f",
+     "characters": 149316
+    },
+    "whole_level_no_notes": {
+     "sha256": "1b25132efd99890235f36c8a5933d8a9f52fcce7a05dfded250675e20eb52243",
+     "characters": 143340
+    }
+   }
+  },
+  {
+   "game": "ls20-9607627b",
+   "level": 7,
+   "run": "scored",
+   "after_actions_on_level": 279,
+   "run_spent_on_level": 284,
+   "run_completed_it": false,
+   "human_count": 186,
+   "other_run": "completed it in 262",
+   "designed_on": false,
+   "name": "ls20-L7-scored",
+   "log": ".cache/claude_arc_runs/whole-ls20-20261121T235533Z-c1",
+   "level_starts_after_action": 516,
+   "frozen_after_action": 795,
+   "actions_on_level_at_the_moment": 279,
+   "requests": {
+    "as_now": {
+     "sha256": "7053d8a74f82c0c678998978d2173fc71b060625dac4fccba55a87e7c29a2328",
+     "characters": 29716
+    },
+    "whole_level": {
+     "sha256": "ceb5ee036d2d58083ae0d3e01d946ac7d14f1fbb80e3b250630e63bc5b5c7180",
+     "characters": 178223
+    },
+    "whole_level_max": {
+     "sha256": "ceb5ee036d2d58083ae0d3e01d946ac7d14f1fbb80e3b250630e63bc5b5c7180",
+     "characters": 178223
+    },
+    "whole_level_no_notes": {
+     "sha256": "6aef9fe0623e601f910b5b08d92595a803abe8693feab5b0deacdaab76143ef8",
+     "characters": 171340
+    }
+   }
+  },
+  {
+   "game": "sc25-635fd71a",
+   "level": 4,
+   "run": "scored",
+   "after_actions_on_level": 125,
+   "run_spent_on_level": 267,
+   "run_completed_it": false,
+   "human_count": 83,
+   "other_run": "did not reach it",
+   "designed_on": true,
+   "name": "sc25-L4-scored",
+   "log": ".cache/claude_arc_runs/whole-sc25-20261121T235533Z",
+   "level_starts_after_action": 83,
+   "frozen_after_action": 208,
+   "actions_on_level_at_the_moment": 125,
+   "requests": {
+    "as_now": {
+     "sha256": "7472daf909fd2ca2513206c4e1c8f99bc6dee577a2f0d3c969d55077008771d9",
+     "characters": 31646
+    },
+    "whole_level": {
+     "sha256": "0da75271a9464e8a6ca87ac67da40b279b3888123ef6789342e71e6026d8bada",
+     "characters": 101385
+    },
+    "whole_level_max": {
+     "sha256": "0da75271a9464e8a6ca87ac67da40b279b3888123ef6789342e71e6026d8bada",
+     "characters": 101385
+    },
+    "whole_level_no_notes": {
+     "sha256": "48cce8478d3d0b795e6917b873f97c0f4441bdfca8c3132255462a5c39a9239c",
+     "characters": 93163
+    }
+   }
+  },
+  {
+   "game": "sc25-635fd71a",
+   "level": 1,
+   "run": "second",
+   "after_actions_on_level": 100,
+   "run_spent_on_level": 350,
+   "run_completed_it": false,
+   "human_count": 36,
+   "other_run": "completed it in 51",
+   "designed_on": false,
+   "name": "sc25-L1-second",
+   "log": ".cache/claude_arc_runs/whole-sc25-20261128T150500Z",
+   "level_starts_after_action": 0,
+   "frozen_after_action": 100,
+   "actions_on_level_at_the_moment": 100,
+   "requests": {
+    "as_now": {
+     "sha256": "241317586d29c4347c2fef2b27051ac071a26d245e0502c564f131d5855e6968",
+     "characters": 28301
+    },
+    "whole_level": {
+     "sha256": "62b0c7719fdc0a6d6b41e1011cf6822ead6c9e66466f9094df59c91ff88b90af",
+     "characters": 82124
+    },
+    "whole_level_max": {
+     "sha256": "62b0c7719fdc0a6d6b41e1011cf6822ead6c9e66466f9094df59c91ff88b90af",
+     "characters": 82124
+    },
+    "whole_level_no_notes": {
+     "sha256": "13fd44cea3040d3bac1d358b1259dca36836b3e6bd802c5688dd99cd9fbb5c2f",
+     "characters": 76074
+    }
+   }
+  },
+  {
+   "game": "sk48-d8078629",
+   "level": 4,
+   "run": "second",
+   "after_actions_on_level": 155,
+   "run_spent_on_level": 969,
+   "run_completed_it": false,
+   "human_count": 103,
+   "other_run": "completed it in 87",
+   "designed_on": true,
+   "name": "sk48-L4-second",
+   "log": ".cache/claude_arc_runs/whole-sk48-20261128T150500Z",
+   "level_starts_after_action": 131,
+   "frozen_after_action": 286,
+   "actions_on_level_at_the_moment": 155,
+   "requests": {
+    "as_now": {
+     "sha256": "580db4922cdb63d04a73f8b7ce3fe8fb3ba6f7ca25f2b9bad58a80750f531afe",
+     "characters": 30500
+    },
+    "whole_level": {
+     "sha256": "2a64668875b478c84d7826181a96034897ab94f28e25d07af0a46f817f8f8be2",
+     "characters": 130560
+    },
+    "whole_level_max": {
+     "sha256": "2a64668875b478c84d7826181a96034897ab94f28e25d07af0a46f817f8f8be2",
+     "characters": 130560
+    },
+    "whole_level_no_notes": {
+     "sha256": "5ada2499bb164567c55bbd45aa27e0752cbc28fdee3056b743a610baffb8dacd",
+     "characters": 124188
+    }
+   }
+  },
+  {
+   "game": "sp80-589a99af",
+   "level": 4,
+   "run": "scored",
+   "after_actions_on_level": 222,
+   "run_spent_on_level": 262,
+   "run_completed_it": true,
+   "human_count": 148,
+   "other_run": "completed it in 105",
+   "designed_on": false,
+   "name": "sp80-L4-scored",
+   "log": ".cache/claude_arc_runs/whole-sp80-20261122T071626Z-c3",
+   "level_starts_after_action": 23,
+   "frozen_after_action": 245,
+   "actions_on_level_at_the_moment": 222,
+   "requests": {
+    "as_now": {
+     "sha256": "f1ba90642d082b2d0183e1fc67695cf763f5ccc7c6997001433c0e894ec9b887",
+     "characters": 30321
+    },
+    "whole_level": {
+     "sha256": "89ee7cb46db0c1fd3ca63a80524c6eab8420d06a47ce4198a77801daf5ad2628",
+     "characters": 157112
+    },
+    "whole_level_max": {
+     "sha256": "89ee7cb46db0c1fd3ca63a80524c6eab8420d06a47ce4198a77801daf5ad2628",
+     "characters": 157112
+    },
+    "whole_level_no_notes": {
+     "sha256": "61723bc6da241be84608aa70512bf4efc19acf8599ea316b1ea8cd75817e8820",
+     "characters": 149858
+    }
+   }
+  },
+  {
+   "game": "su15-1944f8ab",
+   "level": 5,
+   "run": "scored",
+   "after_actions_on_level": 100,
+   "run_spent_on_level": 126,
+   "run_completed_it": true,
+   "human_count": 36,
+   "other_run": "completed it in 59",
+   "designed_on": false,
+   "name": "su15-L5-scored",
+   "log": ".cache/claude_arc_runs/whole-su15-20261122T071626Z",
+   "level_starts_after_action": 72,
+   "frozen_after_action": 172,
+   "actions_on_level_at_the_moment": 100,
+   "requests": {
+    "as_now": {
+     "sha256": "f79af92de2d631f7d67a9184fe9eefafea9e19bc8389daf0286914ddd5763bcd",
+     "characters": 32821
+    },
+    "whole_level": {
+     "sha256": "c9824d36067ffa752d9dc67543858e2b39b9c14d1289896f76cb8a9064d1a868",
+     "characters": 122135
+    },
+    "whole_level_max": {
+     "sha256": "c9824d36067ffa752d9dc67543858e2b39b9c14d1289896f76cb8a9064d1a868",
+     "characters": 122135
+    },
+    "whole_level_no_notes": {
+     "sha256": "711ccd6feef663b87680a0aede4c0d6fe8068eb6adc44a9336738f3638c11d83",
+     "characters": 114904
+    }
+   }
+  },
+  {
+   "game": "tn36-ef4dde99",
+   "level": 1,
+   "run": "scored",
+   "after_actions_on_level": 100,
+   "run_spent_on_level": 122,
+   "run_completed_it": true,
+   "human_count": 32,
+   "other_run": "completed it in 34",
+   "designed_on": false,
+   "name": "tn36-L1-scored",
+   "log": ".cache/claude_arc_runs/whole-tn36-20261121T235533Z",
+   "level_starts_after_action": 0,
+   "frozen_after_action": 100,
+   "actions_on_level_at_the_moment": 100,
+   "requests": {
+    "as_now": {
+     "sha256": "2952c5939915c80f6b52e72d5ec300f41a11f0ec0d7c81d0f4b099df52f3f69e",
+     "characters": 26276
+    },
+    "whole_level": {
+     "sha256": "70a7e01c49ae5b8c49e59f8b1ae89829b1260d7d19b3a50cd87de507be1be988",
+     "characters": 72899
+    },
+    "whole_level_max": {
+     "sha256": "70a7e01c49ae5b8c49e59f8b1ae89829b1260d7d19b3a50cd87de507be1be988",
+     "characters": 72899
+    },
+    "whole_level_no_notes": {
+     "sha256": "701087b3ffc889f57d893da8dc911f7a11b840778537727d93f3e33f9d8249a9",
+     "characters": 69195
+    }
+   }
+  },
+  {
+   "game": "tn36-ef4dde99",
+   "level": 7,
+   "run": "scored",
+   "after_actions_on_level": 100,
+   "run_spent_on_level": 110,
+   "run_completed_it": false,
+   "human_count": 62,
+   "other_run": "completed it in 62",
+   "designed_on": false,
+   "name": "tn36-L7-scored",
+   "log": ".cache/claude_arc_runs/whole-tn36-20261121T235533Z",
+   "level_starts_after_action": 240,
+   "frozen_after_action": 340,
+   "actions_on_level_at_the_moment": 100,
+   "requests": {
+    "as_now": {
+     "sha256": "98850861a31ab3e46a2b1837fc33183a0d7a4a013824d05404cb1eac9e4436bb",
+     "characters": 30721
+    },
+    "whole_level": {
+     "sha256": "37eb9455be87f9fcd1c5cd63dc7e9bcc0ec81c30ea3c2d03d3b1bfe255a64596",
+     "characters": 78725
+    },
+    "whole_level_max": {
+     "sha256": "37eb9455be87f9fcd1c5cd63dc7e9bcc0ec81c30ea3c2d03d3b1bfe255a64596",
+     "characters": 78725
+    },
+    "whole_level_no_notes": {
+     "sha256": "03099a82feae91bbd9108328ce585203a80cf7d65ab485fa0af7a5dd2c070943",
+     "characters": 70294
+    }
+   }
+  },
+  {
+   "game": "tr87-cd924810",
+   "level": 2,
+   "run": "second",
+   "after_actions_on_level": 100,
+   "run_spent_on_level": 117,
+   "run_completed_it": true,
+   "human_count": 58,
+   "other_run": "completed it in 43",
+   "designed_on": false,
+   "name": "tr87-L2-second",
+   "log": ".cache/claude_arc_runs/whole-tr87-20261128T150500Z-c3",
+   "level_starts_after_action": 61,
+   "frozen_after_action": 161,
+   "actions_on_level_at_the_moment": 100,
+   "requests": {
+    "as_now": {
+     "sha256": "fad729e8ab896a85b81276ffe8575eb897a5cfb6fb5a1229ca7ff313b29a80ab",
+     "characters": 28279
+    },
+    "whole_level": {
+     "sha256": "744bf087a28a341a006ec3c9ea0c597e43c11d7fdbcda055d26a46b9079e21ed",
+     "characters": 86966
+    },
+    "whole_level_max": {
+     "sha256": "744bf087a28a341a006ec3c9ea0c597e43c11d7fdbcda055d26a46b9079e21ed",
+     "characters": 86966
+    },
+    "whole_level_no_notes": {
+     "sha256": "e092dd74f0ee01c2d403976b8e15aef3c55a50c238c3ca448e9b5e954e8399ac",
+     "characters": 82151
+    }
+   }
+  },
+  {
+   "game": "tr87-cd924810",
+   "level": 3,
+   "run": "second",
+   "after_actions_on_level": 100,
+   "run_spent_on_level": 180,
+   "run_completed_it": true,
+   "human_count": 40,
+   "other_run": "completed it in 43",
+   "designed_on": false,
+   "name": "tr87-L3-second",
+   "log": ".cache/claude_arc_runs/whole-tr87-20261128T150500Z-c3",
+   "level_starts_after_action": 178,
+   "frozen_after_action": 278,
+   "actions_on_level_at_the_moment": 100,
+   "requests": {
+    "as_now": {
+     "sha256": "6f677786e9fa56f8fbb6279132cd95a7541ac4debec967c5dd771b1a96a09643",
+     "characters": 28097
+    },
+    "whole_level": {
+     "sha256": "ef601e0432a3f86ce0fa6e1479df304ef6c8a73cf9fa2ea85dd3ac7bdfb074e6",
+     "characters": 88812
+    },
+    "whole_level_max": {
+     "sha256": "ef601e0432a3f86ce0fa6e1479df304ef6c8a73cf9fa2ea85dd3ac7bdfb074e6",
+     "characters": 88812
+    },
+    "whole_level_no_notes": {
+     "sha256": "77b5ecf5ee0bc887c283672ca00f59106ace059f68dfc45706e54e1b589e9250",
+     "characters": 84308
+    }
+   }
+  },
+  {
+   "game": "wa30-ee6fef47",
+   "level": 7,
+   "run": "scored",
+   "after_actions_on_level": 119,
+   "run_spent_on_level": 921,
+   "run_completed_it": true,
+   "human_count": 79,
+   "other_run": "completed it in 500",
+   "designed_on": false,
+   "name": "wa30-L7-scored",
+   "log": ".cache/claude_arc_runs/whole-wa30-20261122T173235Z-c1",
+   "level_starts_after_action": 639,
+   "frozen_after_action": 758,
+   "actions_on_level_at_the_moment": 119,
+   "requests": {
+    "as_now": {
+     "sha256": "b2314a7ec7dc833bba1291a80538e6fd490975b7dfe3190e65e233ba35427ff7",
+     "characters": 30489
+    },
+    "whole_level": {
+     "sha256": "62b03c149fddf0f05a26a15f1fd74f4d8f5e9bc2cdbd1ab092b86f896ff15e5f",
+     "characters": 137255
+    },
+    "whole_level_max": {
+     "sha256": "62b03c149fddf0f05a26a15f1fd74f4d8f5e9bc2cdbd1ab092b86f896ff15e5f",
+     "characters": 137255
+    },
+    "whole_level_no_notes": {
+     "sha256": "116cf529771dbb22d6e1cef70ed094883cd60e01d8738729212160e1089ccd52",
+     "characters": 130411
+    }
+   }
+  },
+  {
+   "game": "wa30-ee6fef47",
+   "level": 7,
+   "run": "second",
+   "after_actions_on_level": 119,
+   "run_spent_on_level": 500,
+   "run_completed_it": true,
+   "human_count": 79,
+   "other_run": "completed it in 921",
+   "designed_on": false,
+   "name": "wa30-L7-second",
+   "log": ".cache/claude_arc_runs/whole-wa30-20261128T150500Z-c1",
+   "level_starts_after_action": 542,
+   "frozen_after_action": 661,
+   "actions_on_level_at_the_moment": 119,
+   "requests": {
+    "as_now": {
+     "sha256": "b27791a6c9778280ec0ddf7feebe2b1975263917796e680c82bc835e9b5b6eb6",
+     "characters": 31566
+    },
+    "whole_level": {
+     "sha256": "0defd854333191ea6b672e9dc5167362a3bebec41a4f6fc57d32864f877acc77",
+     "characters": 139351
+    },
+    "whole_level_max": {
+     "sha256": "0defd854333191ea6b672e9dc5167362a3bebec41a4f6fc57d32864f877acc77",
+     "characters": 139351
+    },
+    "whole_level_no_notes": {
+     "sha256": "21c68b36d6caa11816daa1b67bbe5455b3fdeb6591626e28a700656fca918102",
+     "characters": 133360
+    }
+   }
+  }
+ ],
+ "inputs": {
+  "as_now": "high",
+  "whole_level": "high",
+  "whole_level_max": "max",
+  "whole_level_no_notes": "high"
+ },
+ "repeats": 3,
+ "longest_plan": 200,
+ "seconds_a_call": 780,
+ "seed": 20261129,
+ "rule": {
+  "outcome": "a trial is solved when the level is completed while the reply's list of actions is played on the local game from the frozen position; a reply the check refuses, or no reply after three sends, is not solved and is counted apart",
+  "compared": "whole_level with as_now; whole_level_max with whole_level; whole_level_no_notes with whole_level",
+  "positions_counted": "the positions not designed on (two are reported apart)",
+  "better_if": "the first input solves more trials than the second at 5 or more positions beyond those where it solves fewer, and solves at least 6 more trials in all; worse if the reverse; otherwise no detectable difference",
+  "no_headroom_if": "as_now solves 80% or more of its trials",
+  "too_hard_if": "no input solves more than 2 trials",
+  "ahead_by": 5,
+  "more_trials": 6,
+  "no_headroom": 0.8,
+  "too_hard": 2,
+  "three comparisons are made, so one of them can pass by chance more easily than a single one would": true
+ },
+ "order": [
+  [
+   "sp80-L4-scored",
+   "whole_level_max",
+   2
+  ],
+  [
+   "wa30-L7-second",
+   "whole_level_max",
+   0
+  ],
+  [
+   "sp80-L4-scored",
+   "as_now",
+   1
+  ],
+  [
+   "su15-L5-scored",
+   "whole_level_no_notes",
+   2
+  ],
+  [
+   "su15-L5-scored",
+   "whole_level_max",
+   0
+  ],
+  [
+   "lf52-L9-second",
+   "whole_level_no_notes",
+   0
+  ],
+  [
+   "ls20-L7-scored",
+   "whole_level",
+   1
+  ],
+  [
+   "wa30-L7-second",
+   "whole_level_no_notes",
+   0
+  ],
+  [
+   "tn36-L7-scored",
+   "whole_level_max",
+   0
+  ],
+  [
+   "lf52-L6-scored",
+   "as_now",
+   0
+  ],
+  [
+   "sc25-L4-scored",
+   "whole_level_max",
+   1
+  ],
+  [
+   "su15-L5-scored",
+   "whole_level_max",
+   2
+  ],
+  [
+   "wa30-L7-scored",
+   "whole_level_no_notes",
+   1
+  ],
+  [
+   "sp80-L4-scored",
+   "as_now",
+   2
+  ],
+  [
+   "wa30-L7-scored",
+   "as_now",
+   2
+  ],
+  [
+   "tn36-L7-scored",
+   "whole_level_max",
+   1
+  ],
+  [
+   "tr87-L2-second",
+   "whole_level_no_notes",
+   1
+  ],
+  [
+   "sp80-L4-scored",
+   "whole_level_no_notes",
+   1
+  ],
+  [
+   "sk48-L4-second",
+   "whole_level_max",
+   0
+  ],
+  [
+   "tr87-L3-second",
+   "whole_level",
+   2
+  ],
+  [
+   "ls20-L5-scored",
+   "whole_level",
+   0
+  ],
+  [
+   "ls20-L7-scored",
+   "as_now",
+   0
+  ],
+  [
+   "tr87-L3-second",
+   "whole_level",
+   0
+  ],
+  [
+   "sk48-L4-second",
+   "whole_level_no_notes",
+   2
+  ],
+  [
+   "sk48-L4-second",
+   "whole_level",
+   0
+  ],
+  [
+   "wa30-L7-scored",
+   "whole_level_max",
+   0
+  ],
+  [
+   "sk48-L4-second",
+   "as_now",
+   0
+  ],
+  [
+   "tr87-L3-second",
+   "whole_level_max",
+   1
+  ],
+  [
+   "wa30-L7-scored",
+   "whole_level_no_notes",
+   2
+  ],
+  [
+   "tr87-L3-second",
+   "whole_level_max",
+   0
+  ],
+  [
+   "lf52-L9-second",
+   "whole_level_max",
+   1
+  ],
+  [
+   "lf52-L9-second",
+   "whole_level_no_notes",
+   2
+  ],
+  [
+   "sk48-L4-second",
+   "whole_level_max",
+   1
+  ],
+  [
+   "su15-L5-scored",
+   "whole_level_no_notes",
+   1
+  ],
+  [
+   "sc25-L1-second",
+   "as_now",
+   0
+  ],
+  [
+   "ls20-L5-scored",
+   "whole_level_no_notes",
+   2
+  ],
+  [
+   "sc25-L4-scored",
+   "whole_level_max",
+   2
+  ],
+  [
+   "lf52-L6-scored",
+   "whole_level_max",
+   0
+  ],
+  [
+   "sc25-L1-second",
+   "whole_level",
+   1
+  ],
+  [
+   "lf52-L6-scored",
+   "whole_level_no_notes",
+   0
+  ],
+  [
+   "tn36-L7-scored",
+   "as_now",
+   2
+  ],
+  [
+   "sc25-L1-second",
+   "whole_level_max",
+   1
+  ],
+  [
+   "lf52-L9-second",
+   "whole_level",
+   2
+  ],
+  [
+   "sc25-L4-scored",
+   "whole_level_no_notes",
+   0
+  ],
+  [
+   "tr87-L2-second",
+   "whole_level_no_notes",
+   0
+  ],
+  [
+   "ls20-L5-scored",
+   "as_now",
+   0
+  ],
+  [
+   "tr87-L3-second",
+   "as_now",
+   0
+  ],
+  [
+   "lf52-L6-scored",
+   "whole_level_max",
+   1
+  ],
+  [
+   "su15-L5-scored",
+   "whole_level",
+   2
+  ],
+  [
+   "ls20-L5-scored",
+   "whole_level",
+   2
+  ],
+  [
+   "sc25-L4-scored",
+   "whole_level",
+   2
+  ],
+  [
+   "ls20-L5-scored",
+   "whole_level_max",
+   2
+  ],
+  [
+   "wa30-L7-second",
+   "whole_level",
+   1
+  ],
+  [
+   "sk48-L4-second",
+   "whole_level_no_notes",
+   0
+  ],
+  [
+   "sc25-L1-second",
+   "whole_level_no_notes",
+   1
+  ],
+  [
+   "wa30-L7-second",
+   "as_now",
+   2
+  ],
+  [
+   "ka59-L6-second",
+   "whole_level_max",
+   2
+  ],
+  [
+   "ka59-L6-second",
+   "whole_level_max",
+   1
+  ],
+  [
+   "su15-L5-scored",
+   "whole_level_max",
+   1
+  ],
+  [
+   "sk48-L4-second",
+   "whole_level",
+   2
+  ],
+  [
+   "tn36-L1-scored",
+   "whole_level",
+   1
+  ],
+  [
+   "tn36-L7-scored",
+   "whole_level_no_notes",
+   2
+  ],
+  [
+   "ls20-L7-scored",
+   "as_now",
+   2
+  ],
+  [
+   "tr87-L2-second",
+   "whole_level",
+   0
+  ],
+  [
+   "tn36-L1-scored",
+   "as_now",
+   2
+  ],
+  [
+   "lf52-L6-scored",
+   "whole_level",
+   1
+  ],
+  [
+   "sp80-L4-scored",
+   "whole_level",
+   0
+  ],
+  [
+   "sp80-L4-scored",
+   "whole_level_max",
+   1
+  ],
+  [
+   "wa30-L7-scored",
+   "as_now",
+   1
+  ],
+  [
+   "ls20-L5-scored",
+   "whole_level_max",
+   1
+  ],
+  [
+   "lf52-L9-second",
+   "as_now",
+   0
+  ],
+  [
+   "tn36-L7-scored",
+   "whole_level_no_notes",
+   0
+  ],
+  [
+   "sp80-L4-scored",
+   "whole_level_max",
+   0
+  ],
+  [
+   "tn36-L7-scored",
+   "whole_level_no_notes",
+   1
+  ],
+  [
+   "ls20-L7-scored",
+   "whole_level",
+   0
+  ],
+  [
+   "sc25-L4-scored",
+   "whole_level_max",
+   0
+  ],
+  [
+   "sc25-L4-scored",
+   "as_now",
+   2
+  ],
+  [
+   "ls20-L5-scored",
+   "whole_level_no_notes",
+   1
+  ],
+  [
+   "tn36-L1-scored",
+   "whole_level_max",
+   1
+  ],
+  [
+   "wa30-L7-scored",
+   "whole_level_no_notes",
+   0
+  ],
+  [
+   "su15-L5-scored",
+   "as_now",
+   1
+  ],
+  [
+   "tn36-L1-scored",
+   "as_now",
+   0
+  ],
+  [
+   "sc25-L1-second",
+   "whole_level",
+   2
+  ],
+  [
+   "sc25-L1-second",
+   "as_now",
+   1
+  ],
+  [
+   "tn36-L7-scored",
+   "whole_level",
+   1
+  ],
+  [
+   "tr87-L2-second",
+   "whole_level",
+   1
+  ],
+  [
+   "ls20-L7-scored",
+   "whole_level_no_notes",
+   1
+  ],
+  [
+   "tr87-L2-second",
+   "as_now",
+   2
+  ],
+  [
+   "sc25-L4-scored",
+   "whole_level",
+   1
+  ],
+  [
+   "lf52-L9-second",
+   "whole_level_max",
+   0
+  ],
+  [
+   "sc25-L1-second",
+   "whole_level_no_notes",
+   0
+  ],
+  [
+   "sp80-L4-scored",
+   "whole_level_no_notes",
+   0
+  ],
+  [
+   "sc25-L1-second",
+   "whole_level_max",
+   2
+  ],
+  [
+   "ls20-L5-scored",
+   "whole_level_no_notes",
+   0
+  ],
+  [
+   "wa30-L7-scored",
+   "whole_level",
+   0
+  ],
+  [
+   "tr87-L2-second",
+   "whole_level_max",
+   0
+  ],
+  [
+   "sc25-L1-second",
+   "whole_level_no_notes",
+   2
+  ],
+  [
+   "sp80-L4-scored",
+   "whole_level_no_notes",
+   2
+  ],
+  [
+   "lf52-L9-second",
+   "whole_level_max",
+   2
+  ],
+  [
+   "sk48-L4-second",
+   "whole_level_no_notes",
+   1
+  ],
+  [
+   "ls20-L7-scored",
+   "whole_level",
+   2
+  ],
+  [
+   "lf52-L6-scored",
+   "whole_level",
+   0
+  ],
+  [
+   "tr87-L2-second",
+   "whole_level",
+   2
+  ],
+  [
+   "ls20-L5-scored",
+   "as_now",
+   2
+  ],
+  [
+   "lf52-L9-second",
+   "as_now",
+   1
+  ],
+  [
+   "lf52-L9-second",
+   "whole_level",
+   1
+  ],
+  [
+   "ls20-L7-scored",
+   "whole_level_no_notes",
+   2
+  ],
+  [
+   "lf52-L9-second",
+   "as_now",
+   2
+  ],
+  [
+   "ls20-L7-scored",
+   "whole_level_max",
+   0
+  ],
+  [
+   "tn36-L7-scored",
+   "as_now",
+   0
+  ],
+  [
+   "sc25-L4-scored",
+   "whole_level",
+   0
+  ],
+  [
+   "wa30-L7-scored",
+   "whole_level",
+   2
+  ],
+  [
+   "tn36-L7-scored",
+   "as_now",
+   1
+  ],
+  [
+   "tn36-L1-scored",
+   "whole_level_max",
+   0
+  ],
+  [
+   "ls20-L7-scored",
+   "whole_level_no_notes",
+   0
+  ],
+  [
+   "tr87-L2-second",
+   "whole_level_max",
+   1
+  ],
+  [
+   "ka59-L6-second",
+   "as_now",
+   2
+  ],
+  [
+   "lf52-L9-second",
+   "whole_level",
+   0
+  ],
+  [
+   "lf52-L6-scored",
+   "whole_level",
+   2
+  ],
+  [
+   "wa30-L7-second",
+   "whole_level_max",
+   2
+  ],
+  [
+   "ls20-L5-scored",
+   "whole_level_max",
+   0
+  ],
+  [
+   "sk48-L4-second",
+   "whole_level_max",
+   2
+  ],
+  [
+   "lf52-L9-second",
+   "whole_level_no_notes",
+   1
+  ],
+  [
+   "tn36-L7-scored",
+   "whole_level",
+   2
+  ],
+  [
+   "su15-L5-scored",
+   "whole_level_no_notes",
+   0
+  ],
+  [
+   "wa30-L7-second",
+   "as_now",
+   1
+  ],
+  [
+   "sk48-L4-second",
+   "as_now",
+   2
+  ],
+  [
+   "ka59-L6-second",
+   "whole_level",
+   0
+  ],
+  [
+   "sc25-L4-scored",
+   "whole_level_no_notes",
+   1
+  ],
+  [
+   "tn36-L1-scored",
+   "whole_level_no_notes",
+   1
+  ],
+  [
+   "sc25-L4-scored",
+   "whole_level_no_notes",
+   2
+  ],
+  [
+   "wa30-L7-second",
+   "whole_level",
+   2
+  ],
+  [
+   "lf52-L6-scored",
+   "whole_level_no_notes",
+   2
+  ],
+  [
+   "sk48-L4-second",
+   "as_now",
+   1
+  ],
+  [
+   "su15-L5-scored",
+   "as_now",
+   2
+  ],
+  [
+   "wa30-L7-second",
+   "whole_level",
+   0
+  ],
+  [
+   "tn36-L1-scored",
+   "whole_level_no_notes",
+   0
+  ],
+  [
+   "wa30-L7-second",
+   "as_now",
+   0
+  ],
+  [
+   "ka59-L6-second",
+   "whole_level_no_notes",
+   0
+  ],
+  [
+   "ls20-L7-scored",
+   "whole_level_max",
+   2
+  ],
+  [
+   "tr87-L2-second",
+   "whole_level_max",
+   2
+  ],
+  [
+   "tn36-L1-scored",
+   "as_now",
+   1
+  ],
+  [
+   "sk48-L4-second",
+   "whole_level",
+   1
+  ],
+  [
+   "ka59-L6-second",
+   "whole_level_no_notes",
+   1
+  ],
+  [
+   "ls20-L7-scored",
+   "whole_level_max",
+   1
+  ],
+  [
+   "ka59-L6-second",
+   "whole_level",
+   1
+  ],
+  [
+   "tr87-L2-second",
+   "as_now",
+   1
+  ],
+  [
+   "sc25-L1-second",
+   "as_now",
+   2
+  ],
+  [
+   "tn36-L7-scored",
+   "whole_level_max",
+   2
+  ],
+  [
+   "tr87-L3-second",
+   "whole_level_no_notes",
+   1
+  ],
+  [
+   "ka59-L6-second",
+   "as_now",
+   0
+  ],
+  [
+   "tn36-L1-scored",
+   "whole_level_max",
+   2
+  ],
+  [
+   "su15-L5-scored",
+   "whole_level",
+   0
+  ],
+  [
+   "tr87-L3-second",
+   "whole_level_no_notes",
+   0
+  ],
+  [
+   "wa30-L7-second",
+   "whole_level_no_notes",
+   2
+  ],
+  [
+   "lf52-L6-scored",
+   "as_now",
+   2
+  ],
+  [
+   "sp80-L4-scored",
+   "whole_level",
+   1
+  ],
+  [
+   "tn36-L1-scored",
+   "whole_level",
+   2
+  ],
+  [
+   "sc25-L4-scored",
+   "as_now",
+   0
+  ],
+  [
+   "tr87-L3-second",
+   "whole_level_no_notes",
+   2
+  ],
+  [
+   "su15-L5-scored",
+   "whole_level",
+   1
+  ],
+  [
+   "tr87-L2-second",
+   "whole_level_no_notes",
+   2
+  ],
+  [
+   "wa30-L7-scored",
+   "whole_level_max",
+   1
+  ],
+  [
+   "wa30-L7-scored",
+   "whole_level_max",
+   2
+  ],
+  [
+   "tr87-L3-second",
+   "as_now",
+   2
+  ],
+  [
+   "tr87-L2-second",
+   "as_now",
+   0
+  ],
+  [
+   "wa30-L7-scored",
+   "as_now",
+   0
+  ],
+  [
+   "ka59-L6-second",
+   "as_now",
+   1
+  ],
+  [
+   "tr87-L3-second",
+   "as_now",
+   1
+  ],
+  [
+   "wa30-L7-second",
+   "whole_level_no_notes",
+   1
+  ],
+  [
+   "tr87-L3-second",
+   "whole_level_max",
+   2
+  ],
+  [
+   "lf52-L6-scored",
+   "whole_level_no_notes",
+   1
+  ],
+  [
+   "tn36-L1-scored",
+   "whole_level_no_notes",
+   2
+  ],
+  [
+   "tn36-L7-scored",
+   "whole_level",
+   0
+  ],
+  [
+   "sp80-L4-scored",
+   "as_now",
+   0
+  ],
+  [
+   "sc25-L4-scored",
+   "as_now",
+   1
+  ],
+  [
+   "lf52-L6-scored",
+   "as_now",
+   1
+  ],
+  [
+   "ls20-L5-scored",
+   "as_now",
+   1
+  ],
+  [
+   "tn36-L1-scored",
+   "whole_level",
+   0
+  ],
+  [
+   "lf52-L6-scored",
+   "whole_level_max",
+   2
+  ],
+  [
+   "ka59-L6-second",
+   "whole_level_max",
+   0
+  ],
+  [
+   "tr87-L3-second",
+   "whole_level",
+   1
+  ],
+  [
+   "ls20-L7-scored",
+   "as_now",
+   1
+  ],
+  [
+   "wa30-L7-second",
+   "whole_level_max",
+   1
+  ],
+  [
+   "sc25-L1-second",
+   "whole_level_max",
+   0
+  ],
+  [
+   "sp80-L4-scored",
+   "whole_level",
+   2
+  ],
+  [
+   "ka59-L6-second",
+   "whole_level_no_notes",
+   2
+  ],
+  [
+   "ls20-L5-scored",
+   "whole_level",
+   1
+  ],
+  [
+   "sc25-L1-second",
+   "whole_level",
+   0
+  ],
+  [
+   "wa30-L7-scored",
+   "whole_level",
+   1
+  ],
+  [
+   "su15-L5-scored",
+   "as_now",
+   0
+  ],
+  [
+   "ka59-L6-second",
+   "whole_level",
+   2
+  ]
+ ],
+ "calls": 192,
+ "code_sha256": "03c4c94ffe55c8f0df609d0087f2a5adf1de702c5831c471141908cbea1b24ac",
+ "schema": {
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+   "why",
+   "plan"
+  ],
+  "properties": {
+   "why": {
+    "type": "string",
+    "minLength": 1,
+    "maxLength": 1500
+   },
+   "plan": {
+    "type": "array",
+    "minItems": 1,
+    "maxItems": 200,
+    "items": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "action_id",
+      "action_data"
+     ],
+     "properties": {
+      "action_id": {
+       "type": "integer",
+       "minimum": 0,
+       "maximum": 7
+      },
+      "action_data": {
+       "type": "object",
+       "additionalProperties": false,
+       "properties": {
+        "x": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 63
+        },
+        "y": {
+         "type": "integer",
+         "minimum": 0,
+         "maximum": 63
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

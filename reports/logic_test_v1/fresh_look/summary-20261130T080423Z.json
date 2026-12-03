@@ -1,0 +1,721 @@
+{
+ "stamp": "20261130T080423Z",
+ "rule": "Sixteen positions, one run each with the fresh look and one without (the control), both from the same position with the same notes, both ended when the level is completed or after 100 more actions. Compared: the run with the fresh look and the control. Measure: whether the level was completed. Counted: the 14 positions the solve test counted; sc25 level 4 and sk48 level 4, the levels that test was designed from, are given apart. \"better\": the fresh look completes the level at 4 or more positions beyond those where only the other side does. \"worse\": the reverse. Anything else: \"no detectable difference\". Beside it, not part of the rule: the actions each side needed where both completed the level. One run a position on each side: a difference at a single position may be chance. All 16 positions were used to design the switch, so the reading is about these positions only. No run is played again because of its result; a run that stops early is continued from its own saved replies.",
+ "further": 100,
+ "compared_with": "control",
+ "runs": [
+  {
+   "position": "ka59-L6-second",
+   "designed_on": false,
+   "saved_run_itself": {
+    "completed": true,
+    "further_actions": 53
+   },
+   "other_run": "completed it in 115",
+   "fresh_look": {
+    "run": "fresh-ka59-L6-second-fresh_look-20261130T080423Z",
+    "state": "done",
+    "completed": true,
+    "further_actions": 70,
+    "actions_in_all": 448,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 0,
+    "tokens_of_normal_turns": 0,
+    "thinking_tokens_of_normal_turns": 0,
+    "looks": [
+     {
+      "at_action": 378,
+      "listed": 70,
+      "seconds": 312,
+      "thinking_tokens": 25781,
+      "sent": 70,
+      "ended": "the level was completed"
+     }
+    ],
+    "parts": 1
+   },
+   "control": {
+    "run": "fresh-ka59-L6-second-control-20261130T080423Z",
+    "state": "done",
+    "completed": true,
+    "further_actions": 53,
+    "actions_in_all": 431,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 53,
+    "tokens_of_normal_turns": 998952,
+    "thinking_tokens_of_normal_turns": 45615,
+    "looks": [],
+    "parts": 1
+   }
+  },
+  {
+   "position": "lf52-L6-scored",
+   "designed_on": false,
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 885
+   },
+   "other_run": "completed it in 156",
+   "fresh_look": {
+    "run": "fresh-lf52-L6-scored-fresh_look-20261130T080423Z",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 565,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 58,
+    "tokens_of_normal_turns": 1404959,
+    "thinking_tokens_of_normal_turns": 81405,
+    "looks": [
+     {
+      "at_action": 465,
+      "listed": 43,
+      "seconds": 282,
+      "thinking_tokens": 22114,
+      "sent": 43,
+      "ended": "every action of the list was sent"
+     }
+    ],
+    "parts": 1
+   },
+   "control": {
+    "run": "fresh-lf52-L6-scored-control-20261130T080423Z",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 565,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 104,
+    "tokens_of_normal_turns": 2632078,
+    "thinking_tokens_of_normal_turns": 174153,
+    "looks": [],
+    "parts": 1
+   }
+  },
+  {
+   "position": "lf52-L9-second",
+   "designed_on": false,
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 269
+   },
+   "other_run": "did not reach it",
+   "fresh_look": {
+    "run": "fresh-lf52-L9-second-fresh_look-20261130T080423Z",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 1138,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 100,
+    "tokens_of_normal_turns": 2410570,
+    "thinking_tokens_of_normal_turns": 198968,
+    "looks": [
+     {
+      "at_action": 1038,
+      "passed_over": "TransportFailure: Claude Code reported an error: API Error: Opus 5.5's safeguards flagged this message (https://www.anthropic.com/legal/aup). This sometimes happens with safe, no"
+     }
+    ],
+    "parts": 1
+   },
+   "control": {
+    "run": "fresh-lf52-L9-second-control-20261130T080423Z",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 1138,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 100,
+    "tokens_of_normal_turns": 2378677,
+    "thinking_tokens_of_normal_turns": 196045,
+    "looks": [],
+    "parts": 1
+   }
+  },
+  {
+   "position": "ls20-L5-scored",
+   "designed_on": false,
+   "saved_run_itself": {
+    "completed": true,
+    "further_actions": 35
+   },
+   "other_run": "completed it in 48",
+   "fresh_look": {
+    "run": "fresh-ls20-L5-scored-fresh_look-20261130T080423Z",
+    "state": "done",
+    "completed": true,
+    "further_actions": 33,
+    "actions_in_all": 380,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 1,
+    "tokens_of_normal_turns": 19054,
+    "thinking_tokens_of_normal_turns": 1088,
+    "looks": [
+     {
+      "at_action": 347,
+      "listed": 32,
+      "seconds": 202,
+      "thinking_tokens": 18911,
+      "sent": 32,
+      "ended": "every action of the list was sent"
+     }
+    ],
+    "parts": 1
+   },
+   "control": {
+    "run": "fresh-ls20-L5-scored-control-20261130T080423Z",
+    "state": "done",
+    "completed": true,
+    "further_actions": 31,
+    "actions_in_all": 378,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 32,
+    "tokens_of_normal_turns": 632999,
+    "thinking_tokens_of_normal_turns": 50153,
+    "looks": [],
+    "parts": 1
+   }
+  },
+  {
+   "position": "ls20-L7-scored",
+   "designed_on": false,
+   "saved_run_itself": null,
+   "other_run": "completed it in 262",
+   "fresh_look": {
+    "run": "fresh-ls20-L7-scored-fresh_look-20261130T080423Z",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 895,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 87,
+    "tokens_of_normal_turns": 1627680,
+    "thinking_tokens_of_normal_turns": 153673,
+    "looks": [
+     {
+      "at_action": 795,
+      "listed": 12,
+      "seconds": 285,
+      "thinking_tokens": 26051,
+      "sent": 12,
+      "ended": "every action of the list was sent"
+     }
+    ],
+    "parts": 1
+   },
+   "control": {
+    "run": "fresh-ls20-L7-scored-control-20261130T080423Z",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 895,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 102,
+    "tokens_of_normal_turns": 1896716,
+    "thinking_tokens_of_normal_turns": 186840,
+    "looks": [],
+    "parts": 1
+   }
+  },
+  {
+   "position": "sc25-L4-scored",
+   "designed_on": true,
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 142
+   },
+   "other_run": "did not reach it",
+   "fresh_look": {
+    "run": "fresh-sc25-L4-scored-fresh_look-20261130T080423Z",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 308,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 65,
+    "tokens_of_normal_turns": 1260483,
+    "thinking_tokens_of_normal_turns": 66167,
+    "looks": [
+     {
+      "at_action": 208,
+      "listed": 39,
+      "seconds": 279,
+      "thinking_tokens": 24583,
+      "sent": 39,
+      "ended": "every action of the list was sent"
+     }
+    ],
+    "parts": 1
+   },
+   "control": {
+    "run": "fresh-sc25-L4-scored-control-20261130T080423Z",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 308,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 102,
+    "tokens_of_normal_turns": 2023082,
+    "thinking_tokens_of_normal_turns": 157107,
+    "looks": [],
+    "parts": 1
+   }
+  },
+  {
+   "position": "sc25-L1-second",
+   "designed_on": false,
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 250
+   },
+   "other_run": "completed it in 51",
+   "fresh_look": {
+    "run": "fresh-sc25-L1-second-fresh_look-20261130T080423Z",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 200,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 0,
+    "tokens_of_normal_turns": 0,
+    "thinking_tokens_of_normal_turns": 0,
+    "looks": [
+     {
+      "at_action": 100,
+      "listed": 177,
+      "seconds": 270,
+      "thinking_tokens": 21312,
+      "sent": 100
+     }
+    ],
+    "parts": 1
+   },
+   "control": {
+    "run": "fresh-sc25-L1-second-control-20261130T080423Z",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 200,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 106,
+    "tokens_of_normal_turns": 2024439,
+    "thinking_tokens_of_normal_turns": 203942,
+    "looks": [],
+    "parts": 1
+   }
+  },
+  {
+   "position": "sk48-L4-second",
+   "designed_on": true,
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 814
+   },
+   "other_run": "completed it in 87",
+   "fresh_look": {
+    "run": "fresh-sk48-L4-second-fresh_look-20261130T080423Z",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 386,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 97,
+    "tokens_of_normal_turns": 1989724,
+    "thinking_tokens_of_normal_turns": 341437,
+    "looks": [
+     {
+      "at_action": 286,
+      "listed": 10,
+      "seconds": 758,
+      "thinking_tokens": 71208,
+      "sent": 10,
+      "ended": "every action of the list was sent"
+     }
+    ],
+    "parts": 1
+   },
+   "control": {
+    "run": "fresh-sk48-L4-second-control-20261130T080423Z-c1",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 386,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 102,
+    "tokens_of_normal_turns": 2208688,
+    "thinking_tokens_of_normal_turns": 481587,
+    "looks": [],
+    "parts": 2
+   }
+  },
+  {
+   "position": "sp80-L4-scored",
+   "designed_on": false,
+   "saved_run_itself": {
+    "completed": true,
+    "further_actions": 40
+   },
+   "other_run": "completed it in 105",
+   "fresh_look": {
+    "run": "fresh-sp80-L4-scored-fresh_look-20261130T080423Z",
+    "state": "done",
+    "completed": true,
+    "further_actions": 37,
+    "actions_in_all": 282,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 0,
+    "tokens_of_normal_turns": 0,
+    "thinking_tokens_of_normal_turns": 0,
+    "looks": [
+     {
+      "at_action": 245,
+      "listed": 37,
+      "seconds": 200,
+      "thinking_tokens": 17482,
+      "sent": 37,
+      "ended": "the level was completed"
+     }
+    ],
+    "parts": 1
+   },
+   "control": {
+    "run": "fresh-sp80-L4-scored-control-20261130T080423Z",
+    "state": "done",
+    "completed": true,
+    "further_actions": 43,
+    "actions_in_all": 288,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 43,
+    "tokens_of_normal_turns": 847009,
+    "thinking_tokens_of_normal_turns": 38373,
+    "looks": [],
+    "parts": 1
+   }
+  },
+  {
+   "position": "su15-L5-scored",
+   "designed_on": false,
+   "saved_run_itself": {
+    "completed": true,
+    "further_actions": 26
+   },
+   "other_run": "completed it in 59",
+   "fresh_look": {
+    "run": "fresh-su15-L5-scored-fresh_look-20261130T080423Z",
+    "state": "done",
+    "completed": true,
+    "further_actions": 58,
+    "actions_in_all": 230,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 48,
+    "tokens_of_normal_turns": 1086673,
+    "thinking_tokens_of_normal_turns": 158607,
+    "looks": [
+     {
+      "at_action": 172,
+      "listed": 11,
+      "seconds": 339,
+      "thinking_tokens": 31383,
+      "sent": 11,
+      "ended": "every action of the list was sent"
+     }
+    ],
+    "parts": 1
+   },
+   "control": {
+    "run": "fresh-su15-L5-scored-control-20261130T080423Z",
+    "state": "done",
+    "completed": true,
+    "further_actions": 51,
+    "actions_in_all": 223,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 54,
+    "tokens_of_normal_turns": 1203571,
+    "thinking_tokens_of_normal_turns": 116174,
+    "looks": [],
+    "parts": 1
+   }
+  },
+  {
+   "position": "tn36-L1-scored",
+   "designed_on": false,
+   "saved_run_itself": {
+    "completed": true,
+    "further_actions": 22
+   },
+   "other_run": "completed it in 34",
+   "fresh_look": {
+    "run": "fresh-tn36-L1-scored-fresh_look-20261130T080423Z",
+    "state": "done",
+    "completed": true,
+    "further_actions": 3,
+    "actions_in_all": 103,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 0,
+    "tokens_of_normal_turns": 0,
+    "thinking_tokens_of_normal_turns": 0,
+    "looks": [
+     {
+      "at_action": 100,
+      "listed": 39,
+      "seconds": 141,
+      "thinking_tokens": 12446,
+      "sent": 3,
+      "ended": "the level was completed"
+     }
+    ],
+    "parts": 1
+   },
+   "control": {
+    "run": "fresh-tn36-L1-scored-control-20261130T080423Z",
+    "state": "done",
+    "completed": true,
+    "further_actions": 10,
+    "actions_in_all": 110,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 10,
+    "tokens_of_normal_turns": 166628,
+    "thinking_tokens_of_normal_turns": 9549,
+    "looks": [],
+    "parts": 1
+   }
+  },
+  {
+   "position": "tn36-L7-scored",
+   "designed_on": false,
+   "saved_run_itself": null,
+   "other_run": "completed it in 62",
+   "fresh_look": {
+    "run": "fresh-tn36-L7-scored-fresh_look-20261130T080423Z",
+    "state": "done",
+    "completed": true,
+    "further_actions": 59,
+    "actions_in_all": 399,
+    "final_state": "WIN",
+    "normal_turns_answered": 39,
+    "tokens_of_normal_turns": 832582,
+    "thinking_tokens_of_normal_turns": 115966,
+    "looks": [
+     {
+      "at_action": 340,
+      "listed": 22,
+      "seconds": 512,
+      "thinking_tokens": 50351,
+      "sent": 22,
+      "ended": "every action of the list was sent"
+     }
+    ],
+    "parts": 1
+   },
+   "control": {
+    "run": "fresh-tn36-L7-scored-control-20261130T080423Z-c1",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 440,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 101,
+    "tokens_of_normal_turns": 2150536,
+    "thinking_tokens_of_normal_turns": 306021,
+    "looks": [],
+    "parts": 2
+   }
+  },
+  {
+   "position": "tr87-L2-second",
+   "designed_on": false,
+   "saved_run_itself": {
+    "completed": true,
+    "further_actions": 17
+   },
+   "other_run": "completed it in 43",
+   "fresh_look": {
+    "run": "fresh-tr87-L2-second-fresh_look-20261130T080423Z",
+    "state": "done",
+    "completed": true,
+    "further_actions": 26,
+    "actions_in_all": 187,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 28,
+    "tokens_of_normal_turns": 666737,
+    "thinking_tokens_of_normal_turns": 159379,
+    "looks": [
+     {
+      "at_action": 161,
+      "passed_over": "TransportFailure: Claude Code reported an error: API Error: Opus 5.5's safeguards flagged this message (https://www.anthropic.com/legal/aup). This sometimes happens with safe, no"
+     }
+    ],
+    "parts": 1
+   },
+   "control": {
+    "run": "fresh-tr87-L2-second-control-20261130T080423Z-c1",
+    "state": "done",
+    "completed": true,
+    "further_actions": 17,
+    "actions_in_all": 178,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 19,
+    "tokens_of_normal_turns": 458475,
+    "thinking_tokens_of_normal_turns": 113138,
+    "looks": [],
+    "parts": 2
+   }
+  },
+  {
+   "position": "tr87-L3-second",
+   "designed_on": false,
+   "saved_run_itself": {
+    "completed": true,
+    "further_actions": 80
+   },
+   "other_run": "completed it in 43",
+   "fresh_look": {
+    "run": "fresh-tr87-L3-second-fresh_look-20261130T080423Z",
+    "state": "done",
+    "completed": true,
+    "further_actions": 6,
+    "actions_in_all": 284,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 0,
+    "tokens_of_normal_turns": 0,
+    "thinking_tokens_of_normal_turns": 0,
+    "looks": [
+     {
+      "at_action": 278,
+      "listed": 6,
+      "seconds": 497,
+      "thinking_tokens": 57918,
+      "sent": 6,
+      "ended": "the level was completed"
+     }
+    ],
+    "parts": 1
+   },
+   "control": {
+    "run": "fresh-tr87-L3-second-control-20261130T080423Z-c2",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 378,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 102,
+    "tokens_of_normal_turns": 2876048,
+    "thinking_tokens_of_normal_turns": 778340,
+    "looks": [],
+    "parts": 3
+   }
+  },
+  {
+   "position": "wa30-L7-scored",
+   "designed_on": false,
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 802
+   },
+   "other_run": "completed it in 500",
+   "fresh_look": {
+    "run": "fresh-wa30-L7-scored-fresh_look-20261130T080423Z",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 858,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 92,
+    "tokens_of_normal_turns": 1874537,
+    "thinking_tokens_of_normal_turns": 127032,
+    "looks": [
+     {
+      "at_action": 758,
+      "listed": 7,
+      "seconds": 59,
+      "thinking_tokens": 4266,
+      "sent": 7,
+      "ended": "every action of the list was sent"
+     }
+    ],
+    "parts": 1
+   },
+   "control": {
+    "run": "fresh-wa30-L7-scored-control-20261130T080423Z",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 858,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 101,
+    "tokens_of_normal_turns": 2047911,
+    "thinking_tokens_of_normal_turns": 127205,
+    "looks": [],
+    "parts": 1
+   }
+  },
+  {
+   "position": "wa30-L7-second",
+   "designed_on": false,
+   "saved_run_itself": {
+    "completed": false,
+    "further_actions": 381
+   },
+   "other_run": "completed it in 921",
+   "fresh_look": {
+    "run": "fresh-wa30-L7-second-fresh_look-20261130T080423Z",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 761,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 103,
+    "tokens_of_normal_turns": 2077658,
+    "thinking_tokens_of_normal_turns": 128971,
+    "looks": [
+     {
+      "at_action": 661,
+      "passed_over": "TransportFailure: Claude Code reported an error: API Error: Opus 5.5's safeguards flagged this message (https://www.anthropic.com/legal/aup). This sometimes happens with safe, no"
+     }
+    ],
+    "parts": 1
+   },
+   "control": {
+    "run": "fresh-wa30-L7-second-control-20261130T080423Z",
+    "state": "done",
+    "completed": false,
+    "further_actions": 100,
+    "actions_in_all": 761,
+    "final_state": "NOT_FINISHED",
+    "normal_turns_answered": 102,
+    "tokens_of_normal_turns": 2014879,
+    "thinking_tokens_of_normal_turns": 109492,
+    "looks": [],
+    "parts": 1
+   }
+  }
+ ],
+ "not_ended": [],
+ "counted": {
+  "positions_compared": 14,
+  "completed": {
+   "fresh_look": 8,
+   "control": 6
+  },
+  "only_the_fresh_look_completed": 2,
+  "only_the_other_side_completed": 0,
+  "actions_where_both_completed": {
+   "fresh_look": 227,
+   "control": 205
+  },
+  "reading": "no detectable difference"
+ },
+ "designed_on": {
+  "positions_compared": 2,
+  "completed": {
+   "fresh_look": 0,
+   "control": 0
+  },
+  "only_the_fresh_look_completed": 0,
+  "only_the_other_side_completed": 0,
+  "actions_where_both_completed": {
+   "fresh_look": 0,
+   "control": 0
+  }
+ }
+}
