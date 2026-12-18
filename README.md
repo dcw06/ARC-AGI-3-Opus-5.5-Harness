@@ -1,17 +1,29 @@
 # ARC-AGI-3 Opus 5.5 Harness
 
-A harness that plays the 25 public [ARC-AGI-3](https://arcprize.org) games with Claude Opus 5.5. The model is
-asked once per action, has no tools, and gets no hints about any game. On top of a plain baseline the harness adds
-four layers of memory and evidence that the model builds for itself while it plays.
+This harness plays the 25 public [ARC-AGI-3](https://arcprize.org) games with Claude Opus 5.5.
+The model chooses actions from board observations and the evidence it collects during play.
+Its memory carries across levels and resets within a game. Each new game starts with empty memory.
 
-With the layers on, the official scorecard score goes from **46.20** to **85.37**, under the same action cap
-per game.
+## December 2026 update
 
-The paper that reports these results is in [`paper/`](paper/): the
-[PDF](paper/Dai_Layered_Memory_for_ARC-AGI-3_Agents.pdf), its LaTeX source and data, and a script that recomputes
-its numbers.
+The 16-rule harness scored **94.01% locally**. It solved **23 of 25 games** and completed
+**181 of 183 levels** in 10,951 actions. Only BP35 level 9 and LS20 level 7 remained unsolved.
 
-## Results
+The updated [runner](research/level_brief_v1/alternative_runs.py) keeps up to 16 rules.
+It remembers how objects responded under different conditions, tracks unfinished experiments
+and checks proposed rule changes against earlier observations. Some public games informed
+these changes, so this is a development-set result.
+
+- [Local scores and action budgets by game](reports/level_brief_v1/local_16rules_20261217/README.md)
+- [Per-level results, human baselines and source hashes](reports/level_brief_v1/local_16rules_20261217/results.json)
+- [ARC scorecard for the recorded actions](https://arcprize.org/scorecards/31de0c83-5db9-4ab9-8b3c-f098aaab1d69)
+
+## Original paper results
+
+The paper compares the baseline (**46.20%**) with the original layered harness (**85.37%**)
+under the same per-game action caps. The tables below describe that experiment. The
+[paper](paper/Dai_Layered_Memory_for_ARC-AGI-3_Agents.pdf), [source, data and verification scripts](paper/)
+and [original code](https://github.com/dcw06/ARC-AGI-3-Opus-5.5-Harness/tree/e47281bde34c749c7301feed8c59e47eb9e362b6) remain available.
 
 | | Baseline | With the layers |
 |---|---|---|
@@ -68,7 +80,7 @@ Three games halted before their cap because the model's reply to one turn kept r
 240-second limit (tr87, bp35, s5i5). They are counted where they stopped. s5i5 is the one game that did worse than
 the baseline, which had won it.
 
-## How it works
+## How the original harness works
 
 **Baseline.** Every turn the model receives the board as text, the last eight transitions, and up to eight
 hypotheses it wrote itself. It returns one action and its updated hypotheses as JSON. The harness checks that the
@@ -86,7 +98,7 @@ action is legal and sends it. Nothing is kept between games.
 Everything in these layers is written by the model from its own play, or derived by the harness from the boards.
 None of it is checked against the game's real rules.
 
-## How the comparison was made
+## How the paper's comparison was made
 
 - All 25 public games, the same action cap per game on both sides (the human action count for the game), the same
   model and harness code, one run per game.
@@ -155,16 +167,22 @@ Requirements: Python 3.12, the packages in `requirements.txt`, and the Claude Co
 subscription (every model call counts against that plan's usage limits). Sending a scorecard also needs an ARC API
 key in `.env` as `ARC_API_KEY=...`.
 
-```
-python -m unittest tests.test_claude_arc_v1 tests.test_claude_arc_v1_claude_code \
-    tests.test_claude_arc_v1_cli_evidence tests.test_claude_arc_v1_recovery tests.test_claude_arc_v1_report_r2
+```sh
+python -m unittest discover -s tests -t .
 ```
 
 The tests make no model call. Two of them are skipped without the original 6 November run log, which is not in the
 repository.
 
-To play whole games locally, put the public game files under `environment_files/<game>/<version>/<game>.py` (the
-layout the ARC toolkit downloads them in), then:
+Put the public game files under `environment_files/<game>/<version>/<game>.py` in the layout
+the ARC toolkit downloads. To play a fresh game with the 16-rule harness, run the following
+from the repository root. The `--send` flag enables calls to your Claude subscription.
+
+```sh
+python -m research.level_brief_v1.alternative_runs play sc25 --send
+```
+
+The original whole-game workflow uses these commands.
 
 ```
 python research/level_brief_v1/whole_games.py plan <stamp>
