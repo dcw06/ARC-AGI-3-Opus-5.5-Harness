@@ -1,0 +1,306 @@
+{
+  "LS20.7.25": {
+    "before": "5c5/5c5/ccc",
+    "after": {
+      "1": "5c5/5c5/ccc",
+      "2": "c55/ccc/c55",
+      "3": "5c5/5c5/ccc",
+      "4": "5c5/5c5/ccc"
+    },
+    "played": 2
+  },
+  "LS20.7.92": {
+    "before": "858/588/885",
+    "after": {
+      "1": "858/885/588",
+      "2": "858/588/885",
+      "3": "858/588/885",
+      "4": "858/588/885"
+    },
+    "played": 1
+  },
+  "LS20.7.138": {
+    "before": "5c5/5c5/ccc",
+    "after": {
+      "1": "5c5/5c5/ccc",
+      "2": "c55/ccc/c55",
+      "3": "5c5/5c5/ccc",
+      "4": "5c5/5c5/ccc"
+    },
+    "played": 2
+  },
+  "LS20.7.196": {
+    "target": "858/885/588",
+    "key": "858/588/885"
+  },
+  "LF52.9.243": {
+    "skip_through": 342,
+    "remaining_inputs": 66,
+    "actions": 309,
+    "cleared": true
+  },
+  "LF52.9.272": {
+    "skip_through": 334,
+    "remaining_inputs": 74,
+    "actions": 346,
+    "cleared": true
+  },
+  "LF52.9.304": {
+    "skip_through": 334,
+    "remaining_inputs": 74,
+    "actions": 378,
+    "cleared": true
+  },
+  "SC25.6.80": {
+    "frames": 21,
+    "changed_outside_counter": 0,
+    "spot": "2222/2222/2222/2222",
+    "small": "99/aa"
+  },
+  "SC25.6.skip": {
+    "skipped": [
+      81,
+      84
+    ],
+    "cleared": true,
+    "actions": 108
+  },
+  "SC25.6.89": {
+    "frames": 17,
+    "changed_outside_counter": 22,
+    "spot": "9999/9999/aaaa/aaaa",
+    "small": "ff/ff"
+  },
+  "CN04.6.518": {
+    "before": [
+      3,
+      3
+    ],
+    "outcomes": {
+      "click twice": {
+        "steps": 2,
+        "cleared": false,
+        "two_spots_first_frame": [
+          3,
+          3
+        ]
+      },
+      "move back and forth": {
+        "steps": 2,
+        "cleared": false,
+        "two_spots_first_frame": [
+          3,
+          3
+        ]
+      },
+      "rotate once": {
+        "steps": 1,
+        "cleared": false,
+        "two_spots_first_frame": [
+          4,
+          4
+        ]
+      },
+      "rotate twice": {
+        "steps": 2,
+        "cleared": true,
+        "two_spots_first_frame": [
+          3,
+          3
+        ]
+      }
+    }
+  },
+  "TN36.7.12.0": {
+    "selector": null,
+    "toggle": [
+      [
+        44,
+        33
+      ],
+      [
+        44,
+        36
+      ],
+      [
+        44,
+        48
+      ],
+      [
+        54,
+        33
+      ],
+      [
+        54,
+        36
+      ],
+      [
+        54,
+        48
+      ],
+      [
+        59,
+        36
+      ]
+    ],
+    "matches_outside_meter": false,
+    "suffix_from": 203,
+    "actions": 37,
+    "cleared": true
+  },
+  "TN36.7.12.1": {
+    "selector": [
+      5,
+      58
+    ],
+    "toggle": [
+      [
+        44,
+        33
+      ],
+      [
+        44,
+        36
+      ],
+      [
+        44,
+        48
+      ],
+      [
+        54,
+        33
+      ],
+      [
+        54,
+        36
+      ],
+      [
+        54,
+        48
+      ],
+      [
+        59,
+        36
+      ]
+    ],
+    "matches_outside_meter": true,
+    "suffix_from": 203,
+    "actions": 38,
+    "cleared": true
+  },
+  "TN36.7.155.0": {
+    "selector": null,
+    "toggle": [
+      [
+        34,
+        33
+      ],
+      [
+        34,
+        36
+      ],
+      [
+        34,
+        48
+      ],
+      [
+        54,
+        33
+      ],
+      [
+        54,
+        36
+      ],
+      [
+        54,
+        48
+      ],
+      [
+        59,
+        36
+      ]
+    ],
+    "matches_outside_meter": true,
+    "suffix_from": 203,
+    "actions": 180,
+    "cleared": true
+  },
+  "WA30.8.26": {
+    "f_pixels": 32,
+    "at_block": "3333/3993/3993/3333",
+    "cases": {
+      "1": {
+        "f_pixels": 32,
+        "at_block": "1111/1111/1111/1111"
+      },
+      "2": {
+        "f_pixels": 32,
+        "at_block": "1111/1111/1111/1111"
+      },
+      "3": {
+        "f_pixels": 32,
+        "at_block": "1111/1111/1111/1111"
+      },
+      "4": {
+        "f_pixels": 32,
+        "at_block": "1111/1111/1111/1111"
+      },
+      "5": {
+        "f_pixels": 32,
+        "at_block": "3333/3993/3993/3333"
+      }
+    }
+  },
+  "WA30.8.140": {
+    "f_pixels": 20,
+    "at_block": "1111/1111/1111/1111",
+    "cases": {
+      "1": {
+        "f_pixels": 32,
+        "at_block": "1111/1111/1111/1111"
+      },
+      "2": {
+        "f_pixels": 32,
+        "at_block": "1111/1111/1111/1111"
+      },
+      "3": {
+        "f_pixels": 32,
+        "at_block": "1111/1111/1111/1111"
+      },
+      "4": {
+        "f_pixels": 20,
+        "at_block": "1111/1111/1111/1111"
+      },
+      "5": {
+        "f_pixels": 16,
+        "at_block": "1111/1111/1111/1111"
+      }
+    }
+  },
+  "WA30.8.1345": {
+    "f_pixels": 4,
+    "at_block": "1111/1111/1111/1111",
+    "cases": {
+      "1": {
+        "f_pixels": 16,
+        "at_block": "1111/1111/1111/1111"
+      },
+      "2": {
+        "f_pixels": 16,
+        "at_block": "1111/1111/1111/1111"
+      },
+      "3": {
+        "f_pixels": 16,
+        "at_block": "1111/1111/1111/1111"
+      },
+      "4": {
+        "f_pixels": 16,
+        "at_block": "1111/1111/1111/1111"
+      },
+      "5": {
+        "f_pixels": 0,
+        "at_block": "1111/1111/1111/1111"
+      }
+    }
+  }
+}

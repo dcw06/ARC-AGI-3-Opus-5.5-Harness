@@ -1,0 +1,28 @@
+game,level,group,original,omit_first,omit_last,length,exact_board,first_divergence,cleared,stop,actions_played
+BP35,7,Major,267,233,240,8,False,242,True,clear,259
+CD82,1,Probe,38,5,8,4,False,,True,clear,34
+CN04,6,Major,520,449,453,5,False,,True,clear,515
+DC22,1,Short,46,7,18,12,False,,True,clear,34
+DC22,5,Short,161,34,39,6,False,,True,clear,155
+DC22,6,Probe,193,120,125,6,True,,True,clear,187
+G50T,1,Probe,32,3,16,14,False,,True,clear,18
+G50T,5,Probe,103,20,68,49,False,77,False,suffix exhausted,54
+G50T,6,Probe,63,2,14,13,False,,True,clear,50
+G50T,7,Short,83,1,40,40,False,,True,clear,43
+KA59,1,Probe,28,7,13,7,False,,True,clear,21
+LF52,5,Probe,96,17,22,6,False,,True,clear,90
+LF52,7,Short,222,106,137,32,False,140,False,suffix exhausted,190
+LF52,9,Major,408,244,342,99,False,,True,clear,309
+LS20,2,Setback,99,13,14,2,False,,True,clear,97
+LS20,3,Setback,76,28,34,7,False,35,False,suffix exhausted,69
+S5I5,2,Probe,39,6,16,11,False,,True,clear,28
+SC25,1,Short,37,12,27,16,False,,True,clear,21
+SC25,3,Short,44,11,27,17,False,,True,clear,27
+SC25,6,Major,112,81,84,4,False,,True,clear,108
+SK48,4,Short,121,11,28,18,False,,True,clear,103
+SK48,5,Probe,68,3,11,9,False,,True,clear,59
+TN36,7,Major,220,195,201,7,False,,True,clear,213
+TR87,4,Probe,42,14,20,7,False,,True,clear,35
+TR87,5,Probe,57,28,34,7,False,,True,clear,50
+VC33,5,Probe,67,33,41,9,False,,True,clear,58
+WA30,4,Probe,99,64,73,10,False,,True,clear,89

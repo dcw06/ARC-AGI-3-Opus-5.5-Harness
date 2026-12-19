@@ -1,0 +1,32 @@
+{
+  "identical_opening_animations": true,
+  "repeat_checks": [
+    {
+      "move": 1,
+      "cell": [
+        30,
+        50
+      ],
+      "flash_frames": 22,
+      "first_final": 0,
+      "repeat_final": 14,
+      "changed_cells": 9
+    },
+    {
+      "move": 59,
+      "cell": [
+        30,
+        55
+      ],
+      "flash_frames": 22,
+      "first_final": 2,
+      "repeat_final": 14,
+      "changed_cells": 9
+    }
+  ],
+  "first_layout_prompt": 83,
+  "first_if_opening_click_excluded_from_coverage": 11,
+  "prior_first_layout_prompt": 24,
+  "same_alternatives_source_in_prior_run": true,
+  "skip_90_matches_recorded_91": true
+}

@@ -1,0 +1,16 @@
+Testing evidence-v4-92pmay0z
+test_bounded_storage_and_no_cross_game_memory (__main__.Destinations.test_bounded_storage_and_no_cross_game_memory) ... ok
+test_conflicting_outcomes_stay_visible_and_reset_is_not_a_move (__main__.Destinations.test_conflicting_outcomes_stay_visible_and_reset_is_not_a_move) ... ok
+test_different_keys_same_displacement_or_unrelated_patch_do_not_qualify (__main__.Destinations.test_different_keys_same_displacement_or_unrelated_patch_do_not_qualify) ... ok
+test_duplicate_instances_subpatches_and_swaps_are_ambiguous (__main__.Destinations.test_duplicate_instances_subpatches_and_swaps_are_ambiguous) ... ok
+test_live_prompt_tracks_growth_even_with_unchanged_inner_pixels (__main__.Destinations.test_live_prompt_tracks_growth_even_with_unchanged_inner_pixels) ... ok
+test_partial_gesture_is_not_an_example_or_a_repeat (__main__.Destinations.test_partial_gesture_is_not_an_example_or_a_repeat) ... ok
+test_reversed_outcomes_arbitrary_controls_and_scales (__main__.Destinations.test_reversed_outcomes_arbitrary_controls_and_scales) ... ok
+test_full_memory_citation_rewrite_and_slot_reuse (__main__.Distance.test_full_memory_citation_rewrite_and_slot_reuse) ... ok
+test_no_path_contact_changed_origin_or_unrelated_flash (__main__.Distance.test_no_path_contact_changed_origin_or_unrelated_flash) ... ok
+test_separation_is_measured_under_recoloring_and_symmetry (__main__.Distance.test_separation_is_measured_under_recoloring_and_symmetry) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.352s
+
+OK

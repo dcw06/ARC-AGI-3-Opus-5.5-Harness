@@ -1,0 +1,156 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where the agent got stuck · ARC-AGI-3</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#162937;background:#f4f5f0;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+:root{--muted:#536575;--line:#ccd5d6;--ink:#102b38;--teal:#006959;--gold:#b65f13}
+header{background:var(--ink);color:white;padding:19px max(20px,calc((100% - 1280px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1{font-size:23px;letter-spacing:-.5px}header span{color:#bcd9d6;font-size:14px}
+main{display:grid;grid-template-columns:282px 1fr;max-width:1320px;margin:18px auto;padding:0 20px;gap:24px}
+aside,article{min-width:0}aside{position:sticky;top:12px;height:calc(100vh - 108px);display:flex;flex-direction:column;gap:10px}
+input,button,select{font:inherit;font-size:14px;accent-color:var(--teal);color:inherit}
+input[type=search],button,select{border:1px solid #bfcace;padding:7px 11px;border-radius:6px;background:#fff}
+button,select{cursor:pointer}button:hover,button.on{border-color:var(--teal);background:#e0f2ed;color:#03493c}
+button:disabled{opacity:.45;cursor:default}#entries{overflow:auto;scrollbar-width:thin}
+#entries button{display:grid;width:100%;grid-template-columns:1fr auto;text-align:left;margin-bottom:4px;padding:8px 10px;gap:2px;border:1px solid transparent}
+#entries button.on{border-color:#057767;box-shadow:inset 3px 0 #057767}
+strong,b{font-weight:650}small,summary,.minor{font-size:13px;color:var(--muted)}.Major,.Cap{color:#98391d}.Short{color:#865300}
+h2{font-size:25px;letter-spacing:-.5px}.flex{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#outcome{font-weight:650;font-size:14px;color:var(--teal)}.tag{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1.6px}
+#finding{margin:9px 0 14px;max-width:90ch;font-size:16px}
+.stats{display:flex;gap:10px 25px;flex-wrap:wrap;border-block:1px solid var(--line);padding:9px 0;font-variant-numeric:tabular-nums}
+.stats span{font-size:13px;color:var(--muted)}.stats strong{font-size:18px;display:block;color:var(--ink)}
+.controls{margin:13px 0 5px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.controls button{padding:4px 8px;font-size:13px}
+#plot{width:100%;height:32px;display:block;cursor:crosshair;background:#d3ddde;border-radius:4px}
+#slider{width:100%;margin:3px 0;cursor:pointer;display:block}.key{display:flex;gap:4px 15px;flex-wrap:wrap;margin-bottom:14px;font-size:12px;color:var(--muted)}
+.key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
+#step{padding:10px 14px;background:#fff;border:1px solid var(--line);border-radius:10px}
+#move{width:78px;padding:4px 5px;font-weight:600}#jump{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+#act{font:600 14px/1.4 ui-monospace,monospace}#info{font-size:13px;min-height:22px;color:var(--muted);margin:7px 0}
+#info button{padding:1px 6px;font-size:12px}.pair{display:grid;gap:14px;grid-template-columns:1fr 1fr;max-width:710px;margin:auto}
+figure{margin:0;min-width:0}figure canvas{width:100%;aspect-ratio:1;image-rendering:pixelated;display:block}
+figcaption{font-size:12px;text-align:center;color:var(--muted);padding-bottom:5px}
+#note{margin:9px auto 3px;white-space:pre-wrap;font-size:14px;overflow-wrap:anywhere}
+details{margin-top:12px;border-top:1px solid var(--line);padding:8px 0 12px;color:var(--muted);font-size:14px}
+summary{font-weight:650;cursor:pointer}details p{margin:8px 0}
+@media(max-width:800px){main{display:block;padding:0 12px;margin:10px auto}aside{position:static;display:grid;grid-template-columns:1fr 1fr;height:auto;gap:6px;margin-bottom:12px}aside>*{min-width:0}#entries{grid-column:1/-1;max-height:122px}#entries button{grid-template-columns:repeat(4,1fr);align-items:center;margin-bottom:2px;gap:5px;padding:5px 8px}#count{display:none}.pair{gap:5px}#finding{font-size:14px}.stats{gap:6px 16px}.stats strong{font-size:16px}header{padding:12px}header span{font-size:12px}h1{font-size:19px}}
+</style>
+<header><h1>Where the agent got stuck</h1><span>ARC-AGI-3 &nbsp; / &nbsp; 17–18 Dec 2026 &nbsp; / &nbsp; 10,951 moves · WA30 extended</span></header>
+<main><aside><input type="search" id="search" placeholder="Find a game or keyword" aria-label="Find a game or keyword">
+<select id="filter" aria-label="Filter levels"><option value="review">All reviewed · 45</option><option>Major</option><option>Short</option><option>Cap</option><option>Setback</option><option>Probe</option><option value="all">All levels · 183</option></select>
+<small id="count"></small><div id="entries"></div></aside>
+<article><div class="flex"><div id="label" class="tag"></div><span id="outcome"></span></div>
+<h2 id="title">Opening local record…</h2>
+<p id="finding"></p><div class="stats" id="stats"></div>
+<div class="controls" id="windows"></div>
+<canvas id="plot" width="3000" height="64" title="Click to choose a move"></canvas>
+<input type="range" id="slider" min="1" aria-label="Level move">
+<div class="key"><span><i style="background:#c8d6da"></i>New board</span><span><i style="background:#4d79ad"></i>Return</span><span><i style="background:#744a99"></i>Repeated move</span><span><i style="background:#dc912b"></i>No net change</span><span><i style="background:#b33229"></i>Loss / reset</span><span><i style="background:#00876e"></i>Clear</span></div>
+<div id="step"><div class="flex"><div id="jump"><button id="prev" aria-label="Previous move">←</button><label>Move <input type="number" min="1" id="move"></label><button id="next" aria-label="Next move">→</button><small id="total"></small></div><span id="act"></span></div>
+<div id="info"></div><div class="pair"><figure><figcaption>Before</figcaption><canvas width="64" height="64" id="before"></canvas></figure>
+<figure><figcaption id="caption">After</figcaption><canvas width="64" height="64" id="after"></canvas></figure></div>
+<p id="note"></p></div>
+<details><summary>How to read the evidence</summary>
+<p>Select any range to jump to its first move. Use the arrow keys or enter a move number. The URL identifies the game, level and move. The timeline shows each action once, including resets. A dark vertical line marks your current move.</p>
+<p>Major means at least 50 moves over the human reference. Short marks a more localized difficulty. Cap marks BP35 level 9, which received only 17 moves. Setback covers single failed attempts. Probe covers possible false alarms, including productive control tests. Other levels passed below the review thresholds.</p>
+<p>The boards are the final frames before and after each action. On a clear, the next level can appear immediately. Returns ignore the visible counter and compare within one attempt. Purple marks a repeated input from the same visible board with the same outcome. Gold takes precedence if the final board is unchanged. Animation and hidden state can differ. The text below the boards comes from the accepted player reply before the action.</p>
+</details></article></main>
+<script>
+'use strict';
+const levels=/*META*/[], packed=/*DATA*/{};
+const $=s=>document.getElementById(s), fmt=n=>n.toLocaleString('en-US');
+const colors=['FFFFFF','CCCCCC','999999','666666','333333','000000','E53AA3','FF7BCC','F93C31','1E93FF','88D8F1','FFDC00','FF851B','921231','4FCC30','A356D6'].map(h=>[0,2,4].map(i=>parseInt(h.slice(i,i+2),16)));
+let current,steps,first,move,ticket=0;
+function list(){
+ const term=$('search').value.trim().toUpperCase(),v=$('filter').value;
+ const items=levels.filter(d=>(v==='all'||(v==='review'?d.group!=='Other':v===d.group))&&
+    (d.id+' '+d.game+' L'+d.level+' '+d.findings).toUpperCase().includes(term));
+ $('count').textContent=items.length+' levels · moves / human reference';
+ $('entries').replaceChildren();
+ for(const d of items){
+   const b=document.createElement('button'); b.className=d.id===current?.id?'on':'';
+   b.innerHTML='<strong>'+d.game+' L'+d.level+'</strong><span>'+fmt(d.moves)+' / '+d.human+'</span><small class="'+d.group+'">'+d.group+'</small><small>'+(d.outcome==='capped'?'Cap reached':d.resets?d.resets+' reset'+(d.resets>1?'s':''):'Cleared')+'</small>';
+   b.onclick=()=>openLevel(d);$('entries').append(b);
+ }
+ if(!items.length)$('entries').textContent='No matching levels. Try All levels.';
+}
+async function unpack(id){
+ const bytes=Uint8Array.from(atob(packed[id]),c=>c.charCodeAt(0));
+ const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+ return JSON.parse(await new Response(stream).text());
+}
+async function openLevel(d,at){
+ const task=++ticket;
+ let decoded;
+ try { decoded=await unpack(d.id); }
+ catch(e){$('title').textContent='Use a current browser with gzip decompression support.';return;}
+ if(task!==ticket)return;
+ current=d; [first,steps]=decoded;
+ $('title').textContent=d.game+' · Level '+d.level;
+ $('label').textContent=d.group==='Other'?'Below review thresholds':d.group+' · review';
+ $('label').className='tag '+d.group;
+ $('outcome').textContent=(d.outcome==='capped'?'Game cap reached':'Cleared')+' · Game actions '+fmt(d.first_action)+'–'+fmt(d.last_action);
+ $('finding').textContent=d.findings||'No sustained stall flagged. All recorded actions are available below.';
+ $('stats').innerHTML=[['Moves',d.moves],['Human reference',d.human],['Resets',d.resets],['Revisits',d.revisits],['Repeated moves',d.repeat_transitions],['Unchanged',d.unchanged],['Undos',d.undos]].map(([k,v])=>'<span><strong>'+fmt(v)+'</strong>'+k+'</span>').join('');
+ $('windows').innerHTML='<small>'+(d.windows.length?'Review moves':'All moves')+'</small>';
+ for(const [a,b] of d.windows){
+  const btn=document.createElement('button');btn.textContent=a+'–'+b;btn.onclick=()=>show(a);$('windows').append(btn);
+ }
+ $('move').max=$('slider').max=d.moves;
+ list();show(at||d.windows[0]?.[0]||1);
+}
+function draw(id,frame){
+ const ctx=$(id).getContext('2d'), img=ctx.createImageData(64,64);
+ for(let j=0;j<4096;j++){
+  const c=colors[parseInt(frame[j],16)];
+  img.data.set(c,4*j); img.data[4*j+3]=255;
+ }
+ ctx.putImageData(img,0,0);
+}
+function plot(){
+ const p=$('plot'),ctx=p.getContext('2d'),w=p.width/steps.length;
+ steps.forEach(([a,k,f,back,again,cells,n,life],i)=>{
+  ctx.fillStyle=k==='clear'?'#00876e':k!=='move'||life?'#b33229':cells===0?'#dc912b':again?'#744a99':back!=null?'#4d79ad':'#c8d6da';
+  ctx.fillRect(i*w,0,Math.ceil(w),p.height);
+ });
+ ctx.fillStyle='#14252f';ctx.fillRect((move-.5)*w-4,0,8,p.height);
+}
+function show(n){
+ if(!current)return;
+ move=Math.min(steps.length,Math.max(1,Math.round(+n)||1));
+ $('move').value=$('slider').value=move;
+ const [a,k,frame,back,again,cells,nf,life,note]=steps[move-1];
+ $('total').textContent='of '+fmt(steps.length)+' · Game action '+fmt(current.first_action+move-1);
+ $('prev').disabled=move===1;$('next').disabled=move===steps.length;
+ $('act').textContent=a==='0'?'RESET':'ACTION'+a.replace('(',' (');
+ const result=life?'Life restart':k==='clear'?'Cleared':k==='loss'?'Game over':k==='reset'?'Controller reset':move===steps.length?'Cap reached':cells===0?'Unchanged outside meter':back!=null?'Returned to a known board':'New board';
+ $('info').textContent=result+' · '+cells+' changed cells outside meter · '+nf+' frame'+(nf===1?'':'s')+' ';
+ if(again||back!=null){
+  const b=document.createElement('button');b.textContent=again?'Same move at '+again:'Same board '+(back?'after '+back:'at start');
+  b.onclick=()=>show(again||back||1);$('info').append(b);
+ }
+ $('caption').textContent=k==='clear'?'After · level cleared':'After';
+ draw('before',move===1?first:steps[move-2][2]);draw('after',frame);plot();
+ $('note').textContent=note?'Agent note · '+note:'Controller reset after game over.';
+ [...$('windows').querySelectorAll('button')].forEach((b,i)=>{const [a,z]=current.windows[i];b.classList.toggle('on',a<=move&&move<=z)});
+ try{history.replaceState(null,'','#'+current.id+'/'+move)}catch(e){}
+}
+function route(){
+ const [code,n]=location.hash.slice(1).split('/');
+ const d=levels.find(x=>x.id===code)||levels[0];
+ if(d.group==='Other')$('filter').value='all';
+ openLevel(d,n);
+}
+$('filter').onchange=list;$('search').oninput=list;
+$('slider').oninput=e=>show(e.target.value);$('move').onchange=e=>show(e.target.value);
+$('plot').onclick=e=>show(1+Math.floor(e.offsetX*steps.length/$('plot').clientWidth));
+$('prev').onclick=()=>show(move-1);$('next').onclick=()=>show(move+1);
+window.addEventListener('hashchange',route);
+window.addEventListener('keydown',e=>{
+ if(!['INPUT','SELECT'].includes(e.target.tagName)&&['ArrowLeft','ArrowRight'].includes(e.key)){
+  e.preventDefault();show(move+(e.key==='ArrowRight'?1:-1));
+ }
+});
+route();
+</script></html>

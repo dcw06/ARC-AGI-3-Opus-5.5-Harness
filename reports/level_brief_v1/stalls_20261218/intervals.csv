@@ -1,0 +1,530 @@
+game,level,group,reason,first_move,last_move,first_action,last_action,moves,link
+BP35,2,Setback,review,1,3,18,20,3,explorer.html#BP35-2/1
+BP35,2,Setback,attempt lost,1,2,18,19,2,explorer.html#BP35-2/1
+BP35,6,Setback,review,1,34,151,184,34,explorer.html#BP35-6/1
+BP35,6,Setback,attempt lost,1,33,151,183,33,explorer.html#BP35-6/1
+BP35,7,Major,review,1,10,230,239,10,explorer.html#BP35-7/1
+BP35,7,Major,review,67,97,296,326,31,explorer.html#BP35-7/67
+BP35,7,Major,review,120,147,349,376,28,explorer.html#BP35-7/120
+BP35,7,Major,review,153,205,382,434,53,explorer.html#BP35-7/153
+BP35,7,Major,review,206,215,435,444,10,explorer.html#BP35-7/206
+BP35,7,Major,10+ above reference,1,267,230,496,267,explorer.html#BP35-7/1
+BP35,7,Major,familiar boards,76,80,305,309,5,explorer.html#BP35-7/76
+BP35,7,Major,familiar boards,161,169,390,398,9,explorer.html#BP35-7/161
+BP35,7,Major,familiar boards,176,184,405,413,9,explorer.html#BP35-7/176
+BP35,7,Major,familiar boards,186,202,415,431,17,explorer.html#BP35-7/186
+BP35,7,Major,repeated transitions,179,184,408,413,6,explorer.html#BP35-7/179
+BP35,7,Major,repeated transitions,187,192,416,421,6,explorer.html#BP35-7/187
+BP35,7,Major,repeated transitions,194,197,423,426,4,explorer.html#BP35-7/194
+BP35,7,Major,repeated transitions,199,202,428,431,4,explorer.html#BP35-7/199
+BP35,7,Major,attempt lost,1,9,230,238,9,explorer.html#BP35-7/1
+BP35,7,Major,returned to earlier board,67,80,296,309,14,explorer.html#BP35-7/67
+BP35,7,Major,attempt lost,11,96,240,325,86,explorer.html#BP35-7/11
+BP35,7,Major,returned to earlier board,158,167,387,396,10,explorer.html#BP35-7/158
+BP35,7,Major,returned to earlier board,157,168,386,397,12,explorer.html#BP35-7/157
+BP35,7,Major,returned to earlier board,156,169,385,398,14,explorer.html#BP35-7/156
+BP35,7,Major,returned to earlier board,155,174,384,403,20,explorer.html#BP35-7/155
+BP35,7,Major,returned to earlier board,153,176,382,405,24,explorer.html#BP35-7/153
+BP35,7,Major,returned to earlier board,181,190,410,419,10,explorer.html#BP35-7/181
+BP35,7,Major,returned to earlier board,171,192,400,421,22,explorer.html#BP35-7/171
+BP35,7,Major,returned to earlier board,186,195,415,424,10,explorer.html#BP35-7/186
+BP35,7,Major,returned to earlier board,191,200,420,429,10,explorer.html#BP35-7/191
+BP35,7,Major,returned to earlier board,189,202,418,431,14,explorer.html#BP35-7/189
+BP35,7,Major,attempt lost,98,204,327,433,107,explorer.html#BP35-7/98
+BP35,7,Major,attempt lost,206,214,435,443,9,explorer.html#BP35-7/206
+BP35,8,Major,review,1,44,497,540,44,explorer.html#BP35-8/1
+BP35,8,Major,review,45,61,541,557,17,explorer.html#BP35-8/45
+BP35,8,Major,review,62,95,558,591,34,explorer.html#BP35-8/62
+BP35,8,Major,review,96,131,592,627,36,explorer.html#BP35-8/96
+BP35,8,Major,10+ above reference,1,187,497,683,187,explorer.html#BP35-8/1
+BP35,8,Major,attempt lost,1,43,497,539,43,explorer.html#BP35-8/1
+BP35,8,Major,attempt lost,45,60,541,556,16,explorer.html#BP35-8/45
+BP35,8,Major,attempt lost,62,94,558,590,33,explorer.html#BP35-8/62
+BP35,8,Major,attempt lost,96,130,592,626,35,explorer.html#BP35-8/96
+BP35,9,Cap,review,1,6,684,689,6,explorer.html#BP35-9/1
+BP35,9,Cap,review,7,17,690,700,11,explorer.html#BP35-9/7
+BP35,9,Cap,game cap,17,17,700,700,1,explorer.html#BP35-9/17
+BP35,9,Cap,attempt lost,1,5,684,688,5,explorer.html#BP35-9/1
+CD82,1,Probe,review,10,20,10,20,11,explorer.html#CD82-1/10
+CD82,1,Probe,6+ unchanged results,1,38,1,38,38,explorer.html#CD82-1/1
+CD82,1,Probe,unchanged,13,15,13,15,3,explorer.html#CD82-1/13
+CN04,1,Probe,review,2,6,2,6,5,explorer.html#CN04-1/2
+CN04,1,Probe,unchanged,2,6,2,6,5,explorer.html#CN04-1/2
+CN04,1,Probe,familiar boards,2,6,2,6,5,explorer.html#CN04-1/2
+CN04,6,Major,review,65,141,242,318,77,explorer.html#CN04-6/65
+CN04,6,Major,review,142,201,319,378,60,explorer.html#CN04-6/142
+CN04,6,Major,review,202,402,379,579,201,explorer.html#CN04-6/202
+CN04,6,Major,review,403,520,580,697,118,explorer.html#CN04-6/403
+CN04,6,Major,10+ above reference,1,520,178,697,520,explorer.html#CN04-6/1
+CN04,6,Major,2+ challenged claims,1,520,178,697,520,explorer.html#CN04-6/1
+CN04,6,Major,familiar boards,100,107,277,284,8,explorer.html#CN04-6/100
+CN04,6,Major,familiar boards,115,129,292,306,15,explorer.html#CN04-6/115
+CN04,6,Major,repeated transitions,121,124,298,301,4,explorer.html#CN04-6/121
+CN04,6,Major,returned to earlier board,70,83,247,260,14,explorer.html#CN04-6/70
+CN04,6,Major,returned to earlier board,69,86,246,263,18,explorer.html#CN04-6/69
+CN04,6,Major,returned to earlier board,67,87,244,264,21,explorer.html#CN04-6/67
+CN04,6,Major,returned to earlier board,88,100,265,277,13,explorer.html#CN04-6/88
+CN04,6,Major,returned to earlier board,87,101,264,278,15,explorer.html#CN04-6/87
+CN04,6,Major,returned to earlier board,68,102,245,279,35,explorer.html#CN04-6/68
+CN04,6,Major,returned to earlier board,65,103,242,280,39,explorer.html#CN04-6/65
+CN04,6,Major,returned to earlier board,86,105,263,282,20,explorer.html#CN04-6/86
+CN04,6,Major,returned to earlier board,72,106,249,283,35,explorer.html#CN04-6/72
+CN04,6,Major,returned to earlier board,85,107,262,284,23,explorer.html#CN04-6/85
+CN04,6,Major,returned to earlier board,71,110,248,287,40,explorer.html#CN04-6/71
+CN04,6,Major,returned to earlier board,107,117,284,294,11,explorer.html#CN04-6/107
+CN04,6,Major,returned to earlier board,106,118,283,295,13,explorer.html#CN04-6/106
+CN04,6,Major,returned to earlier board,110,119,287,296,10,explorer.html#CN04-6/110
+CN04,6,Major,returned to earlier board,105,122,282,299,18,explorer.html#CN04-6/105
+CN04,6,Major,returned to earlier board,103,123,280,300,21,explorer.html#CN04-6/103
+CN04,6,Major,returned to earlier board,104,124,281,301,21,explorer.html#CN04-6/104
+CN04,6,Major,returned to earlier board,101,125,278,302,25,explorer.html#CN04-6/101
+CN04,6,Major,returned to earlier board,117,128,294,305,12,explorer.html#CN04-6/117
+CN04,6,Major,returned to earlier board,116,129,293,306,14,explorer.html#CN04-6/116
+CN04,6,Major,attempt lost,1,200,178,377,200,explorer.html#CN04-6/1
+CN04,6,Major,attempt lost,202,401,379,578,200,explorer.html#CN04-6/202
+DC22,1,Short,review,7,18,7,18,12,explorer.html#DC22-1/7
+DC22,1,Short,6+ unchanged results,1,46,1,46,46,explorer.html#DC22-1/1
+DC22,1,Short,unchanged,9,12,9,12,4,explorer.html#DC22-1/9
+DC22,1,Short,unchanged,14,17,14,17,4,explorer.html#DC22-1/14
+DC22,1,Short,familiar boards,9,18,9,18,10,explorer.html#DC22-1/9
+DC22,1,Short,returned to earlier board,7,18,7,18,12,explorer.html#DC22-1/7
+DC22,5,Short,review,1,20,200,219,20,explorer.html#DC22-5/1
+DC22,5,Short,review,25,41,224,240,17,explorer.html#DC22-5/25
+DC22,5,Short,review,56,60,255,259,5,explorer.html#DC22-5/56
+DC22,5,Short,6+ unchanged results,1,161,200,360,161,explorer.html#DC22-5/1
+DC22,5,Short,familiar boards,36,40,235,239,5,explorer.html#DC22-5/36
+DC22,5,Short,familiar boards,56,60,255,259,5,explorer.html#DC22-5/56
+DC22,6,Probe,review,14,19,374,379,6,explorer.html#DC22-6/14
+DC22,6,Probe,review,140,145,500,505,6,explorer.html#DC22-6/140
+DC22,6,Probe,review,164,167,524,527,4,explorer.html#DC22-6/164
+DC22,6,Probe,6+ unchanged results,1,193,361,553,193,explorer.html#DC22-6/1
+DC22,6,Probe,unchanged,16,18,376,378,3,explorer.html#DC22-6/16
+DC22,6,Probe,unchanged,164,166,524,526,3,explorer.html#DC22-6/164
+G50T,1,Probe,review,3,20,3,20,18,explorer.html#G50T-1/3
+G50T,1,Probe,returned to earlier board,4,15,4,15,12,explorer.html#G50T-1/4
+G50T,1,Probe,returned to earlier board,3,16,3,16,14,explorer.html#G50T-1/3
+G50T,1,Probe,returned to earlier board,10,20,10,20,11,explorer.html#G50T-1/10
+G50T,5,Probe,review,1,47,167,213,47,explorer.html#G50T-5/1
+G50T,5,Probe,review,48,76,214,242,29,explorer.html#G50T-5/48
+G50T,5,Probe,returned to earlier board,1,47,167,213,47,explorer.html#G50T-5/1
+G50T,5,Probe,returned to earlier board,11,55,177,221,45,explorer.html#G50T-5/11
+G50T,5,Probe,returned to earlier board,20,68,186,234,49,explorer.html#G50T-5/20
+G50T,5,Probe,returned to earlier board,26,74,192,240,49,explorer.html#G50T-5/26
+G50T,5,Probe,returned to earlier board,27,75,193,241,49,explorer.html#G50T-5/27
+G50T,5,Probe,returned to earlier board,28,76,194,242,49,explorer.html#G50T-5/28
+G50T,6,Probe,review,2,24,271,293,23,explorer.html#G50T-6/2
+G50T,6,Probe,2+ challenged claims,1,63,270,332,63,explorer.html#G50T-6/1
+G50T,6,Probe,familiar boards,14,18,283,287,5,explorer.html#G50T-6/14
+G50T,6,Probe,repeated transitions,15,17,284,286,3,explorer.html#G50T-6/15
+G50T,6,Probe,returned to earlier board,2,14,271,283,13,explorer.html#G50T-6/2
+G50T,6,Probe,returned to earlier board,3,15,272,284,13,explorer.html#G50T-6/3
+G50T,6,Probe,returned to earlier board,4,16,273,285,13,explorer.html#G50T-6/4
+G50T,6,Probe,returned to earlier board,5,17,274,286,13,explorer.html#G50T-6/5
+G50T,6,Probe,returned to earlier board,8,18,277,287,11,explorer.html#G50T-6/8
+G50T,6,Probe,returned to earlier board,13,24,282,293,12,explorer.html#G50T-6/13
+G50T,7,Short,review,17,23,349,355,7,explorer.html#G50T-7/17
+G50T,7,Short,review,36,40,368,372,5,explorer.html#G50T-7/36
+G50T,7,Short,review,41,58,373,390,18,explorer.html#G50T-7/41
+G50T,7,Short,10+ above reference,1,83,333,415,83,explorer.html#G50T-7/1
+G50T,7,Short,familiar boards,17,23,349,355,7,explorer.html#G50T-7/17
+G50T,7,Short,familiar boards,40,58,372,390,19,explorer.html#G50T-7/40
+G50T,7,Short,repeated transitions,41,58,373,390,18,explorer.html#G50T-7/41
+G50T,7,Short,returned to earlier board,12,21,344,353,10,explorer.html#G50T-7/12
+G50T,7,Short,returned to earlier board,11,22,343,354,12,explorer.html#G50T-7/11
+G50T,7,Short,returned to earlier board,10,23,342,355,14,explorer.html#G50T-7/10
+G50T,7,Short,returned to earlier board,1,40,333,372,40,explorer.html#G50T-7/1
+G50T,7,Short,returned to earlier board,2,41,334,373,40,explorer.html#G50T-7/2
+G50T,7,Short,returned to earlier board,3,42,335,374,40,explorer.html#G50T-7/3
+G50T,7,Short,returned to earlier board,4,43,336,375,40,explorer.html#G50T-7/4
+G50T,7,Short,returned to earlier board,5,44,337,376,40,explorer.html#G50T-7/5
+G50T,7,Short,returned to earlier board,6,45,338,377,40,explorer.html#G50T-7/6
+G50T,7,Short,returned to earlier board,7,46,339,378,40,explorer.html#G50T-7/7
+G50T,7,Short,returned to earlier board,24,47,356,379,24,explorer.html#G50T-7/24
+G50T,7,Short,returned to earlier board,25,48,357,380,24,explorer.html#G50T-7/25
+G50T,7,Short,returned to earlier board,26,49,358,381,24,explorer.html#G50T-7/26
+G50T,7,Short,returned to earlier board,27,50,359,382,24,explorer.html#G50T-7/27
+G50T,7,Short,returned to earlier board,28,51,360,383,24,explorer.html#G50T-7/28
+G50T,7,Short,returned to earlier board,29,52,361,384,24,explorer.html#G50T-7/29
+G50T,7,Short,returned to earlier board,30,53,362,385,24,explorer.html#G50T-7/30
+G50T,7,Short,returned to earlier board,31,54,363,386,24,explorer.html#G50T-7/31
+G50T,7,Short,returned to earlier board,32,55,364,387,24,explorer.html#G50T-7/32
+G50T,7,Short,returned to earlier board,33,56,365,388,24,explorer.html#G50T-7/33
+G50T,7,Short,returned to earlier board,34,57,366,389,24,explorer.html#G50T-7/34
+G50T,7,Short,returned to earlier board,35,58,367,390,24,explorer.html#G50T-7/35
+G50T,7,Short,returned to earlier board,39,66,371,398,28,explorer.html#G50T-7/39
+G50T,7,Short,returned to earlier board,40,67,372,399,28,explorer.html#G50T-7/40
+KA59,1,Probe,review,7,13,7,13,7,explorer.html#KA59-1/7
+KA59,1,Probe,unchanged,8,12,8,12,5,explorer.html#KA59-1/8
+KA59,1,Probe,familiar boards,8,13,8,13,6,explorer.html#KA59-1/8
+KA59,3,Probe,review,1,64,90,153,64,explorer.html#KA59-3/1
+KA59,3,Probe,10+ above reference,1,64,90,153,64,explorer.html#KA59-3/1
+KA59,6,Major,review,7,40,237,270,34,explorer.html#KA59-6/7
+KA59,6,Major,review,48,53,278,283,6,explorer.html#KA59-6/48
+KA59,6,Major,review,99,123,329,353,25,explorer.html#KA59-6/99
+KA59,6,Major,review,124,151,354,381,28,explorer.html#KA59-6/124
+KA59,6,Major,10+ above reference,1,203,231,433,203,explorer.html#KA59-6/1
+KA59,6,Major,familiar boards,25,40,255,270,16,explorer.html#KA59-6/25
+KA59,6,Major,familiar boards,48,53,278,283,6,explorer.html#KA59-6/48
+KA59,6,Major,familiar boards,106,122,336,352,17,explorer.html#KA59-6/106
+KA59,6,Major,repeated transitions,26,40,256,270,15,explorer.html#KA59-6/26
+KA59,6,Major,repeated transitions,49,53,279,283,5,explorer.html#KA59-6/49
+KA59,6,Major,repeated transitions,107,120,337,350,14,explorer.html#KA59-6/107
+KA59,6,Major,returned to earlier board,7,25,237,255,19,explorer.html#KA59-6/7
+KA59,6,Major,returned to earlier board,8,26,238,256,19,explorer.html#KA59-6/8
+KA59,6,Major,returned to earlier board,9,27,239,257,19,explorer.html#KA59-6/9
+KA59,6,Major,returned to earlier board,10,28,240,258,19,explorer.html#KA59-6/10
+KA59,6,Major,returned to earlier board,11,29,241,259,19,explorer.html#KA59-6/11
+KA59,6,Major,returned to earlier board,12,30,242,260,19,explorer.html#KA59-6/12
+KA59,6,Major,returned to earlier board,13,31,243,261,19,explorer.html#KA59-6/13
+KA59,6,Major,returned to earlier board,15,32,245,262,18,explorer.html#KA59-6/15
+KA59,6,Major,returned to earlier board,16,33,246,263,18,explorer.html#KA59-6/16
+KA59,6,Major,returned to earlier board,17,34,247,264,18,explorer.html#KA59-6/17
+KA59,6,Major,returned to earlier board,18,35,248,265,18,explorer.html#KA59-6/18
+KA59,6,Major,returned to earlier board,19,36,249,266,18,explorer.html#KA59-6/19
+KA59,6,Major,returned to earlier board,20,37,250,267,18,explorer.html#KA59-6/20
+KA59,6,Major,returned to earlier board,21,38,251,268,18,explorer.html#KA59-6/21
+KA59,6,Major,returned to earlier board,22,39,252,269,18,explorer.html#KA59-6/22
+KA59,6,Major,returned to earlier board,23,40,253,270,18,explorer.html#KA59-6/23
+KA59,6,Major,returned to earlier board,26,43,256,273,18,explorer.html#KA59-6/26
+KA59,6,Major,returned to earlier board,37,48,267,278,12,explorer.html#KA59-6/37
+KA59,6,Major,returned to earlier board,38,49,268,279,12,explorer.html#KA59-6/38
+KA59,6,Major,returned to earlier board,39,50,269,280,12,explorer.html#KA59-6/39
+KA59,6,Major,returned to earlier board,40,51,270,281,12,explorer.html#KA59-6/40
+KA59,6,Major,returned to earlier board,41,52,271,282,12,explorer.html#KA59-6/41
+KA59,6,Major,returned to earlier board,42,53,272,283,12,explorer.html#KA59-6/42
+KA59,6,Major,returned to earlier board,92,121,322,351,30,explorer.html#KA59-6/92
+KA59,6,Major,attempt lost,1,150,231,380,150,explorer.html#KA59-6/1
+LF52,5,Probe,review,19,24,164,169,6,explorer.html#LF52-5/19
+LF52,5,Probe,familiar boards,19,24,164,169,6,explorer.html#LF52-5/19
+LF52,5,Probe,repeated transitions,22,24,167,169,3,explorer.html#LF52-5/22
+LF52,7,Short,review,47,48,388,389,2,explorer.html#LF52-7/47
+LF52,7,Short,review,106,144,447,485,39,explorer.html#LF52-7/106
+LF52,7,Short,2+ challenged claims,1,222,342,563,222,explorer.html#LF52-7/1
+LF52,7,Short,returned to earlier board,114,134,455,475,21,explorer.html#LF52-7/114
+LF52,7,Short,returned to earlier board,112,136,453,477,25,explorer.html#LF52-7/112
+LF52,7,Short,returned to earlier board,106,137,447,478,32,explorer.html#LF52-7/106
+LF52,7,Short,returned to earlier board,110,138,451,479,29,explorer.html#LF52-7/110
+LF52,7,Short,returned to earlier board,109,139,450,480,31,explorer.html#LF52-7/109
+LF52,9,Major,review,32,79,665,712,48,explorer.html#LF52-9/32
+LF52,9,Major,review,80,162,713,795,83,explorer.html#LF52-9/80
+LF52,9,Major,review,163,225,796,858,63,explorer.html#LF52-9/163
+LF52,9,Major,review,244,342,877,975,99,explorer.html#LF52-9/244
+LF52,9,Major,review,345,361,978,994,17,explorer.html#LF52-9/345
+LF52,9,Major,10+ above reference,1,408,634,1041,408,explorer.html#LF52-9/1
+LF52,9,Major,6+ unchanged results,1,408,634,1041,408,explorer.html#LF52-9/1
+LF52,9,Major,familiar boards,46,59,679,692,14,explorer.html#LF52-9/46
+LF52,9,Major,familiar boards,70,77,703,710,8,explorer.html#LF52-9/70
+LF52,9,Major,familiar boards,113,129,746,762,17,explorer.html#LF52-9/113
+LF52,9,Major,familiar boards,131,162,764,795,32,explorer.html#LF52-9/131
+LF52,9,Major,familiar boards,175,183,808,816,9,explorer.html#LF52-9/175
+LF52,9,Major,familiar boards,186,195,819,828,10,explorer.html#LF52-9/186
+LF52,9,Major,familiar boards,198,225,831,858,28,explorer.html#LF52-9/198
+LF52,9,Major,familiar boards,255,266,888,899,12,explorer.html#LF52-9/255
+LF52,9,Major,familiar boards,273,334,906,967,62,explorer.html#LF52-9/273
+LF52,9,Major,familiar boards,345,361,978,994,17,explorer.html#LF52-9/345
+LF52,9,Major,repeated transitions,116,118,749,751,3,explorer.html#LF52-9/116
+LF52,9,Major,repeated transitions,144,147,777,780,4,explorer.html#LF52-9/144
+LF52,9,Major,repeated transitions,149,162,782,795,14,explorer.html#LF52-9/149
+LF52,9,Major,repeated transitions,188,195,821,828,8,explorer.html#LF52-9/188
+LF52,9,Major,repeated transitions,199,201,832,834,3,explorer.html#LF52-9/199
+LF52,9,Major,repeated transitions,208,225,841,858,18,explorer.html#LF52-9/208
+LF52,9,Major,repeated transitions,278,286,911,919,9,explorer.html#LF52-9/278
+LF52,9,Major,repeated transitions,288,303,921,936,16,explorer.html#LF52-9/288
+LF52,9,Major,repeated transitions,305,334,938,967,30,explorer.html#LF52-9/305
+LF52,9,Major,repeated transitions,346,358,979,991,13,explorer.html#LF52-9/346
+LF52,9,Major,returned to earlier board,41,50,674,683,10,explorer.html#LF52-9/41
+LF52,9,Major,returned to earlier board,40,51,673,684,12,explorer.html#LF52-9/40
+LF52,9,Major,returned to earlier board,39,52,672,685,14,explorer.html#LF52-9/39
+LF52,9,Major,returned to earlier board,38,53,671,686,16,explorer.html#LF52-9/38
+LF52,9,Major,returned to earlier board,37,54,670,687,18,explorer.html#LF52-9/37
+LF52,9,Major,returned to earlier board,36,55,669,688,20,explorer.html#LF52-9/36
+LF52,9,Major,returned to earlier board,35,56,668,689,22,explorer.html#LF52-9/35
+LF52,9,Major,returned to earlier board,34,57,667,690,24,explorer.html#LF52-9/34
+LF52,9,Major,returned to earlier board,33,58,666,691,26,explorer.html#LF52-9/33
+LF52,9,Major,returned to earlier board,32,59,665,692,28,explorer.html#LF52-9/32
+LF52,9,Major,returned to earlier board,65,74,698,707,10,explorer.html#LF52-9/65
+LF52,9,Major,returned to earlier board,64,75,697,708,12,explorer.html#LF52-9/64
+LF52,9,Major,returned to earlier board,63,76,696,709,14,explorer.html#LF52-9/63
+LF52,9,Major,returned to earlier board,62,77,695,710,16,explorer.html#LF52-9/62
+LF52,9,Major,returned to earlier board,83,107,716,740,25,explorer.html#LF52-9/83
+LF52,9,Major,returned to earlier board,82,108,715,741,27,explorer.html#LF52-9/82
+LF52,9,Major,returned to earlier board,81,109,714,742,29,explorer.html#LF52-9/81
+LF52,9,Major,returned to earlier board,80,110,713,743,31,explorer.html#LF52-9/80
+LF52,9,Major,returned to earlier board,108,118,741,751,11,explorer.html#LF52-9/108
+LF52,9,Major,returned to earlier board,107,119,740,752,13,explorer.html#LF52-9/107
+LF52,9,Major,returned to earlier board,106,120,739,753,15,explorer.html#LF52-9/106
+LF52,9,Major,returned to earlier board,105,121,738,754,17,explorer.html#LF52-9/105
+LF52,9,Major,returned to earlier board,104,122,737,755,19,explorer.html#LF52-9/104
+LF52,9,Major,returned to earlier board,103,123,736,756,21,explorer.html#LF52-9/103
+LF52,9,Major,returned to earlier board,102,124,735,757,23,explorer.html#LF52-9/102
+LF52,9,Major,returned to earlier board,101,125,734,758,25,explorer.html#LF52-9/101
+LF52,9,Major,returned to earlier board,100,126,733,759,27,explorer.html#LF52-9/100
+LF52,9,Major,returned to earlier board,99,127,732,760,29,explorer.html#LF52-9/99
+LF52,9,Major,returned to earlier board,98,128,731,761,31,explorer.html#LF52-9/98
+LF52,9,Major,returned to earlier board,97,129,730,762,33,explorer.html#LF52-9/97
+LF52,9,Major,returned to earlier board,94,131,727,764,38,explorer.html#LF52-9/94
+LF52,9,Major,returned to earlier board,93,133,726,766,41,explorer.html#LF52-9/93
+LF52,9,Major,returned to earlier board,92,134,725,767,43,explorer.html#LF52-9/92
+LF52,9,Major,returned to earlier board,91,135,724,768,45,explorer.html#LF52-9/91
+LF52,9,Major,returned to earlier board,90,136,723,769,47,explorer.html#LF52-9/90
+LF52,9,Major,returned to earlier board,89,137,722,770,49,explorer.html#LF52-9/89
+LF52,9,Major,returned to earlier board,88,138,721,771,51,explorer.html#LF52-9/88
+LF52,9,Major,returned to earlier board,87,139,720,772,53,explorer.html#LF52-9/87
+LF52,9,Major,returned to earlier board,86,140,719,773,55,explorer.html#LF52-9/86
+LF52,9,Major,returned to earlier board,85,141,718,774,57,explorer.html#LF52-9/85
+LF52,9,Major,returned to earlier board,84,142,717,775,59,explorer.html#LF52-9/84
+LF52,9,Major,returned to earlier board,119,143,752,776,25,explorer.html#LF52-9/119
+LF52,9,Major,returned to earlier board,118,144,751,777,27,explorer.html#LF52-9/118
+LF52,9,Major,returned to earlier board,117,145,750,778,29,explorer.html#LF52-9/117
+LF52,9,Major,returned to earlier board,116,146,749,779,31,explorer.html#LF52-9/116
+LF52,9,Major,returned to earlier board,112,147,745,780,36,explorer.html#LF52-9/112
+LF52,9,Major,returned to earlier board,143,152,776,785,10,explorer.html#LF52-9/143
+LF52,9,Major,returned to earlier board,142,153,775,786,12,explorer.html#LF52-9/142
+LF52,9,Major,returned to earlier board,141,154,774,787,14,explorer.html#LF52-9/141
+LF52,9,Major,returned to earlier board,140,155,773,788,16,explorer.html#LF52-9/140
+LF52,9,Major,returned to earlier board,139,156,772,789,18,explorer.html#LF52-9/139
+LF52,9,Major,returned to earlier board,138,157,771,790,20,explorer.html#LF52-9/138
+LF52,9,Major,returned to earlier board,137,158,770,791,22,explorer.html#LF52-9/137
+LF52,9,Major,returned to earlier board,136,159,769,792,24,explorer.html#LF52-9/136
+LF52,9,Major,returned to earlier board,135,160,768,793,26,explorer.html#LF52-9/135
+LF52,9,Major,returned to earlier board,134,161,767,794,28,explorer.html#LF52-9/134
+LF52,9,Major,returned to earlier board,133,162,766,795,30,explorer.html#LF52-9/133
+LF52,9,Major,returned to earlier board,170,180,803,813,11,explorer.html#LF52-9/170
+LF52,9,Major,returned to earlier board,169,181,802,814,13,explorer.html#LF52-9/169
+LF52,9,Major,returned to earlier board,168,182,801,815,15,explorer.html#LF52-9/168
+LF52,9,Major,returned to earlier board,167,183,800,816,17,explorer.html#LF52-9/167
+LF52,9,Major,returned to earlier board,181,190,814,823,10,explorer.html#LF52-9/181
+LF52,9,Major,returned to earlier board,180,191,813,824,12,explorer.html#LF52-9/180
+LF52,9,Major,returned to earlier board,179,192,812,825,14,explorer.html#LF52-9/179
+LF52,9,Major,returned to earlier board,178,193,811,826,16,explorer.html#LF52-9/178
+LF52,9,Major,returned to earlier board,177,194,810,827,18,explorer.html#LF52-9/177
+LF52,9,Major,returned to earlier board,176,195,809,828,20,explorer.html#LF52-9/176
+LF52,9,Major,returned to earlier board,151,198,784,831,48,explorer.html#LF52-9/151
+LF52,9,Major,returned to earlier board,150,199,783,832,50,explorer.html#LF52-9/150
+LF52,9,Major,returned to earlier board,149,200,782,833,52,explorer.html#LF52-9/149
+LF52,9,Major,returned to earlier board,148,201,781,834,54,explorer.html#LF52-9/148
+LF52,9,Major,returned to earlier board,197,206,830,839,10,explorer.html#LF52-9/197
+LF52,9,Major,returned to earlier board,196,207,829,840,12,explorer.html#LF52-9/196
+LF52,9,Major,returned to earlier board,195,208,828,841,14,explorer.html#LF52-9/195
+LF52,9,Major,returned to earlier board,194,209,827,842,16,explorer.html#LF52-9/194
+LF52,9,Major,returned to earlier board,193,210,826,843,18,explorer.html#LF52-9/193
+LF52,9,Major,returned to earlier board,192,211,825,844,20,explorer.html#LF52-9/192
+LF52,9,Major,returned to earlier board,191,212,824,845,22,explorer.html#LF52-9/191
+LF52,9,Major,returned to earlier board,190,213,823,846,24,explorer.html#LF52-9/190
+LF52,9,Major,returned to earlier board,189,214,822,847,26,explorer.html#LF52-9/189
+LF52,9,Major,returned to earlier board,188,215,821,848,28,explorer.html#LF52-9/188
+LF52,9,Major,returned to earlier board,187,216,820,849,30,explorer.html#LF52-9/187
+LF52,9,Major,returned to earlier board,212,221,845,854,10,explorer.html#LF52-9/212
+LF52,9,Major,returned to earlier board,211,222,844,855,12,explorer.html#LF52-9/211
+LF52,9,Major,returned to earlier board,210,223,843,856,14,explorer.html#LF52-9/210
+LF52,9,Major,returned to earlier board,209,224,842,857,16,explorer.html#LF52-9/209
+LF52,9,Major,returned to earlier board,208,225,841,858,18,explorer.html#LF52-9/208
+LF52,9,Major,returned to earlier board,251,261,884,894,11,explorer.html#LF52-9/251
+LF52,9,Major,returned to earlier board,250,262,883,895,13,explorer.html#LF52-9/250
+LF52,9,Major,returned to earlier board,249,263,882,896,15,explorer.html#LF52-9/249
+LF52,9,Major,returned to earlier board,248,264,881,897,17,explorer.html#LF52-9/248
+LF52,9,Major,returned to earlier board,247,265,880,898,19,explorer.html#LF52-9/247
+LF52,9,Major,returned to earlier board,246,266,879,899,21,explorer.html#LF52-9/246
+LF52,9,Major,returned to earlier board,267,277,900,910,11,explorer.html#LF52-9/267
+LF52,9,Major,returned to earlier board,266,278,899,911,13,explorer.html#LF52-9/266
+LF52,9,Major,returned to earlier board,265,279,898,912,15,explorer.html#LF52-9/265
+LF52,9,Major,returned to earlier board,264,280,897,913,17,explorer.html#LF52-9/264
+LF52,9,Major,returned to earlier board,263,281,896,914,19,explorer.html#LF52-9/263
+LF52,9,Major,returned to earlier board,262,282,895,915,21,explorer.html#LF52-9/262
+LF52,9,Major,returned to earlier board,261,283,894,916,23,explorer.html#LF52-9/261
+LF52,9,Major,returned to earlier board,260,284,893,917,25,explorer.html#LF52-9/260
+LF52,9,Major,returned to earlier board,259,285,892,918,27,explorer.html#LF52-9/259
+LF52,9,Major,returned to earlier board,258,286,891,919,29,explorer.html#LF52-9/258
+LF52,9,Major,returned to earlier board,283,292,916,925,10,explorer.html#LF52-9/283
+LF52,9,Major,returned to earlier board,282,293,915,926,12,explorer.html#LF52-9/282
+LF52,9,Major,returned to earlier board,281,294,914,927,14,explorer.html#LF52-9/281
+LF52,9,Major,returned to earlier board,280,295,913,928,16,explorer.html#LF52-9/280
+LF52,9,Major,returned to earlier board,279,296,912,929,18,explorer.html#LF52-9/279
+LF52,9,Major,returned to earlier board,278,297,911,930,20,explorer.html#LF52-9/278
+LF52,9,Major,returned to earlier board,277,298,910,931,22,explorer.html#LF52-9/277
+LF52,9,Major,returned to earlier board,276,299,909,932,24,explorer.html#LF52-9/276
+LF52,9,Major,returned to earlier board,275,300,908,933,26,explorer.html#LF52-9/275
+LF52,9,Major,returned to earlier board,274,301,907,934,28,explorer.html#LF52-9/274
+LF52,9,Major,returned to earlier board,272,302,905,935,31,explorer.html#LF52-9/272
+LF52,9,Major,returned to earlier board,273,303,906,936,31,explorer.html#LF52-9/273
+LF52,9,Major,returned to earlier board,299,308,932,941,10,explorer.html#LF52-9/299
+LF52,9,Major,returned to earlier board,298,309,931,942,12,explorer.html#LF52-9/298
+LF52,9,Major,returned to earlier board,297,310,930,943,14,explorer.html#LF52-9/297
+LF52,9,Major,returned to earlier board,296,311,929,944,16,explorer.html#LF52-9/296
+LF52,9,Major,returned to earlier board,295,312,928,945,18,explorer.html#LF52-9/295
+LF52,9,Major,returned to earlier board,294,313,927,946,20,explorer.html#LF52-9/294
+LF52,9,Major,returned to earlier board,293,314,926,947,22,explorer.html#LF52-9/293
+LF52,9,Major,returned to earlier board,292,315,925,948,24,explorer.html#LF52-9/292
+LF52,9,Major,returned to earlier board,291,316,924,949,26,explorer.html#LF52-9/291
+LF52,9,Major,returned to earlier board,290,317,923,950,28,explorer.html#LF52-9/290
+LF52,9,Major,returned to earlier board,289,318,922,951,30,explorer.html#LF52-9/289
+LF52,9,Major,returned to earlier board,314,324,947,957,11,explorer.html#LF52-9/314
+LF52,9,Major,returned to earlier board,313,325,946,958,13,explorer.html#LF52-9/313
+LF52,9,Major,returned to earlier board,312,326,945,959,15,explorer.html#LF52-9/312
+LF52,9,Major,returned to earlier board,311,327,944,960,17,explorer.html#LF52-9/311
+LF52,9,Major,returned to earlier board,310,328,943,961,19,explorer.html#LF52-9/310
+LF52,9,Major,returned to earlier board,309,329,942,962,21,explorer.html#LF52-9/309
+LF52,9,Major,returned to earlier board,308,330,941,963,23,explorer.html#LF52-9/308
+LF52,9,Major,returned to earlier board,307,331,940,964,25,explorer.html#LF52-9/307
+LF52,9,Major,returned to earlier board,306,332,939,965,27,explorer.html#LF52-9/306
+LF52,9,Major,returned to earlier board,303,333,936,966,31,explorer.html#LF52-9/303
+LF52,9,Major,returned to earlier board,305,334,938,967,30,explorer.html#LF52-9/305
+LF52,9,Major,returned to earlier board,244,342,877,975,99,explorer.html#LF52-9/244
+LF52,9,Major,returned to earlier board,326,345,959,978,20,explorer.html#LF52-9/326
+LF52,9,Major,returned to earlier board,325,346,958,979,22,explorer.html#LF52-9/325
+LF52,9,Major,returned to earlier board,324,347,957,980,24,explorer.html#LF52-9/324
+LF52,9,Major,returned to earlier board,323,348,956,981,26,explorer.html#LF52-9/323
+LF52,9,Major,returned to earlier board,322,349,955,982,28,explorer.html#LF52-9/322
+LF52,9,Major,returned to earlier board,321,350,954,983,30,explorer.html#LF52-9/321
+LF52,9,Major,returned to earlier board,320,351,953,984,32,explorer.html#LF52-9/320
+LF52,9,Major,returned to earlier board,347,357,980,990,11,explorer.html#LF52-9/347
+LF52,9,Major,returned to earlier board,346,358,979,991,13,explorer.html#LF52-9/346
+LF52,9,Major,returned to earlier board,345,359,978,992,15,explorer.html#LF52-9/345
+LF52,9,Major,returned to earlier board,344,360,977,993,17,explorer.html#LF52-9/344
+LF52,9,Major,returned to earlier board,343,361,976,994,19,explorer.html#LF52-9/343
+LS20,2,Setback,review,51,54,66,69,4,explorer.html#LS20-2/51
+LS20,2,Setback,review,72,73,87,88,2,explorer.html#LS20-2/72
+LS20,2,Setback,life lost,1,54,16,69,54,explorer.html#LS20-2/1
+LS20,3,Setback,review,22,35,136,149,14,explorer.html#LS20-3/22
+LS20,3,Setback,life lost,1,35,115,149,35,explorer.html#LS20-3/1
+LS20,6,Setback,review,79,81,381,383,3,explorer.html#LS20-6/79
+LS20,6,Setback,life lost,1,81,303,383,81,explorer.html#LS20-6/1
+LS20,7,Major,review,68,104,535,571,37,explorer.html#LS20-7/68
+LS20,7,Major,review,147,205,614,672,59,explorer.html#LS20-7/147
+LS20,7,Major,review,206,273,673,740,68,explorer.html#LS20-7/206
+LS20,7,Major,review,274,333,741,800,60,explorer.html#LS20-7/274
+LS20,7,Major,10+ above reference,1,333,468,800,333,explorer.html#LS20-7/1
+LS20,7,Major,game cap,333,333,800,800,1,explorer.html#LS20-7/333
+LS20,7,Major,familiar boards,197,201,664,668,5,explorer.html#LS20-7/197
+LS20,7,Major,life lost,1,104,468,571,104,explorer.html#LS20-7/1
+LS20,7,Major,life lost,105,205,572,672,101,explorer.html#LS20-7/105
+LS20,7,Major,returned to earlier board,233,260,700,727,28,explorer.html#LS20-7/233
+LS20,7,Major,returned to earlier board,232,261,699,728,30,explorer.html#LS20-7/232
+LS20,7,Major,returned to earlier board,239,268,706,735,30,explorer.html#LS20-7/239
+LS20,7,Major,attempt lost,206,272,673,739,67,explorer.html#LS20-7/206
+LS20,7,Major,returned to earlier board,295,304,762,771,10,explorer.html#LS20-7/295
+S5I5,2,Probe,review,6,16,19,29,11,explorer.html#S5I5-2/6
+S5I5,2,Probe,familiar boards,11,16,24,29,6,explorer.html#S5I5-2/11
+S5I5,2,Probe,returned to earlier board,6,16,19,29,11,explorer.html#S5I5-2/6
+SC25,1,Short,review,10,29,10,29,20,explorer.html#SC25-1/10
+SC25,1,Short,6+ unchanged results,1,37,1,37,37,explorer.html#SC25-1/1
+SC25,1,Short,returned to earlier board,12,27,12,27,16,explorer.html#SC25-1/12
+SC25,3,Short,review,10,27,52,69,18,explorer.html#SC25-3/10
+SC25,3,Short,10+ above reference,1,44,43,86,44,explorer.html#SC25-3/1
+SC25,3,Short,returned to earlier board,10,23,52,65,14,explorer.html#SC25-3/10
+SC25,3,Short,returned to earlier board,11,27,53,69,17,explorer.html#SC25-3/11
+SC25,6,Major,review,22,37,173,188,16,explorer.html#SC25-6/22
+SC25,6,Major,review,45,61,196,212,17,explorer.html#SC25-6/45
+SC25,6,Major,review,88,96,239,247,9,explorer.html#SC25-6/88
+SC25,6,Major,10+ above reference,1,112,152,263,112,explorer.html#SC25-6/1
+SC25,6,Major,2+ challenged claims,1,112,152,263,112,explorer.html#SC25-6/1
+SC25,6,Major,returned to earlier board,22,37,173,188,16,explorer.html#SC25-6/22
+SC25,6,Major,returned to earlier board,47,58,198,209,12,explorer.html#SC25-6/47
+SC25,6,Major,returned to earlier board,45,59,196,210,15,explorer.html#SC25-6/45
+SC25,6,Major,attempt lost,1,60,152,211,60,explorer.html#SC25-6/1
+SK48,4,Short,review,11,28,157,174,18,explorer.html#SK48-4/11
+SK48,4,Short,review,36,47,182,193,12,explorer.html#SK48-4/36
+SK48,4,Short,review,84,98,230,244,15,explorer.html#SK48-4/84
+SK48,4,Short,10+ above reference,1,121,147,267,121,explorer.html#SK48-4/1
+SK48,4,Short,2+ challenged claims,1,121,147,267,121,explorer.html#SK48-4/1
+SK48,4,Short,familiar boards,22,28,168,174,7,explorer.html#SK48-4/22
+SK48,4,Short,returned to earlier board,13,26,159,172,14,explorer.html#SK48-4/13
+SK48,4,Short,returned to earlier board,12,27,158,173,16,explorer.html#SK48-4/12
+SK48,4,Short,returned to earlier board,11,28,157,174,18,explorer.html#SK48-4/11
+SK48,4,Short,returned to earlier board,36,47,182,193,12,explorer.html#SK48-4/36
+SK48,5,Probe,review,7,11,274,278,5,explorer.html#SK48-5/7
+SK48,5,Probe,familiar boards,7,11,274,278,5,explorer.html#SK48-5/7
+SU15,5,Short,review,5,18,65,78,14,explorer.html#SU15-5/5
+SU15,5,Short,review,19,36,79,96,18,explorer.html#SU15-5/19
+SU15,5,Short,review,40,57,100,117,18,explorer.html#SU15-5/40
+SU15,5,Short,10+ above reference,1,66,61,126,66,explorer.html#SU15-5/1
+SU15,5,Short,2+ challenged claims,1,66,61,126,66,explorer.html#SU15-5/1
+SU15,5,Short,familiar boards,19,36,79,96,18,explorer.html#SU15-5/19
+SU15,5,Short,familiar boards,40,45,100,105,6,explorer.html#SU15-5/40
+SU15,5,Short,repeated transitions,33,36,93,96,4,explorer.html#SU15-5/33
+SU15,5,Short,returned to earlier board,14,23,74,83,10,explorer.html#SU15-5/14
+SU15,5,Short,returned to earlier board,13,24,73,84,12,explorer.html#SU15-5/13
+SU15,5,Short,returned to earlier board,12,25,72,85,14,explorer.html#SU15-5/12
+SU15,5,Short,returned to earlier board,11,26,71,86,16,explorer.html#SU15-5/11
+SU15,5,Short,returned to earlier board,10,27,70,87,18,explorer.html#SU15-5/10
+SU15,5,Short,returned to earlier board,8,29,68,89,22,explorer.html#SU15-5/8
+SU15,5,Short,returned to earlier board,7,30,67,90,24,explorer.html#SU15-5/7
+SU15,5,Short,returned to earlier board,6,31,66,91,26,explorer.html#SU15-5/6
+SU15,5,Short,returned to earlier board,3,32,63,92,30,explorer.html#SU15-5/3
+SU15,5,Short,returned to earlier board,5,34,65,94,30,explorer.html#SU15-5/5
+SU15,5,Short,returned to earlier board,33,44,93,104,12,explorer.html#SU15-5/33
+SU15,5,Short,returned to earlier board,2,45,62,105,44,explorer.html#SU15-5/2
+SU15,5,Short,attempt lost,1,56,61,116,56,explorer.html#SU15-5/1
+TN36,1,Probe,review,2,24,2,24,23,explorer.html#TN36-1/2
+TN36,1,Probe,6+ unchanged results,1,30,1,30,30,explorer.html#TN36-1/1
+TN36,7,Major,review,13,123,142,252,111,explorer.html#TN36-7/13
+TN36,7,Major,review,124,140,253,269,17,explorer.html#TN36-7/124
+TN36,7,Major,review,156,202,285,331,47,explorer.html#TN36-7/156
+TN36,7,Major,review,204,212,333,341,9,explorer.html#TN36-7/204
+TN36,7,Major,10+ above reference,1,220,130,349,220,explorer.html#TN36-7/1
+TN36,7,Major,6+ unchanged results,1,220,130,349,220,explorer.html#TN36-7/1
+TN36,7,Major,2+ challenged claims,1,220,130,349,220,explorer.html#TN36-7/1
+TN36,7,Major,familiar boards,74,81,203,210,8,explorer.html#TN36-7/74
+TN36,7,Major,repeated transitions,75,81,204,210,7,explorer.html#TN36-7/75
+TN36,7,Major,repeated transitions,120,122,249,251,3,explorer.html#TN36-7/120
+TN36,7,Major,returned to earlier board,19,38,148,167,20,explorer.html#TN36-7/19
+TN36,7,Major,returned to earlier board,43,58,172,187,16,explorer.html#TN36-7/43
+TN36,7,Major,returned to earlier board,40,61,169,190,22,explorer.html#TN36-7/40
+TN36,7,Major,returned to earlier board,16,74,145,203,59,explorer.html#TN36-7/16
+TN36,7,Major,returned to earlier board,17,75,146,204,59,explorer.html#TN36-7/17
+TN36,7,Major,returned to earlier board,62,76,191,205,15,explorer.html#TN36-7/62
+TN36,7,Major,returned to earlier board,20,78,149,207,59,explorer.html#TN36-7/20
+TN36,7,Major,returned to earlier board,21,79,150,208,59,explorer.html#TN36-7/21
+TN36,7,Major,returned to earlier board,23,80,152,209,58,explorer.html#TN36-7/23
+TN36,7,Major,returned to earlier board,82,91,211,220,10,explorer.html#TN36-7/82
+TN36,7,Major,returned to earlier board,67,114,196,243,48,explorer.html#TN36-7/67
+TN36,7,Major,returned to earlier board,91,117,220,246,27,explorer.html#TN36-7/91
+TN36,7,Major,returned to earlier board,89,119,218,248,31,explorer.html#TN36-7/89
+TN36,7,Major,returned to earlier board,90,121,219,250,32,explorer.html#TN36-7/90
+TN36,7,Major,attempt lost,1,122,130,251,122,explorer.html#TN36-7/1
+TR87,4,Probe,review,20,24,140,144,5,explorer.html#TR87-4/20
+TR87,4,Probe,review,33,35,153,155,3,explorer.html#TR87-4/33
+TR87,4,Probe,familiar boards,20,24,140,144,5,explorer.html#TR87-4/20
+TR87,4,Probe,repeated transitions,33,35,153,155,3,explorer.html#TR87-4/33
+TR87,5,Probe,review,35,37,197,199,3,explorer.html#TR87-5/35
+TR87,5,Probe,repeated transitions,35,37,197,199,3,explorer.html#TR87-5/35
+TU93,2,Setback,review,1,5,19,23,5,explorer.html#TU93-2/1
+TU93,2,Setback,attempt lost,1,4,19,22,4,explorer.html#TU93-2/1
+TU93,5,Setback,review,1,8,70,77,8,explorer.html#TU93-5/1
+TU93,5,Setback,attempt lost,1,7,70,76,7,explorer.html#TU93-5/1
+TU93,8,Setback,review,1,10,150,159,10,explorer.html#TU93-8/1
+TU93,8,Setback,10+ above reference,1,33,150,182,33,explorer.html#TU93-8/1
+TU93,8,Setback,attempt lost,1,9,150,158,9,explorer.html#TU93-8/1
+VC33,1,Probe,review,1,3,1,3,3,explorer.html#VC33-1/1
+VC33,1,Probe,unchanged,1,3,1,3,3,explorer.html#VC33-1/1
+VC33,5,Probe,review,37,41,96,100,5,explorer.html#VC33-5/37
+VC33,5,Probe,familiar boards,37,41,96,100,5,explorer.html#VC33-5/37
+WA30,4,Probe,review,64,76,227,239,13,explorer.html#WA30-4/64
+WA30,4,Probe,repeated transitions,74,76,237,239,3,explorer.html#WA30-4/74
+WA30,4,Probe,returned to earlier board,64,73,227,236,10,explorer.html#WA30-4/64
+WA30,4,Probe,returned to earlier board,67,76,230,239,10,explorer.html#WA30-4/67
+WA30,7,Short,review,28,48,449,469,21,explorer.html#WA30-7/28
+WA30,7,Short,review,55,67,476,488,13,explorer.html#WA30-7/55
+WA30,7,Short,review,85,86,506,507,2,explorer.html#WA30-7/85
+WA30,7,Short,10+ above reference,1,106,422,527,106,explorer.html#WA30-7/1
+WA30,8,Major,review,1,151,528,678,151,explorer.html#WA30-8/1
+WA30,8,Major,review,152,302,679,829,151,explorer.html#WA30-8/152
+WA30,8,Major,review,303,453,830,980,151,explorer.html#WA30-8/303
+WA30,8,Major,review,454,604,981,1131,151,explorer.html#WA30-8/454
+WA30,8,Major,review,605,755,1132,1282,151,explorer.html#WA30-8/605
+WA30,8,Major,review,756,906,1283,1433,151,explorer.html#WA30-8/756
+WA30,8,Major,review,907,1057,1434,1584,151,explorer.html#WA30-8/907
+WA30,8,Major,review,1058,1208,1585,1735,151,explorer.html#WA30-8/1058
+WA30,8,Major,review,1209,1356,1736,1883,148,explorer.html#WA30-8/1209
+WA30,8,Major,10+ above reference,1,1356,528,1883,1356,explorer.html#WA30-8/1
+WA30,8,Major,2+ challenged claims,1,1356,528,1883,1356,explorer.html#WA30-8/1
+WA30,8,Major,attempt lost,1,150,528,677,150,explorer.html#WA30-8/1
+WA30,8,Major,attempt lost,152,301,679,828,150,explorer.html#WA30-8/152
+WA30,8,Major,attempt lost,303,452,830,979,150,explorer.html#WA30-8/303
+WA30,8,Major,attempt lost,454,603,981,1130,150,explorer.html#WA30-8/454
+WA30,8,Major,attempt lost,605,754,1132,1281,150,explorer.html#WA30-8/605
+WA30,8,Major,attempt lost,756,905,1283,1432,150,explorer.html#WA30-8/756
+WA30,8,Major,attempt lost,907,1056,1434,1583,150,explorer.html#WA30-8/907
+WA30,8,Major,attempt lost,1058,1207,1585,1734,150,explorer.html#WA30-8/1058
+WA30,9,Setback,review,1,71,1884,1954,71,explorer.html#WA30-9/1
+WA30,9,Setback,attempt lost,1,70,1884,1953,70,explorer.html#WA30-9/1

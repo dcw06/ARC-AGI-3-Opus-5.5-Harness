@@ -1,0 +1,29 @@
+Testing evidence-v5-bhqq79dg
+ls20-9607627b 800 actions matched {'decisions': 799, 'characters': 29122098, 'resets': 1}
+cn04-2fe56bfb 697 actions matched {'decisions': 695, 'characters': 26493313, 'resets': 2}
+bp35-0a0ad940 700 actions matched {'decisions': 689, 'characters': 27808000, 'resets': 11}
+lf52-271a04aa 1097 actions matched {'decisions': 1097, 'characters': 43682667}
+wa30-ee6fef47 2017 actions matched {'decisions': 2008, 'characters': 79854282, 'resets': 9}
+re86-8af5384d 609 actions matched {'decisions': 609, 'characters': 21770702}
+ka59-38d34dbb 556 actions matched {'decisions': 555, 'characters': 20263953, 'resets': 1}
+dc22-fdcac232 553 actions matched {'decisions': 553, 'characters': 21215346}
+s5i5-18d95033 276 actions matched {'decisions': 276, 'characters': 9953167}
+tn36-ef4dde99 349 actions matched {'decisions': 348, 'characters': 12868778, 'resets': 1}
+sk48-d8078629 506 actions matched {'decisions': 506, 'characters': 18161231}
+g50t-5849a774 415 actions matched {'decisions': 415, 'characters': 16148971}
+tr87-cd924810 271 actions matched {'decisions': 271, 'characters': 9361666}
+ar25-0c556536 263 actions matched {'decisions': 263, 'characters': 9292639}
+sc25-635fd71a 263 actions matched {'decisions': 262, 'characters': 10119323, 'with_cases': 167, 'cases_with_check': 167, 'separated_change': 163, 'different_destinations': 5, 'resets': 1}
+m0r0-492f87ba 228 actions matched {'decisions': 228, 'characters': 7776352}
+sp80-589a99af 210 actions matched {'decisions': 210, 'characters': 6937876}
+tu93-0768757b 211 actions matched {'decisions': 208, 'characters': 7621107, 'resets': 3}
+vc33-5430563c 209 actions matched {'decisions': 209, 'characters': 7879754}
+cd82-fb555c5d 147 actions matched {'decisions': 147, 'characters': 5279244}
+su15-1944f8ab 182 actions matched {'decisions': 181, 'characters': 7254712, 'resets': 1}
+lp85-305b61c3 112 actions matched {'decisions': 112, 'characters': 4111285}
+ft09-0d8bbf25 75 actions matched {'decisions': 75, 'characters': 2323053}
+r11l-495a7899 81 actions matched {'decisions': 81, 'characters': 2866368}
+sb26-7fbdac44 124 actions matched {'decisions': 124, 'characters': 4029774}
+cd82-fb555c5d 104 actions matched {'decisions': 104, 'characters': 3735565, 'original_characters': 3699773}
+sc25-635fd71a 350 actions matched {'decisions': 346, 'characters': 13918186, 'original_characters': 13387994, 'resets': 4, 'with_cases': 213, 'cases_with_check': 213, 'separated_change': 182, 'different_destinations': 106}
+Totals {'decisions': 10921, 'characters': 412195661, 'resets': 30, 'compare_rules': 1612, 'unsaved_observation': 282, 'visits': 746, 'reported_difference': 182, 'with_cases': 167, 'cases_with_check': 167, 'separated_change': 163, 'different_destinations': 5}

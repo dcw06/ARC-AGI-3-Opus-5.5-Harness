@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rule interpretation · December 18</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#1e302f;background:#f6f5ef;font:16px/1.5 system-ui,sans-serif}
+header{background:#143d3c;color:#fafbf6;padding:28px 0 22px}
+.wrap{width:min(1060px,94%);margin:auto}
+h1{font-size:clamp(26px,4vw,38px);letter-spacing:-.03em;line-height:1.18;margin:5px 0}
+.eyebrow, label{font-size:12px;letter-spacing:.08em;font-weight:700;text-transform:uppercase}
+.eyebrow{color:#88e4c2}
+header p{color:#d1e6de;margin-bottom:0}
+nav{background:white;border-bottom:1px solid #d7dcd3;position:sticky;top:0;z-index:1;padding:14px 0}
+.inputs{display:flex;gap:12px;align-items:end;flex-wrap:wrap}
+label{display:block;color:#536867;flex:1}
+label:first-child,label:nth-child(4){flex:1.55}
+select,input,button{border-radius:6px;padding:7px 9px;font:15px system-ui;border:1px solid #b3c9c2;color:#163e39;background:#fff}
+select,input{display:block;width:100%;margin-top:3px}
+button{cursor:pointer;background:#f4f8f6}
+main{padding-bottom:35px}
+#info{margin:19px 0 14px;font-size:15px;color:#4c6261}
+#total{font-weight:700;color:#17473b}
+article{border:1px solid #d7dcd3;background:white;border-radius:9px;padding:16px 21px 18px;margin-bottom:12px;overflow-wrap:anywhere}
+h2{font-size:19px;line-height:1.35;margin:11px 0 6px;letter-spacing:-.01em}
+a,summary{color:#026357;font-weight:650;cursor:pointer}
+a{text-underline-offset:3px}
+p{margin:6px 0}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:14px}
+.tag{padding:2px 8px;font-size:13px;font-weight:650;border-radius:4px;background:#e8f2ef;color:#105949}
+.warn{background:#fcecd4;color:#85541c}
+.bl{margin-left:auto}
+.grid{display:grid;grid-template-columns:1.22fr 1fr;gap:24px}
+.take{border-left:3px solid #70b99c;padding-left:14px;color:#234f46}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 ui-monospace,monospace}
+details{margin-top:10px}
+small{font-size:14px;color:#546560}
+#more{width:100%;margin:8px 0 30px}
+@media(max-width:760px){.grid{display:block}.inputs{gap:7px}label,label:first-child,label:nth-child(4){flex:1 0 41%}nav{position:static}article{padding:13px}.bl{margin-left:0}header{padding:17px 0}}
+</style>
+<header><div class="wrap">
+<div class="eyebrow">ARC-AGI-3 · Public development run · 17–18 December 2026</div>
+<h1>Where rule interpretation broke down</h1>
+<p>25 games · 183 levels · 10,921 decisions · WA30 won at 2,017 of 2,025 actions</p>
+</div></header>
+<nav><div class="wrap inputs">
+<label>View<select id="tab">
+<option value="cases">Reviewed cases</option>
+<option value="levels">All levels</option>
+<option value="flags">Player flags</option>
+<option value="claims">All hypotheses</option>
+<option value="proposals">Rule edits</option>
+<option value="tests">Formal tests</option>
+<option value="final">Last rule sets</option>
+<option value="notes">Other notes</option>
+</select></label>
+<label>Game<select id="game"></select></label>
+<label id="levellabel">Level<select id="level"></select></label>
+<label>Find text<input id="q" type="search" placeholder="portal, facing, H229…"></label>
+<button type="button" id="reset">Reset</button>
+</div></nav>
+<main class="wrap">
+<div id="info"><span id="total" aria-live="polite"></span> &nbsp; <span id="hint"></span></div>
+<section id="list"></section>
+<button id="more" type="button">Show more</button>
+<small>Moves start at 1 per level. Game actions include controller resets. Board links open the adjacent offline <a href="../stalls_20261218/explorer.html">move explorer</a>. A reply at move m generally interprets the board after m−1.</small>
+</main>
+<script>
+const data=/*DATA*/;
+const by=id=>document.getElementById(id);
+const tab=by('tab'), game=by('game'), level=by('level'), search=by('q');
+const help={
+ cases:'Each case links to one representative move. Select a game to include cases spanning several levels. Open means the precise mechanic is unresolved. Check marks games with limited evidence of a gap.',
+ levels:'All levels, including those with no explicit challenge. Counts describe the recorded replies. Click a game to inspect its rule edits.',
+ claims:'One row per decision. Search the accepted player hypotheses by wording, ID, move (m93) or game action (t560). A hypothesis can be an alternative the player is testing.',
+ flags:'Every challenge and every contradicted mention, including repeated IDs, alternate explanations and abandoned plans. These are review leads.',
+ proposals:'Every rule proposal compared with the next playable prompt. Visible means its text was in a numbered slot. A deferred proposal can still appear in other notes.',
+ tests:'One row per two-case test. Matched counts cases where the logged starting cells and inputs met the declared plan.',
+ final:'The numbered rules on the final playable prompt of each game. The level filter selects the level where the rule was recorded.',
+ notes:'Object notes, no-effect lessons, game-over lessons, test updates and level briefs in the player’s own words.'
+};
+const names={visible:'Visible',full_store:'Full store',mismatch:'Wrong cell evidence',citation_or_comparison:'Missing evidence',last:'No next prompt'};
+const esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const options=(a,first)=>'<option value="">'+first+'</option>'+a.map(x=>'<option>'+x+'</option>').join('');
+game.innerHTML=options([...new Set(data.levels.map(r=>r.game))],'All 25');
+function levels(){
+ const was=level.value;
+ level.innerHTML=options([...new Set(data.levels.filter(x=>!game.value||x.game===game.value).map(r=>r.level))].sort((a,b)=>a-b),'All');
+ level.value=was;
+ if(level.selectedIndex<0)level.value='';
+}
+function detail(title,v){
+ if(!v)return '';
+ let content=v;
+ if(typeof v==='string'&&/^[\[{]/.test(v))try{content=JSON.stringify(JSON.parse(v),null,2)}catch{}
+ return '<details><summary>'+esc(title)+'</summary><pre>'+esc(content)+'</pre></details>';
+}
+function article(r){
+ const g=r.game,l=r.level||r.from_level;
+ const dest=r.board||'../stalls_20261218/explorer.html#'+g+'-'+l+'/1';
+ const spot='<a target="_blank" rel="noopener" href="'+esc(dest)+'">'+g+' L'+l+(r.move?' · move '+r.move:' · opening')+' ↗</a>';
+ const gameLink='<a class="bl" href="#'+g+'/claims/'+l+(r.move?'/m'+r.move:'')+'">Hypotheses</a><a href="#'+g+'/proposals">Rule edits</a><a href="#'+g+'/flags">Flags</a>';
+ let tag=r.kind||'',title='',body='',warn=false;
+ if(tab.value==='cases'){
+  title=r.issue;warn=['Open','Transfer'].includes(tag);
+  body='<div class="grid"><p>'+esc(r.evidence)+'</p><p class="take">'+esc(r.interpretation)+'</p></div>';
+ }else if(tab.value==='claims'){
+  tag='m'+r.move;
+  body=r.claims.map(h=>'<p><b>'+esc(h.id)+' · '+esc(h.status)+'</b> '+esc(h.statement)+' <small>'+esc(h.evidence_ids.join(', '))+'</small></p>').join('')||'<p>No hypotheses in this reply.</p>';
+ }else if(tab.value==='flags'){
+  tag=r.kind==='challenge'?'Challenge':r.first?'First contradiction for ID':'Repeated ID';
+  title=r.target;body='<p>'+esc(r.statement)+'</p><small>'+esc(r.evidence)+'</small>'+detail('Previous wording for this ID · '+r.prior_status,r.prior_wording);
+ }else if(tab.value==='proposals'){
+  tag=names[r.result];warn=r.result!=='visible';
+  title=r.replaces?'Revise slot '+r.replaces:'Add rule'+(r.slot?' in slot '+r.slot:'');
+  body='<p>'+esc(r.proposal)+'</p><small>'+esc(r.reason)+' '+esc(r.basis)+'</small>'+detail('Original wording',r.previous)+detail('Proposed comparison',r.comparison)+detail('Observed comparison',r.observed);
+ }else if(tab.value==='levels'){
+  tag=r.clears?'Cleared':'Capped';warn=!r.clears;
+  title=r.actions+' actions · '+r.ids+' contradicted IDs · '+r.challenges+' challenges';
+  body='<p>'+r.full+' of '+r.replies+' prompts had 16 rules. '+r.visible+' of '+r.proposed+' proposed edits were visible on the next playable prompt.</p>'+detail('Counts',JSON.stringify(r));
+ }else if(tab.value==='tests'){
+  tag=r.matched+' of '+r.cases+' cases matched';warn=!r.complete;
+  title=JSON.parse(r.test).fixed;body='<p>'+esc(r.reason)+'</p>'+detail('Mismatch',r.mismatch)+detail('Test and results',r.test);
+ }else if(tab.value==='final'){
+  tag='Slot '+r.slot+' · '+r.recorded;body='<p>'+esc(r.rule)+'</p><small>Last prompt at action '+r.last_prompt+' · '+esc(r.basis)+'</small>'+detail('Review',r.review);
+ }else{
+  const n=JSON.parse(r.content);
+  title=n.look||n.target||'';
+  body='<p>'+esc(n.rule||n.does||n.won_by||n.fixed||n.stop||n.result||'')+'</p>'+detail('Full note',r.content);
+ }
+ return '<article><div class="row">'+spot+'<span class="tag '+(warn?'warn':'')+'">'+esc(tag)+'</span>'+(r.game_action?'<small>t'+r.game_action+'</small>':'')+gameLink+'</div>'+(title?'<h2>'+esc(title)+'</h2>':'')+body+'</article>';
+}
+let loading=false;
+async function loadClaims(){
+ if(loading)return;
+ loading=true;
+ try{
+  const bytes=Uint8Array.from(atob('CLAIMS_PAYLOAD'),c=>c.charCodeAt(0));
+  const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+  data.claims=await new Response(stream).json();
+  if(tab.value==='claims')render();
+ }catch(err){
+  if(tab.value==='claims')by('total').textContent='Could not open compressed hypotheses. Try a current browser with DecompressionStream support.';
+ }finally{loading=false}
+}
+function matches(r,q){
+ if(/^m[0-9]+$/.test(q))return Number(q.slice(1))===r.move;
+ if(/^t[0-9]+$/.test(q))return Number(q.slice(1))===r.game_action;
+ if(r.claims){
+  if(/^h[0-9]+$/.test(q))return r.claims.some(h=>h.id.toLowerCase()===q);
+  if(!r.text)r.text=JSON.stringify(r.claims).toLowerCase();
+  return r.text.includes(q);
+ }
+ return Object.values(r).join(' ').toLowerCase().includes(q);
+}
+let limit=40;
+function render(append=false){
+ if(!append)limit=40;
+ if(tab.value==='claims'&&!data.claims){
+  by('list').innerHTML='';by('total').textContent='Loading the recorded hypotheses…';by('hint').textContent='';by('more').hidden=true;
+  loadClaims();return;
+ }
+ const q=search.value.trim().toLowerCase();
+ const items=data[tab.value].filter(r=>(!game.value||r.game===game.value)&&(!level.value||String(r.level||r.from_level)===level.value)&&(!q||matches(r,q)));
+ by('hint').textContent=help[tab.value];
+ by('total').textContent=items.length+' results';
+ by('list').innerHTML=items.slice(0,limit).map(article).join('')||'<p>Nothing matches these filters.</p>';
+ by('more').hidden=limit>=items.length;
+}
+function route(){
+ const [g,t,l,q]=location.hash.slice(1).split('/');
+ game.value=g||''; if(game.selectedIndex<0)game.value='';
+ tab.value=Object.hasOwn(help,t)?t:'cases'; levels();level.value=l||'';
+ if(level.selectedIndex<0)level.value='';
+ search.value=q||'';render();window.scrollTo(0,0);
+}
+function change(){
+ const h='#'+game.value+'/'+tab.value+'/'+level.value;
+ if(location.hash!==h)history.replaceState(null,'',h);
+ render();
+}
+game.onchange=()=>{level.value='';levels();change()};
+tab.onchange=level.onchange=change;
+search.oninput=()=>render();
+by('reset').onclick=()=>{history.replaceState(null,'','#');route()};
+by('more').onclick=()=>{limit+=60;render(true)};
+window.onhashchange=route;
+route();
+</script>
+</html>

@@ -4,18 +4,62 @@ This harness plays the 25 public [ARC-AGI-3](https://arcprize.org) games with Cl
 The model chooses actions from board observations and the evidence it collects during play.
 Its memory carries across levels and resets within a game. Each new game starts with empty memory.
 
-## December 2026 update
+## V5 decision checks
+
+[V5](research/level_brief_v1/evidence_v5/README.md) asks the player to check whether a remembered
+rule fits the current board. It can show earlier counterexamples, compare outcomes of similar inputs
+and recall observations that did not fit in the 16 rule slots. Each game starts with a fresh history.
+
+On **SC25**, V5 cleared all six levels in **244 of 350 actions** and scored **100.00 locally**.
+The [comparison replay](reports/level_brief_v1/sc25_v5_20261218/replay.html) includes V5, V3 and the
+earlier 16-rule run. [The move-by-move review](reports/level_brief_v1/sc25_v5_20261218/README.md)
+shows how the player used a distant shot and learned to match a jump to the piece size.
+SC25 informed development, so one run cannot establish generalization.
+
+The [offline evaluation](reports/level_brief_v1/evidence_v5_20261218/README.md) measures what information
+was available before recorded actions. It covers 10,921 decisions and 30 resets from the previous
+25-game run. Its score belongs to that earlier player. The [stall analysis](reports/level_brief_v1/stalls_20261218/README.md),
+[rule review](reports/level_brief_v1/rule_gaps_20261218/README.md) and
+[V4 comparison](reports/level_brief_v1/stuck_v4_20261218/README.md) explain what prompted these changes.
+
+### Run V5
+
+Use Python 3.12 with the [project dependencies](requirements.txt) and Git installed. The standalone
+builder checks the source files against the [baseline manifest](research/level_brief_v1/evidence_v3/base_files.json),
+applies the three variants in order and prints the path to an isolated build. These checks run offline.
+
+```sh
+PY="$(python -c 'import sys; print(sys.executable)')"
+V=research/level_brief_v1/evidence_v5
+"$PY" -B "$V/check.py" -v
+"$PY" -B reports/level_brief_v1/evidence_v5_20261218/regression.py
+TREE=$("$PY" -B "$V/prepare.py")
+(cd "$TREE" && "$PY" -B -m research.level_brief_v1.alternative_runs play --help)
+```
+
+For a fresh game, install the [game files and Claude CLI](#running-it) and use the same shell.
+The following command spends subscription quota. Substitute any public game ID for `sc25`.
+
+```sh
+(cd "$TREE" && "$PY" -B -m research.level_brief_v1.alternative_runs play sc25 --send)
+```
+
+The runner writes to `$TREE/.cache/claude_arc_runs/`. The first event identifies the variant as
+`evidence-v5`. Running the original command from the repository root still selects the previous player.
+
+## December 2026 baseline
 
 The 16-rule harness scored **94.01% locally**. It solved **23 of 25 games** and completed
 **181 of 183 levels** in 10,951 actions. Only BP35 level 9 and LS20 level 7 remained unsolved.
 
-The updated [runner](research/level_brief_v1/alternative_runs.py) keeps up to 16 rules.
+The [baseline runner](research/level_brief_v1/alternative_runs.py) keeps up to 16 rules.
 It remembers how objects responded under different conditions, tracks unfinished experiments
 and checks proposed rule changes against earlier observations. Some public games informed
 these changes, so this is a development-set result.
 
 - [Local scores and action budgets by game](reports/level_brief_v1/local_16rules_20261217/README.md)
 - [Per-level results, human baselines and source hashes](reports/level_brief_v1/local_16rules_20261217/results.json)
+- [Recorded actions and observation hashes](reports/level_brief_v1/data/recorded_actions_16rules_20261218.json)
 - [ARC scorecard for the recorded actions](https://arcprize.org/scorecards/31de0c83-5db9-4ab9-8b3c-f098aaab1d69)
 
 ## Original paper results
@@ -171,11 +215,11 @@ key in `.env` as `ARC_API_KEY=...`.
 python -m unittest discover -s tests -t .
 ```
 
-The tests make no model call. Two of them are skipped without the original 6 November run log, which is not in the
-repository.
+The tests make no model calls. Checks that depend on private run histories skip when the corresponding
+logs are absent. The archived evaluations include aggregate results and public replay pages.
 
 Put the public game files under `environment_files/<game>/<version>/<game>.py` in the layout
-the ARC toolkit downloads. To play a fresh game with the 16-rule harness, run the following
+the ARC toolkit downloads. To play a fresh game with the earlier 16-rule player, run the following
 from the repository root. The `--send` flag enables calls to your Claude subscription.
 
 ```sh

@@ -1,0 +1,166 @@
+{
+  "game": "sc25-635fd71a",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "rule_limit": 16,
+  "action_cap": 350,
+  "restored_actions": 0,
+  "scoring": "Local estimate using ARC level baselines. No new ARC scorecard submitted.",
+  "level_baseline_actions": [
+    36,
+    6,
+    32,
+    83,
+    143,
+    50
+  ],
+  "updated_v5": {
+    "run": "evidence-v5-sc25-20261218T142102Z-c20261219T025509Z-c20261219T050044Z",
+    "actions": 244,
+    "level_actions": [
+      20,
+      5,
+      23,
+      32,
+      103,
+      61
+    ],
+    "levels_completed": 6,
+    "resets": 1,
+    "final_state": "WIN",
+    "model_responses": 245,
+    "local_score": 100.0,
+    "level_scores": [
+      115.0,
+      115.0,
+      115.0,
+      115.0,
+      115.0,
+      67.18624025799517
+    ],
+    "offline_replay_actions_matched": 244,
+    "evidence": {
+      "decisions_with_frame_changes": 42,
+      "decisions_with_review": 7,
+      "proposed_notes": 31,
+      "conditions": 3,
+      "explanation": 4,
+      "comparison": 1,
+      "test_edits": 0,
+      "rule_cases": 182,
+      "decision_check": 108,
+      "visits": 19,
+      "compare_rules": 87,
+      "reported_difference": 10,
+      "unsaved_observation": 27
+    },
+    "stop_reason": "win",
+    "elapsed_seconds": 5431.970472584246,
+    "elapsed_seconds_last_segment": 1564.8963833751623,
+    "verified_continuations": [
+      {
+        "run": "evidence-v5-sc25-20261218T142102Z",
+        "through_action": 49,
+        "elapsed_seconds": 848.7176362499595,
+        "event_log_sha256": "3c486eb56f8463cc3945b1f856feb5ac7565f2ddf62b9b40e5d694cab4c43644",
+        "actions_uncertain": 0,
+        "record_integrity_verified": true,
+        "next_request_matched": true
+      },
+      {
+        "run": "evidence-v5-sc25-20261218T142102Z-c20261219T025509Z",
+        "through_action": 184,
+        "elapsed_seconds": 3018.356452959124,
+        "event_log_sha256": "e8f63b68e5f91262182c14c471234021d46d5850775f91749f3fd5d78731fc90",
+        "actions_uncertain": 0,
+        "record_integrity_verified": true,
+        "next_request_matched": true
+      }
+    ],
+    "actions_uncertain": 0,
+    "model_requests": 245,
+    "record_integrity_verified": true,
+    "build_hashes_verified": true,
+    "event_log_sha256": "963e3c22fbcfcbce81a0110ace9b9e48f966fb3736076ac44694c64b544f5cc7"
+  },
+  "previous_v3": {
+    "run": "evidence-v3-sc25-20261218T060314Z-c20261218T065953Z-c20261218T125732Z",
+    "actions": 350,
+    "level_actions": [
+      101,
+      5,
+      17,
+      103,
+      124,
+      0
+    ],
+    "levels_completed": 4,
+    "resets": 4,
+    "final_state": "NOT_FINISHED",
+    "model_responses": 349,
+    "local_score": 40.35458883434338,
+    "level_scores": [
+      12.704636800313693,
+      115.0,
+      115.0,
+      64.93543218022432,
+      0.0,
+      0.0
+    ],
+    "offline_replay_actions_matched": 350
+  },
+  "previous_v2": {
+    "run": "alternatives-sc25-20261217T075756Z",
+    "actions": 263,
+    "level_actions": [
+      37,
+      5,
+      44,
+      29,
+      36,
+      112
+    ],
+    "levels_completed": 6,
+    "resets": 1,
+    "final_state": "WIN",
+    "model_responses": 263,
+    "local_score": 77.99640039031681,
+    "level_scores": [
+      94.66764061358657,
+      115.0,
+      52.892561983471076,
+      115.0,
+      115.0,
+      19.929846938775512
+    ],
+    "offline_replay_actions_matched": 263
+  },
+  "score_change_vs_v3": 59.64541116565662,
+  "score_change_vs_v2": 22.003599609683192,
+  "updated_build": {
+    "base": "04fad64b77874fb8b4be7400ce74eda937c7a2c0",
+    "files": {
+      "alternative_runs.py": "840d521ce469c09cdaf90a2b45563b26d0e57e15484668d1187da272ec7507d3",
+      "alternatives.py": "949d1b953c2b6b048757f33178fec5bbd463d0482402a1677a354fbaa1ee7c2b",
+      "decision_checks.py": "b4575fa5acd532d21847a6f6331739c5b046a343f42d15ba188b35013f3f2976",
+      "dry_run.py": "38c86c40b3c342d67c1e326b2af8f1b1f845456e8daa0099cad5eee5606e5aa5",
+      "evidence.py": "5fde15d2cf6f8847b4e7b1ff431f1a471751d6020286e7687710dac7fa8b4f38",
+      "experiments.py": "949ceecc7aa116e0fcb1df4a6c6dc4f41bb77863cade0e9e140e8b775930e69f",
+      "interactions.py": "c377f940ffb1c5186923c2cdb1ebf0ccaeb1787c40b4324b17af27cd9ab20006",
+      "learning.py": "2215f94fdd24b6a8e86c90fb423efb53b6e03ef817139b671873970df745ae14",
+      "replay_scorecard.py": "63dd0f87dd6efe81adb8c1d041a189fb4d484c26e4ca4d17865552956ddc530d",
+      "review.py": "9fa21542f2ea08cd69e73c7eea63cc19ff4460f9213d5bc1f3dc4045dc85c9fb",
+      "rule_cases.py": "2e668f2a08fbb787dfa38d7150c47d964da543879b6dcbacd1f0fb9cea5116db",
+      "rule_checks.py": "373cf1438a78e8cf27699e15f9eebaf098fcb7d7981bf9ecf1b5f33447138798",
+      "runs.py": "f6d3297aa17a77606bfa31e3c3a2241948ed91464979068d4df43809ac1050ae",
+      "token_usage.py": "1bdabc1a065d8f6b2cc18a1b1be540600943817334873114852b2e7457747153",
+      "whole_continue_longer.py": "0b152dbac62e98ebcda924b778503661046d29fdd4abd0880cf7b55041c4624c",
+      "whole_games.py": "fd25198037b9b5c1a07e4dd3da0b353fd3f9e4c1b03b2752cfdb0fb12cf9281c",
+      "whole_games_last.py": "54192d3386d9914e70cb6e83d64413bdfaade022f6dcd9819704277c9ab144bf",
+      "whole_games_official.py": "ae840c32ffb1fefb5c129c85158fb1a049bf2f72703facea533804320708477e",
+      "whole_games_rest.py": "2553fbbeaa82297fa5f7f2ba5afec776ac2f2385f608abdd4b2df3f48ad5e1a6",
+      "whole_results.py": "f2e63b4cf6cbbcf30d3a2d2813f580d500e6463146d9928260d4dfa460c29936",
+      "whole_verify.py": "e7cdb06ff7cfbf01c8d309864a82e54a336d3812efb3fbcd166a300077a92c65"
+    }
+  }
+}

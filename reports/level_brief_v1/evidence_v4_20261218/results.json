@@ -1,0 +1,229 @@
+{
+  "build": {
+    "base": "d2d0b7b6eaa4910f4ea88f4ea395b79c67c8d8b4",
+    "files": {
+      "alternative_runs.py": "10f921680153936976dc951399647e79276503615f4a64ae31f0e289aa246786",
+      "alternatives.py": "949d1b953c2b6b048757f33178fec5bbd463d0482402a1677a354fbaa1ee7c2b",
+      "dry_run.py": "38c86c40b3c342d67c1e326b2af8f1b1f845456e8daa0099cad5eee5606e5aa5",
+      "evidence.py": "5fde15d2cf6f8847b4e7b1ff431f1a471751d6020286e7687710dac7fa8b4f38",
+      "experiments.py": "949ceecc7aa116e0fcb1df4a6c6dc4f41bb77863cade0e9e140e8b775930e69f",
+      "interactions.py": "c377f940ffb1c5186923c2cdb1ebf0ccaeb1787c40b4324b17af27cd9ab20006",
+      "learning.py": "b4cfc3aec071c544a3eee8782908844baeccb10b0d02666f14aa56d99b462042",
+      "replay_scorecard.py": "63dd0f87dd6efe81adb8c1d041a189fb4d484c26e4ca4d17865552956ddc530d",
+      "review.py": "9fa21542f2ea08cd69e73c7eea63cc19ff4460f9213d5bc1f3dc4045dc85c9fb",
+      "rule_cases.py": "2e668f2a08fbb787dfa38d7150c47d964da543879b6dcbacd1f0fb9cea5116db",
+      "rule_checks.py": "373cf1438a78e8cf27699e15f9eebaf098fcb7d7981bf9ecf1b5f33447138798",
+      "runs.py": "f6d3297aa17a77606bfa31e3c3a2241948ed91464979068d4df43809ac1050ae",
+      "token_usage.py": "1bdabc1a065d8f6b2cc18a1b1be540600943817334873114852b2e7457747153",
+      "whole_continue_longer.py": "0b152dbac62e98ebcda924b778503661046d29fdd4abd0880cf7b55041c4624c",
+      "whole_games.py": "fd25198037b9b5c1a07e4dd3da0b353fd3f9e4c1b03b2752cfdb0fb12cf9281c",
+      "whole_games_last.py": "54192d3386d9914e70cb6e83d64413bdfaade022f6dcd9819704277c9ab144bf",
+      "whole_games_official.py": "2b2be24eeed44520ac1a6aa3c48967ba93edd7559702b8eff7dfc4b9c75de437",
+      "whole_games_rest.py": "2553fbbeaa82297fa5f7f2ba5afec776ac2f2385f608abdd4b2df3f48ad5e1a6",
+      "whole_results.py": "7a560b3a97457b9e524fdb4f2e40ae35f4330a354e6983a0c050477c7e35d69d",
+      "whole_verify.py": "0c126b0e31d74db6c10816d94995e9d416c3810d554e907654e27441cdb0f8c0"
+    }
+  },
+  "plan_sha256": "dd2e88eec34069bb06273164ef145e1b7fbfc1502a9519668a5a521ef6f8f6ac",
+  "totals": {
+    "decisions": 10921,
+    "characters": 409336728,
+    "resets": 30,
+    "with_cases": 167,
+    "cases_with_check": 167,
+    "separated_change": 163,
+    "different_destinations": 5
+  },
+  "v3_characters": 409169491,
+  "change_pct": 0.04087230443092782,
+  "games": [
+    {
+      "game": "wa30-ee6fef47",
+      "counts": {
+        "decisions": 2008,
+        "characters": 79426704,
+        "resets": 9
+      }
+    },
+    {
+      "game": "lf52-271a04aa",
+      "counts": {
+        "decisions": 1097,
+        "characters": 43342175
+      }
+    },
+    {
+      "game": "ls20-9607627b",
+      "counts": {
+        "decisions": 799,
+        "characters": 28964893,
+        "resets": 1
+      }
+    },
+    {
+      "game": "bp35-0a0ad940",
+      "counts": {
+        "decisions": 689,
+        "characters": 27568720,
+        "resets": 11
+      }
+    },
+    {
+      "game": "cn04-2fe56bfb",
+      "counts": {
+        "decisions": 695,
+        "characters": 26305568,
+        "resets": 2
+      }
+    },
+    {
+      "game": "re86-8af5384d",
+      "counts": {
+        "decisions": 609,
+        "characters": 21655696
+      }
+    },
+    {
+      "game": "ka59-38d34dbb",
+      "counts": {
+        "decisions": 555,
+        "characters": 20093511,
+        "resets": 1
+      }
+    },
+    {
+      "game": "dc22-fdcac232",
+      "counts": {
+        "decisions": 553,
+        "characters": 21083539
+      }
+    },
+    {
+      "game": "sk48-d8078629",
+      "counts": {
+        "decisions": 506,
+        "characters": 18027051
+      }
+    },
+    {
+      "game": "g50t-5849a774",
+      "counts": {
+        "decisions": 415,
+        "characters": 16025915
+      }
+    },
+    {
+      "game": "tn36-ef4dde99",
+      "counts": {
+        "decisions": 348,
+        "characters": 12748286,
+        "resets": 1
+      }
+    },
+    {
+      "game": "s5i5-18d95033",
+      "counts": {
+        "decisions": 276,
+        "characters": 9893117
+      }
+    },
+    {
+      "game": "tr87-cd924810",
+      "counts": {
+        "decisions": 271,
+        "characters": 9292198
+      }
+    },
+    {
+      "game": "ar25-0c556536",
+      "counts": {
+        "decisions": 263,
+        "characters": 9235188
+      }
+    },
+    {
+      "game": "sc25-635fd71a",
+      "counts": {
+        "decisions": 262,
+        "characters": 9993609,
+        "with_cases": 167,
+        "cases_with_check": 167,
+        "separated_change": 163,
+        "different_destinations": 5,
+        "resets": 1
+      }
+    },
+    {
+      "game": "m0r0-492f87ba",
+      "counts": {
+        "decisions": 228,
+        "characters": 7731759
+      }
+    },
+    {
+      "game": "tu93-0768757b",
+      "counts": {
+        "decisions": 208,
+        "characters": 7574640,
+        "resets": 3
+      }
+    },
+    {
+      "game": "sp80-589a99af",
+      "counts": {
+        "decisions": 210,
+        "characters": 6890474
+      }
+    },
+    {
+      "game": "vc33-5430563c",
+      "counts": {
+        "decisions": 209,
+        "characters": 7815994
+      }
+    },
+    {
+      "game": "su15-1944f8ab",
+      "counts": {
+        "decisions": 181,
+        "characters": 7182919,
+        "resets": 1
+      }
+    },
+    {
+      "game": "cd82-fb555c5d",
+      "counts": {
+        "decisions": 147,
+        "characters": 5238366
+      }
+    },
+    {
+      "game": "sb26-7fbdac44",
+      "counts": {
+        "decisions": 124,
+        "characters": 4008602
+      }
+    },
+    {
+      "game": "lp85-305b61c3",
+      "counts": {
+        "decisions": 112,
+        "characters": 4084020
+      }
+    },
+    {
+      "game": "r11l-495a7899",
+      "counts": {
+        "decisions": 81,
+        "characters": 2845501
+      }
+    },
+    {
+      "game": "ft09-0d8bbf25",
+      "counts": {
+        "decisions": 75,
+        "characters": 2308283
+      }
+    }
+  ]
+}

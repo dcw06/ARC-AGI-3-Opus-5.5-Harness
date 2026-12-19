@@ -1,0 +1,112 @@
+{
+  "retention": {
+    "challenge": {
+      "total": 28,
+      "recalled": 22,
+      "1": {
+        "available": 28,
+        "v4": 26,
+        "v5": 28
+      },
+      "4": {
+        "available": 28,
+        "v4": 1,
+        "v5": 8
+      },
+      "5": {
+        "available": 28,
+        "v4": 4,
+        "v5": 8
+      },
+      "10": {
+        "available": 28,
+        "v4": 2,
+        "v5": 4
+      }
+    },
+    "proposal": {
+      "total": 50,
+      "recalled": 26,
+      "1": {
+        "available": 50,
+        "v4": 50,
+        "v5": 50
+      },
+      "4": {
+        "available": 50,
+        "v4": 48,
+        "v5": 48
+      },
+      "5": {
+        "available": 49,
+        "v4": 0,
+        "v5": 5
+      },
+      "10": {
+        "available": 47,
+        "v4": 0,
+        "v5": 0
+      }
+    }
+  },
+  "stalls": {
+    "levels": 18,
+    "levels_with_reminders": 18,
+    "windows": 62,
+    "windows_with_reminders": 60,
+    "window_totals": {
+      "decisions": 3199,
+      "condition_request": 3199,
+      "reminders": 832,
+      "beyond_rule_links": 675,
+      "compare_rules": 259,
+      "recalled_challenge": 90,
+      "recalled_draft": 89,
+      "repeat_context": 562,
+      "earlier_choices": 558,
+      "diverged": 19
+    },
+    "diverging_pairs": 23,
+    "prior_shown": 21,
+    "detected_after": 23
+  },
+  "other_flags": {
+    "levels": 27,
+    "levels_with_reminders": 24,
+    "windows": 33,
+    "windows_with_reminders": 29,
+    "window_totals": {
+      "decisions": 461,
+      "condition_request": 456,
+      "reminders": 142,
+      "beyond_rule_links": 53,
+      "compare_rules": 104,
+      "recalled_challenge": 12,
+      "recalled_draft": 11,
+      "repeat_context": 40,
+      "earlier_choices": 40,
+      "diverged": 0
+    },
+    "diverging_pairs": 2,
+    "prior_shown": 2,
+    "detected_after": 2
+  },
+  "all": {
+    "decisions": 10921,
+    "condition_request": 10865,
+    "reminders": 2456,
+    "beyond_rule_links": 1102,
+    "compare_rules": 1612,
+    "recalled_challenge": 182,
+    "recalled_draft": 282,
+    "repeat_context": 746,
+    "earlier_choices": 737,
+    "diverged": 25
+  },
+  "longest_identical_run": {
+    "visits": 1,
+    "reported_difference": 3,
+    "unsaved_observation": 3,
+    "compare_rules": 5
+  }
+}

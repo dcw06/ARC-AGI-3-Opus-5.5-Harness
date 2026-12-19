@@ -1,0 +1,581 @@
+{
+  "SC25 L6 m30": {
+    "compare_rules": [
+      {
+        "rule": 14,
+        "reason": [
+          "same preceding clicks"
+        ],
+        "observed": [
+          "t122",
+          "t145"
+        ]
+      },
+      {
+        "rule": 13,
+        "reason": [
+          "same preceding clicks"
+        ],
+        "observed": [
+          "t122"
+        ]
+      },
+      {
+        "rule": 8,
+        "reason": [
+          "same preceding clicks"
+        ],
+        "observed": [
+          "t40"
+        ]
+      }
+    ],
+    "unsaved_observation": {
+      "proposed_at": "t167",
+      "level": 6,
+      "rule": "L6 t166: lighting the L pad with the 2x2 head at x45-46,y37-38 teleported it to the f spot x13-14,y41-42 (9 left, a right). The f markers stayed at the corners and the pad reset.",
+      "basis": [
+        "t166"
+      ],
+      "reason": [
+        "same preceding clicks"
+      ]
+    }
+  },
+  "SC25 L6 m80": {
+    "compare_rules": [
+      {
+        "rule": 14,
+        "reason": [
+          "same preceding clicks",
+          "shared citation"
+        ],
+        "observed": [
+          "t122",
+          "t145"
+        ]
+      },
+      {
+        "rule": 13,
+        "reason": [
+          "same preceding clicks",
+          "shared citation"
+        ],
+        "observed": [
+          "t122"
+        ]
+      },
+      {
+        "rule": 8,
+        "reason": [
+          "same preceding clicks"
+        ],
+        "observed": [
+          "t40"
+        ]
+      }
+    ],
+    "reported_difference": {
+      "reported_at": "t182",
+      "level": 6,
+      "target": "hypothesis:H77",
+      "earlier_claim": "Lighting the L pad again (pad cells col0row0, col1row0, col1row1) should send the 2x2 head from the f-spot region to another b-cornered spot, either x29-32,y33-36 or x53-56,y37-40, and the head should keep its facing.",
+      "basis": [
+        "t166",
+        "t145",
+        "t122"
+      ],
+      "after": "t181",
+      "difference": "The L pad sent the 2x2 head from x17-18,y39-40 back to the f spot x13-14,y41-42, not to another b spot.",
+      "reason": [
+        "same preceding clicks"
+      ]
+    },
+    "unsaved_observation": {
+      "proposed_at": "t167",
+      "level": 6,
+      "rule": "L6 t166: lighting the L pad with the 2x2 head at x45-46,y37-38 teleported it to the f spot x13-14,y41-42 (9 left, a right). The f markers stayed at the corners and the pad reset.",
+      "basis": [
+        "t166"
+      ],
+      "reason": [
+        "same preceding clicks"
+      ]
+    }
+  },
+  "SC25 L6 m84": {
+    "compare_rules": [
+      {
+        "rule": 13,
+        "reason": [
+          "same preceding clicks"
+        ],
+        "observed": [
+          "t119"
+        ]
+      },
+      {
+        "rule": 12,
+        "reason": [
+          "same preceding clicks"
+        ],
+        "observed": [
+          "t96"
+        ]
+      },
+      {
+        "rule": 5,
+        "reason": [
+          "same preceding clicks"
+        ],
+        "observed": [
+          "t33"
+        ]
+      }
+    ],
+    "reported_difference": {
+      "reported_at": "t205",
+      "level": 6,
+      "target": "hypothesis:H93",
+      "earlier_claim": "The f corners at x11/16,y39/44 frame a 4x4 area around the 2x2 f spot. Firing the plus-edge (f) pad while the 2x2 head is in that spot should grow it to 4x4 at x12-15,y40-43.",
+      "basis": [
+        "t200",
+        "t185",
+        "t203"
+      ],
+      "after": "t204",
+      "difference": "The plus pad fired with the 2x2 head in the f spot, but only the pad and budget changed and the head stayed 2x2.",
+      "reason": [
+        "same preceding clicks"
+      ]
+    },
+    "unsaved_observation": {
+      "proposed_at": "t143",
+      "level": 5,
+      "rule": "L5 t142: lighting the full f plus on the pad while the head was 2x2 grew it back to 4x4 (x13-16,y39-42, 9 on top). It also refilled the budget, and the b corner markers moved to the 4x4 b spot at x51-54,y35-38.",
+      "basis": [
+        "t142"
+      ],
+      "reason": [
+        "same preceding clicks"
+      ]
+    }
+  },
+  "BP35 L7 m190": {
+    "visits": {
+      "last_input_again": {
+        "prior": "t408",
+        "latest": "t418",
+        "same_visible_end": true,
+        "identical_start": false,
+        "across_reset": false,
+        "prior_context": [
+          7,
+          7
+        ],
+        "latest_context": [
+          7,
+          7
+        ]
+      },
+      "visits": 6,
+      "recent_inputs": [
+        7,
+        3
+      ],
+      "earlier_choices": [
+        {
+          "at": "t411",
+          "input": 4,
+          "prior_inputs": [
+            3,
+            7
+          ],
+          "identical_start": false,
+          "across_reset": false,
+          "end": "NOT_FINISHED",
+          "changed_cells": 52,
+          "changed_box": [
+            19,
+            26,
+            29,
+            31
+          ]
+        },
+        {
+          "at": "t409",
+          "input": 3,
+          "prior_inputs": [
+            7,
+            3
+          ],
+          "identical_start": false,
+          "across_reset": false,
+          "end": "NOT_FINISHED",
+          "changed_cells": 1526,
+          "changed_box": [
+            0,
+            0,
+            54,
+            62
+          ]
+        }
+      ],
+      "possible_meter_cells_ignored": 64
+    }
+  },
+  "LF52 L9 m305": {
+    "visits": {
+      "visits": 2,
+      "recent_inputs": [
+        [
+          3,
+          37
+        ],
+        3
+      ],
+      "earlier_choices": [
+        {
+          "at": "t937",
+          "input": 3,
+          "prior_inputs": [
+            3,
+            [
+              3,
+              37
+            ]
+          ],
+          "identical_start": false,
+          "across_reset": false,
+          "end": "NOT_FINISHED",
+          "changed_cells": 0,
+          "changed_box": null
+        },
+        {
+          "at": "t906",
+          "input": 4,
+          "prior_inputs": [
+            3,
+            [
+              3,
+              37
+            ]
+          ],
+          "identical_start": false,
+          "across_reset": false,
+          "end": "NOT_FINISHED",
+          "changed_cells": 533,
+          "changed_box": [
+            0,
+            10,
+            63,
+            54
+          ]
+        }
+      ],
+      "possible_meter_cells_ignored": 64
+    }
+  },
+  "G50T L7 m59": {
+    "visits": {
+      "last_input_again": {
+        "prior": "t366",
+        "latest": "t390",
+        "same_visible_end": true,
+        "identical_start": false,
+        "across_reset": false,
+        "prior_context": [
+          1,
+          1
+        ],
+        "latest_context": [
+          1,
+          1
+        ]
+      },
+      "visits": 1,
+      "recent_inputs": [
+        1,
+        1
+      ],
+      "earlier_choices": [
+        {
+          "at": "t367",
+          "input": 1,
+          "prior_inputs": [
+            1,
+            1
+          ],
+          "identical_start": false,
+          "across_reset": false,
+          "end": "NOT_FINISHED",
+          "changed_cells": 145,
+          "changed_box": [
+            2,
+            14,
+            42,
+            36
+          ]
+        }
+      ],
+      "possible_meter_cells_ignored": 63
+    },
+    "reported_difference": {
+      "reported_at": "t370",
+      "level": 7,
+      "target": "hypothesis:H97",
+      "earlier_claim": "e has reached the end of its corridor at the (2,26) f plate and will stay there. Ghost 1 will soon go left via (20,26) into (14,26), teleport to (14,14), then go up to (14,2) and stay, which opens the 8 gate at (32,2). The live piece should wait at (32,8)/(32,14) and then go up to (32,2) and right to the (50,2) plate.",
+      "basis": [
+        "t367",
+        "t358",
+        "t356"
+      ],
+      "after": "t369",
+      "difference": "Ghost entered (14,26) at t369 with e at (2,38), not on the (2,26) plate, so no teleport. e left the plate 2 steps before the ghost arrived.",
+      "reason": [
+        "similar start"
+      ]
+    }
+  },
+  "WA30 L8 m1": {
+    "unsaved_observation": {
+      "proposed_at": "t430",
+      "level": 7,
+      "rule": "L7: the f agent pulls A blocks out of the frame. At t429 it grabbed the A block just released in slot x12-15 y32-35 (border 3->5) and dragged it right, so released blocks aren't safe while f is active.",
+      "basis": [
+        "t428",
+        "t429"
+      ],
+      "reason": [
+        "level change"
+      ]
+    }
+  },
+  "CN04 L6 m268": {
+    "visits": {
+      "last_input_again": {
+        "prior": "t442",
+        "latest": "t444",
+        "same_visible_end": false,
+        "identical_start": true,
+        "across_reset": false,
+        "prior_context": [
+          1,
+          5
+        ],
+        "latest_context": [
+          5,
+          5
+        ]
+      },
+      "visits": 2,
+      "recent_inputs": [
+        5,
+        5
+      ],
+      "earlier_choices": [
+        {
+          "at": "t441",
+          "input": 5,
+          "prior_inputs": [
+            2,
+            1
+          ],
+          "identical_start": false,
+          "across_reset": false,
+          "end": "NOT_FINISHED",
+          "changed_cells": 99,
+          "changed_box": [
+            17,
+            11,
+            28,
+            25
+          ]
+        },
+        {
+          "at": "t439",
+          "input": 2,
+          "prior_inputs": [
+            2,
+            5
+          ],
+          "identical_start": false,
+          "across_reset": false,
+          "end": "NOT_FINISHED",
+          "changed_cells": 180,
+          "changed_box": [
+            5,
+            11,
+            25,
+            28
+          ]
+        }
+      ],
+      "possible_meter_cells_ignored": 32
+    }
+  },
+  "SC25 recent t124": {
+    "unsaved_observation": {
+      "proposed_at": "t115",
+      "level": 3,
+      "rule": "Level 3: redoing the TM+C+BM match with the tip facing right at x43-46 (next to the narrowing) cleared the 6/d box AE (x55-58 y22-25) and the d block (x27-30 y34-36) to 2. The tip stayed in place.",
+      "basis": [
+        "t114"
+      ],
+      "reason": [
+        "shared citation"
+      ]
+    }
+  },
+  "SC25 recent t265": {},
+  "SC25 recent t274": {
+    "compare_rules": [
+      {
+        "rule": 7,
+        "reason": [
+          "same preceding clicks"
+        ],
+        "observed": [
+          "t230"
+        ]
+      }
+    ]
+  },
+  "SC25 recent t285": {
+    "compare_rules": [
+      {
+        "rule": 7,
+        "reason": [
+          "same preceding clicks"
+        ],
+        "observed": [
+          "t230"
+        ]
+      }
+    ],
+    "reported_difference": {
+      "reported_at": "t275",
+      "level": 5,
+      "target": "hypothesis:H162",
+      "earlier_claim": "With both barriers gone (o264), the route is: ACTION4 repeatedly along y39-40 to AP (x29-30), then Z jump to x52-53 y36-37, then ACTION1 up the right track into the cup at y10-14.",
+      "basis": [
+        "t264",
+        "t265",
+        "t271"
+      ],
+      "after": "t274",
+      "difference": "After the Z pattern was completed at AP, the 2x2 tip stayed at x29-30 y39-40 instead of jumping to x52-53 y36-37.",
+      "reason": [
+        "same preceding clicks",
+        "shared citation"
+      ]
+    }
+  },
+  "SC25 recent t344": {
+    "visits": {
+      "last_input_again": {
+        "prior": "t273",
+        "latest": "t343",
+        "same_visible_end": true,
+        "identical_start": false,
+        "across_reset": true,
+        "prior_context": [
+          4,
+          [
+            25,
+            50
+          ]
+        ],
+        "latest_context": [
+          4,
+          [
+            25,
+            50
+          ]
+        ]
+      },
+      "visits": 1,
+      "recent_inputs": [
+        [
+          25,
+          50
+        ],
+        [
+          30,
+          50
+        ]
+      ],
+      "earlier_choices": [
+        {
+          "at": "t274",
+          "input": [
+            30,
+            55
+          ],
+          "prior_inputs": [
+            [
+              25,
+              50
+            ],
+            [
+              30,
+              50
+            ]
+          ],
+          "identical_start": false,
+          "across_reset": true,
+          "end": "NOT_FINISHED",
+          "changed_cells": 18,
+          "changed_box": [
+            24,
+            49,
+            31,
+            51
+          ]
+        }
+      ],
+      "possible_meter_cells_ignored": 128
+    },
+    "compare_rules": [
+      {
+        "rule": 7,
+        "reason": [
+          "same preceding clicks"
+        ],
+        "observed": [
+          "t230"
+        ]
+      }
+    ],
+    "reported_difference": {
+      "reported_at": "t275",
+      "level": 5,
+      "target": "hypothesis:H162",
+      "earlier_claim": "With both barriers gone (o264), the route is: ACTION4 repeatedly along y39-40 to AP (x29-30), then Z jump to x52-53 y36-37, then ACTION1 up the right track into the cup at y10-14.",
+      "basis": [
+        "t264",
+        "t265",
+        "t271"
+      ],
+      "after": "t274",
+      "difference": "After the Z pattern was completed at AP, the 2x2 tip stayed at x29-30 y39-40 instead of jumping to x52-53 y36-37.",
+      "reason": [
+        "similar start",
+        "same preceding clicks"
+      ]
+    },
+    "unsaved_observation": {
+      "proposed_at": "t309",
+      "level": 5,
+      "rule": "Level 5: with the 2x2 tip at x51-52 y23-24, making Z (TL,TM,C) jumped it to the 2x2 b spot AP at x29-30 y39-40, facing up. The pattern reset to all 2 and it charged 1 timer step.",
+      "basis": [
+        "t306",
+        "t307",
+        "t308"
+      ],
+      "reason": [
+        "same preceding clicks"
+      ]
+    }
+  }
+}

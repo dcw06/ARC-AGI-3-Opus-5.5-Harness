@@ -1,0 +1,2419 @@
+{
+  "build": {
+    "base": "d2d0b7b6eaa4910f4ea88f4ea395b79c67c8d8b4",
+    "files": {
+      "alternative_runs.py": "10f921680153936976dc951399647e79276503615f4a64ae31f0e289aa246786",
+      "alternatives.py": "949d1b953c2b6b048757f33178fec5bbd463d0482402a1677a354fbaa1ee7c2b",
+      "dry_run.py": "38c86c40b3c342d67c1e326b2af8f1b1f845456e8daa0099cad5eee5606e5aa5",
+      "evidence.py": "5fde15d2cf6f8847b4e7b1ff431f1a471751d6020286e7687710dac7fa8b4f38",
+      "experiments.py": "949ceecc7aa116e0fcb1df4a6c6dc4f41bb77863cade0e9e140e8b775930e69f",
+      "interactions.py": "c377f940ffb1c5186923c2cdb1ebf0ccaeb1787c40b4324b17af27cd9ab20006",
+      "learning.py": "b4cfc3aec071c544a3eee8782908844baeccb10b0d02666f14aa56d99b462042",
+      "replay_scorecard.py": "63dd0f87dd6efe81adb8c1d041a189fb4d484c26e4ca4d17865552956ddc530d",
+      "review.py": "9fa21542f2ea08cd69e73c7eea63cc19ff4460f9213d5bc1f3dc4045dc85c9fb",
+      "rule_cases.py": "2e668f2a08fbb787dfa38d7150c47d964da543879b6dcbacd1f0fb9cea5116db",
+      "rule_checks.py": "373cf1438a78e8cf27699e15f9eebaf098fcb7d7981bf9ecf1b5f33447138798",
+      "runs.py": "f6d3297aa17a77606bfa31e3c3a2241948ed91464979068d4df43809ac1050ae",
+      "token_usage.py": "1bdabc1a065d8f6b2cc18a1b1be540600943817334873114852b2e7457747153",
+      "whole_continue_longer.py": "0b152dbac62e98ebcda924b778503661046d29fdd4abd0880cf7b55041c4624c",
+      "whole_games.py": "fd25198037b9b5c1a07e4dd3da0b353fd3f9e4c1b03b2752cfdb0fb12cf9281c",
+      "whole_games_last.py": "54192d3386d9914e70cb6e83d64413bdfaade022f6dcd9819704277c9ab144bf",
+      "whole_games_official.py": "2b2be24eeed44520ac1a6aa3c48967ba93edd7559702b8eff7dfc4b9c75de437",
+      "whole_games_rest.py": "2553fbbeaa82297fa5f7f2ba5afec776ac2f2385f608abdd4b2df3f48ad5e1a6",
+      "whole_results.py": "7a560b3a97457b9e524fdb4f2e40ae35f4330a354e6983a0c050477c7e35d69d",
+      "whole_verify.py": "0c126b0e31d74db6c10816d94995e9d416c3810d554e907654e27441cdb0f8c0"
+    }
+  },
+  "checks": [
+    {
+      "game": "sc25-635fd71a",
+      "counts": {
+        "decisions": 346,
+        "characters": 13691574,
+        "original_characters": 13387994,
+        "resets": 4,
+        "with_cases": 213,
+        "cases_with_check": 213,
+        "separated_change": 182,
+        "different_destinations": 106
+      }
+    },
+    {
+      "game": "cd82-fb555c5d",
+      "counts": {
+        "decisions": 104,
+        "characters": 3699773,
+        "original_characters": 3699773
+      }
+    }
+  ],
+  "decisions": {
+    "114": {
+      "cases": {},
+      "linked_rules": {}
+    },
+    "115": {
+      "cases": {
+        "separated_change": {
+          "observed": "t114",
+          "inputs": [
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ],
+            [
+              30,
+              60
+            ]
+          ],
+          "transient_start": [
+            45,
+            22,
+            46,
+            25
+          ],
+          "transient_end": [
+            54,
+            22,
+            54,
+            25
+          ],
+          "changed_region": [
+            55,
+            22,
+            58,
+            25
+          ],
+          "gap_before": 8,
+          "start_pixels_restored": true
+        }
+      },
+      "linked_rules": {}
+    },
+    "124": {
+      "cases": {
+        "separated_change": {
+          "observed": "t114",
+          "inputs": [
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ],
+            [
+              30,
+              60
+            ]
+          ],
+          "transient_start": [
+            45,
+            22,
+            46,
+            25
+          ],
+          "transient_end": [
+            54,
+            22,
+            54,
+            25
+          ],
+          "changed_region": [
+            55,
+            22,
+            58,
+            25
+          ],
+          "gap_before": 8,
+          "start_pixels_restored": true,
+          "matching_region_now": [
+            7,
+            28,
+            10,
+            31
+          ]
+        }
+      },
+      "linked_rules": {}
+    },
+    "125": {
+      "cases": {
+        "separated_change": {
+          "observed": "t114",
+          "inputs": [
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ],
+            [
+              30,
+              60
+            ]
+          ],
+          "transient_start": [
+            45,
+            22,
+            46,
+            25
+          ],
+          "transient_end": [
+            54,
+            22,
+            54,
+            25
+          ],
+          "changed_region": [
+            55,
+            22,
+            58,
+            25
+          ],
+          "gap_before": 8,
+          "start_pixels_restored": true,
+          "matching_region_now": [
+            7,
+            28,
+            10,
+            31
+          ]
+        }
+      },
+      "linked_rules": {
+        "9": [
+          "separated_change"
+        ]
+      }
+    },
+    "145": {
+      "cases": {
+        "separated_change": {
+          "observed": "t114",
+          "inputs": [
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ],
+            [
+              30,
+              60
+            ]
+          ],
+          "transient_start": [
+            45,
+            22,
+            46,
+            25
+          ],
+          "transient_end": [
+            54,
+            22,
+            54,
+            25
+          ],
+          "changed_region": [
+            55,
+            22,
+            58,
+            25
+          ],
+          "gap_before": 8,
+          "start_pixels_restored": true,
+          "same_edit": [
+            {
+              "observed": "t144",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            }
+          ]
+        }
+      },
+      "linked_rules": {
+        "9": [
+          "separated_change"
+        ]
+      }
+    },
+    "157": {
+      "cases": {
+        "separated_change": {
+          "observed": "t114",
+          "inputs": [
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ],
+            [
+              30,
+              60
+            ]
+          ],
+          "transient_start": [
+            45,
+            22,
+            46,
+            25
+          ],
+          "transient_end": [
+            54,
+            22,
+            54,
+            25
+          ],
+          "changed_region": [
+            55,
+            22,
+            58,
+            25
+          ],
+          "gap_before": 8,
+          "start_pixels_restored": true,
+          "matching_region_now": [
+            7,
+            28,
+            10,
+            31
+          ],
+          "same_edit": [
+            {
+              "observed": "t144",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            }
+          ]
+        }
+      },
+      "linked_rules": {
+        "9": [
+          "separated_change"
+        ]
+      }
+    },
+    "174": {
+      "cases": {
+        "separated_change": {
+          "observed": "t114",
+          "inputs": [
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ],
+            [
+              30,
+              60
+            ]
+          ],
+          "transient_start": [
+            45,
+            22,
+            46,
+            25
+          ],
+          "transient_end": [
+            54,
+            22,
+            54,
+            25
+          ],
+          "changed_region": [
+            55,
+            22,
+            58,
+            25
+          ],
+          "gap_before": 8,
+          "start_pixels_restored": true,
+          "matching_region_now": [
+            7,
+            28,
+            10,
+            31
+          ],
+          "same_edit": [
+            {
+              "observed": "t144",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            }
+          ]
+        }
+      },
+      "linked_rules": {
+        "9": [
+          "separated_change"
+        ]
+      }
+    },
+    "215": {
+      "cases": {
+        "separated_change": {
+          "observed": "t214",
+          "inputs": [
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ],
+            [
+              30,
+              60
+            ]
+          ],
+          "transient_start": [
+            33,
+            29,
+            33,
+            30
+          ],
+          "transient_end": [
+            11,
+            29,
+            12,
+            30
+          ],
+          "changed_region": [
+            7,
+            28,
+            10,
+            31
+          ],
+          "gap_before": 22,
+          "start_pixels_restored": true,
+          "same_edit": [
+            {
+              "observed": "t114",
+              "at": [
+                55,
+                22,
+                58,
+                25
+              ]
+            },
+            {
+              "observed": "t144",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            },
+            {
+              "observed": "t176",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            }
+          ]
+        }
+      },
+      "linked_rules": {
+        "9": [
+          "separated_change"
+        ]
+      }
+    },
+    "216": {
+      "cases": {
+        "separated_change": {
+          "observed": "t214",
+          "inputs": [
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ],
+            [
+              30,
+              60
+            ]
+          ],
+          "transient_start": [
+            33,
+            29,
+            33,
+            30
+          ],
+          "transient_end": [
+            11,
+            29,
+            12,
+            30
+          ],
+          "changed_region": [
+            7,
+            28,
+            10,
+            31
+          ],
+          "gap_before": 22,
+          "start_pixels_restored": true,
+          "same_edit": [
+            {
+              "observed": "t114",
+              "at": [
+                55,
+                22,
+                58,
+                25
+              ]
+            },
+            {
+              "observed": "t144",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            },
+            {
+              "observed": "t176",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            }
+          ]
+        }
+      },
+      "linked_rules": {
+        "9": [
+          "separated_change"
+        ]
+      }
+    },
+    "230": {
+      "cases": {
+        "separated_change": {
+          "observed": "t214",
+          "inputs": [
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ],
+            [
+              30,
+              60
+            ]
+          ],
+          "transient_start": [
+            33,
+            29,
+            33,
+            30
+          ],
+          "transient_end": [
+            11,
+            29,
+            12,
+            30
+          ],
+          "changed_region": [
+            7,
+            28,
+            10,
+            31
+          ],
+          "gap_before": 22,
+          "start_pixels_restored": true,
+          "matching_region_now": [
+            15,
+            11,
+            18,
+            14
+          ],
+          "same_edit": [
+            {
+              "observed": "t114",
+              "at": [
+                55,
+                22,
+                58,
+                25
+              ]
+            },
+            {
+              "observed": "t144",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            },
+            {
+              "observed": "t176",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            }
+          ]
+        }
+      },
+      "linked_rules": {
+        "5": [
+          "separated_change"
+        ],
+        "9": [
+          "separated_change"
+        ]
+      }
+    },
+    "243": {
+      "cases": {
+        "separated_change": {
+          "observed": "t214",
+          "inputs": [
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ],
+            [
+              30,
+              60
+            ]
+          ],
+          "transient_start": [
+            33,
+            29,
+            33,
+            30
+          ],
+          "transient_end": [
+            11,
+            29,
+            12,
+            30
+          ],
+          "changed_region": [
+            7,
+            28,
+            10,
+            31
+          ],
+          "gap_before": 22,
+          "start_pixels_restored": true,
+          "matching_region_now": [
+            15,
+            11,
+            18,
+            14
+          ],
+          "same_edit": [
+            {
+              "observed": "t114",
+              "at": [
+                55,
+                22,
+                58,
+                25
+              ]
+            },
+            {
+              "observed": "t144",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            },
+            {
+              "observed": "t176",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            }
+          ]
+        }
+      },
+      "linked_rules": {
+        "5": [
+          "separated_change"
+        ],
+        "9": [
+          "separated_change"
+        ]
+      }
+    },
+    "244": {
+      "cases": {
+        "separated_change": {
+          "observed": "t214",
+          "inputs": [
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ],
+            [
+              30,
+              60
+            ]
+          ],
+          "transient_start": [
+            33,
+            29,
+            33,
+            30
+          ],
+          "transient_end": [
+            11,
+            29,
+            12,
+            30
+          ],
+          "changed_region": [
+            7,
+            28,
+            10,
+            31
+          ],
+          "gap_before": 22,
+          "start_pixels_restored": true,
+          "matching_region_now": [
+            15,
+            11,
+            18,
+            14
+          ],
+          "same_edit": [
+            {
+              "observed": "t114",
+              "at": [
+                55,
+                22,
+                58,
+                25
+              ]
+            },
+            {
+              "observed": "t144",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            },
+            {
+              "observed": "t176",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            }
+          ]
+        },
+        "different_destinations": {
+          "shared_input_suffix": [
+            [
+              25,
+              50
+            ],
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ]
+          ],
+          "cases": [
+            {
+              "observed": "t230",
+              "before": [
+                31,
+                15,
+                34,
+                18
+              ],
+              "size": [
+                4,
+                4
+              ],
+              "after": [
+                51,
+                35,
+                54,
+                38
+              ]
+            },
+            {
+              "observed": "t243",
+              "before": [
+                51,
+                23,
+                52,
+                24
+              ],
+              "size": [
+                2,
+                2
+              ],
+              "after": [
+                29,
+                39,
+                30,
+                40
+              ]
+            }
+          ],
+          "current": {
+            "at": [
+              29,
+              39,
+              30,
+              40
+            ],
+            "size": [
+              2,
+              2
+            ],
+            "same_size": [
+              "t243"
+            ]
+          },
+          "observed_resizes": [
+            {
+              "observed": "t240",
+              "inputs": [
+                [
+                  30,
+                  50
+                ],
+                [
+                  25,
+                  55
+                ],
+                [
+                  35,
+                  55
+                ],
+                [
+                  30,
+                  60
+                ]
+              ],
+              "before": [
+                51,
+                23,
+                54,
+                26
+              ],
+              "after": [
+                51,
+                23,
+                52,
+                24
+              ]
+            }
+          ]
+        }
+      },
+      "linked_rules": {
+        "5": [
+          "separated_change"
+        ],
+        "6": [
+          "different_destinations"
+        ],
+        "7": [
+          "different_destinations"
+        ],
+        "9": [
+          "separated_change"
+        ]
+      }
+    },
+    "265": {
+      "cases": {
+        "separated_change": {
+          "observed": "t264",
+          "inputs": [
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ],
+            [
+              30,
+              60
+            ]
+          ],
+          "transient_start": [
+            15,
+            39,
+            16,
+            39
+          ],
+          "transient_end": [
+            15,
+            15,
+            16,
+            16
+          ],
+          "changed_region": [
+            15,
+            11,
+            18,
+            14
+          ],
+          "gap_before": 24,
+          "start_pixels_restored": true,
+          "same_edit": [
+            {
+              "observed": "t114",
+              "at": [
+                55,
+                22,
+                58,
+                25
+              ]
+            },
+            {
+              "observed": "t144",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            },
+            {
+              "observed": "t176",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            },
+            {
+              "observed": "t214",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            }
+          ]
+        },
+        "different_destinations": {
+          "shared_input_suffix": [
+            [
+              25,
+              50
+            ],
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ]
+          ],
+          "cases": [
+            {
+              "observed": "t230",
+              "before": [
+                31,
+                15,
+                34,
+                18
+              ],
+              "size": [
+                4,
+                4
+              ],
+              "after": [
+                51,
+                35,
+                54,
+                38
+              ]
+            },
+            {
+              "observed": "t243",
+              "before": [
+                51,
+                23,
+                52,
+                24
+              ],
+              "size": [
+                2,
+                2
+              ],
+              "after": [
+                29,
+                39,
+                30,
+                40
+              ]
+            }
+          ],
+          "current": {
+            "at": [
+              15,
+              39,
+              16,
+              40
+            ],
+            "size": [
+              2,
+              2
+            ],
+            "same_size": [
+              "t243"
+            ]
+          },
+          "observed_resizes": [
+            {
+              "observed": "t240",
+              "inputs": [
+                [
+                  30,
+                  50
+                ],
+                [
+                  25,
+                  55
+                ],
+                [
+                  35,
+                  55
+                ],
+                [
+                  30,
+                  60
+                ]
+              ],
+              "before": [
+                51,
+                23,
+                54,
+                26
+              ],
+              "after": [
+                51,
+                23,
+                52,
+                24
+              ]
+            }
+          ]
+        }
+      },
+      "linked_rules": {
+        "5": [
+          "separated_change"
+        ],
+        "6": [
+          "different_destinations"
+        ],
+        "7": [
+          "different_destinations"
+        ],
+        "9": [
+          "separated_change"
+        ]
+      }
+    },
+    "270": {
+      "cases": {
+        "separated_change": {
+          "observed": "t264",
+          "inputs": [
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ],
+            [
+              30,
+              60
+            ]
+          ],
+          "transient_start": [
+            15,
+            39,
+            16,
+            39
+          ],
+          "transient_end": [
+            15,
+            15,
+            16,
+            16
+          ],
+          "changed_region": [
+            15,
+            11,
+            18,
+            14
+          ],
+          "gap_before": 24,
+          "start_pixels_restored": true,
+          "same_edit": [
+            {
+              "observed": "t114",
+              "at": [
+                55,
+                22,
+                58,
+                25
+              ]
+            },
+            {
+              "observed": "t144",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            },
+            {
+              "observed": "t176",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            },
+            {
+              "observed": "t214",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            }
+          ]
+        },
+        "different_destinations": {
+          "shared_input_suffix": [
+            [
+              25,
+              50
+            ],
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ]
+          ],
+          "cases": [
+            {
+              "observed": "t230",
+              "before": [
+                31,
+                15,
+                34,
+                18
+              ],
+              "size": [
+                4,
+                4
+              ],
+              "after": [
+                51,
+                35,
+                54,
+                38
+              ]
+            },
+            {
+              "observed": "t243",
+              "before": [
+                51,
+                23,
+                52,
+                24
+              ],
+              "size": [
+                2,
+                2
+              ],
+              "after": [
+                29,
+                39,
+                30,
+                40
+              ]
+            }
+          ],
+          "current": {
+            "at": [
+              25,
+              39,
+              26,
+              40
+            ],
+            "size": [
+              2,
+              2
+            ],
+            "same_size": [
+              "t243"
+            ]
+          },
+          "observed_resizes": [
+            {
+              "observed": "t240",
+              "inputs": [
+                [
+                  30,
+                  50
+                ],
+                [
+                  25,
+                  55
+                ],
+                [
+                  35,
+                  55
+                ],
+                [
+                  30,
+                  60
+                ]
+              ],
+              "before": [
+                51,
+                23,
+                54,
+                26
+              ],
+              "after": [
+                51,
+                23,
+                52,
+                24
+              ]
+            }
+          ]
+        }
+      },
+      "linked_rules": {
+        "5": [
+          "separated_change"
+        ],
+        "6": [
+          "different_destinations"
+        ],
+        "7": [
+          "different_destinations"
+        ],
+        "9": [
+          "separated_change"
+        ]
+      }
+    },
+    "274": {
+      "cases": {
+        "different_destinations": {
+          "shared_input_suffix": [
+            [
+              25,
+              50
+            ],
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ]
+          ],
+          "cases": [
+            {
+              "observed": "t230",
+              "before": [
+                31,
+                15,
+                34,
+                18
+              ],
+              "size": [
+                4,
+                4
+              ],
+              "after": [
+                51,
+                35,
+                54,
+                38
+              ]
+            },
+            {
+              "observed": "t243",
+              "before": [
+                51,
+                23,
+                52,
+                24
+              ],
+              "size": [
+                2,
+                2
+              ],
+              "after": [
+                29,
+                39,
+                30,
+                40
+              ]
+            }
+          ],
+          "current": {
+            "at": [
+              29,
+              39,
+              30,
+              40
+            ],
+            "size": [
+              2,
+              2
+            ],
+            "same_size": [
+              "t243"
+            ]
+          },
+          "observed_resizes": [
+            {
+              "observed": "t240",
+              "inputs": [
+                [
+                  30,
+                  50
+                ],
+                [
+                  25,
+                  55
+                ],
+                [
+                  35,
+                  55
+                ],
+                [
+                  30,
+                  60
+                ]
+              ],
+              "before": [
+                51,
+                23,
+                54,
+                26
+              ],
+              "after": [
+                51,
+                23,
+                52,
+                24
+              ]
+            }
+          ]
+        }
+      },
+      "linked_rules": {
+        "6": [
+          "different_destinations"
+        ],
+        "7": [
+          "different_destinations"
+        ]
+      }
+    },
+    "275": {
+      "cases": {
+        "different_destinations": {
+          "shared_input_suffix": [
+            [
+              25,
+              50
+            ],
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ]
+          ],
+          "cases": [
+            {
+              "observed": "t230",
+              "before": [
+                31,
+                15,
+                34,
+                18
+              ],
+              "size": [
+                4,
+                4
+              ],
+              "after": [
+                51,
+                35,
+                54,
+                38
+              ]
+            },
+            {
+              "observed": "t243",
+              "before": [
+                51,
+                23,
+                52,
+                24
+              ],
+              "size": [
+                2,
+                2
+              ],
+              "after": [
+                29,
+                39,
+                30,
+                40
+              ]
+            }
+          ],
+          "current": {
+            "at": [
+              29,
+              39,
+              30,
+              40
+            ],
+            "size": [
+              2,
+              2
+            ],
+            "same_size": [
+              "t243"
+            ]
+          },
+          "same_pixels_at_end": [
+            {
+              "observed": "t274",
+              "at": [
+                29,
+                39,
+                30,
+                40
+              ]
+            }
+          ],
+          "observed_resizes": [
+            {
+              "observed": "t240",
+              "inputs": [
+                [
+                  30,
+                  50
+                ],
+                [
+                  25,
+                  55
+                ],
+                [
+                  35,
+                  55
+                ],
+                [
+                  30,
+                  60
+                ]
+              ],
+              "before": [
+                51,
+                23,
+                54,
+                26
+              ],
+              "after": [
+                51,
+                23,
+                52,
+                24
+              ]
+            }
+          ]
+        }
+      },
+      "linked_rules": {
+        "6": [
+          "different_destinations"
+        ],
+        "7": [
+          "different_destinations"
+        ]
+      }
+    },
+    "293": {
+      "cases": {
+        "separated_change": {
+          "observed": "t264",
+          "inputs": [
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ],
+            [
+              30,
+              60
+            ]
+          ],
+          "transient_start": [
+            15,
+            39,
+            16,
+            39
+          ],
+          "transient_end": [
+            15,
+            15,
+            16,
+            16
+          ],
+          "changed_region": [
+            15,
+            11,
+            18,
+            14
+          ],
+          "gap_before": 24,
+          "start_pixels_restored": true,
+          "matching_region_now": [
+            15,
+            11,
+            18,
+            14
+          ],
+          "same_edit": [
+            {
+              "observed": "t114",
+              "at": [
+                55,
+                22,
+                58,
+                25
+              ]
+            },
+            {
+              "observed": "t144",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            },
+            {
+              "observed": "t176",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            },
+            {
+              "observed": "t214",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            }
+          ]
+        },
+        "different_destinations": {
+          "shared_input_suffix": [
+            [
+              25,
+              50
+            ],
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ]
+          ],
+          "cases": [
+            {
+              "observed": "t230",
+              "before": [
+                31,
+                15,
+                34,
+                18
+              ],
+              "size": [
+                4,
+                4
+              ],
+              "after": [
+                51,
+                35,
+                54,
+                38
+              ]
+            },
+            {
+              "observed": "t243",
+              "before": [
+                51,
+                23,
+                52,
+                24
+              ],
+              "size": [
+                2,
+                2
+              ],
+              "after": [
+                29,
+                39,
+                30,
+                40
+              ]
+            }
+          ],
+          "current": {
+            "at": [
+              35,
+              15,
+              38,
+              18
+            ],
+            "size": [
+              4,
+              4
+            ],
+            "same_size": [
+              "t230"
+            ]
+          },
+          "same_pixels_at_end": [
+            {
+              "observed": "t274",
+              "at": [
+                29,
+                39,
+                30,
+                40
+              ]
+            },
+            {
+              "observed": "t285",
+              "at": [
+                29,
+                39,
+                30,
+                40
+              ]
+            }
+          ],
+          "observed_resizes": [
+            {
+              "observed": "t240",
+              "inputs": [
+                [
+                  30,
+                  50
+                ],
+                [
+                  25,
+                  55
+                ],
+                [
+                  35,
+                  55
+                ],
+                [
+                  30,
+                  60
+                ]
+              ],
+              "before": [
+                51,
+                23,
+                54,
+                26
+              ],
+              "after": [
+                51,
+                23,
+                52,
+                24
+              ]
+            }
+          ]
+        }
+      },
+      "linked_rules": {
+        "5": [
+          "separated_change"
+        ],
+        "6": [
+          "different_destinations"
+        ],
+        "7": [
+          "different_destinations"
+        ],
+        "9": [
+          "separated_change"
+        ]
+      }
+    },
+    "331": {
+      "cases": {
+        "separated_change": {
+          "observed": "t330",
+          "inputs": [
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ],
+            [
+              30,
+              60
+            ]
+          ],
+          "transient_start": [
+            15,
+            39,
+            16,
+            39
+          ],
+          "transient_end": [
+            15,
+            15,
+            16,
+            16
+          ],
+          "changed_region": [
+            15,
+            11,
+            18,
+            14
+          ],
+          "gap_before": 24,
+          "start_pixels_restored": true,
+          "same_edit": [
+            {
+              "observed": "t144",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            },
+            {
+              "observed": "t176",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            },
+            {
+              "observed": "t214",
+              "at": [
+                7,
+                28,
+                10,
+                31
+              ]
+            },
+            {
+              "observed": "t264",
+              "at": [
+                15,
+                11,
+                18,
+                14
+              ]
+            }
+          ]
+        },
+        "different_destinations": {
+          "shared_input_suffix": [
+            [
+              25,
+              50
+            ],
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ]
+          ],
+          "cases": [
+            {
+              "observed": "t230",
+              "before": [
+                31,
+                15,
+                34,
+                18
+              ],
+              "size": [
+                4,
+                4
+              ],
+              "after": [
+                51,
+                35,
+                54,
+                38
+              ]
+            },
+            {
+              "observed": "t243",
+              "before": [
+                51,
+                23,
+                52,
+                24
+              ],
+              "size": [
+                2,
+                2
+              ],
+              "after": [
+                29,
+                39,
+                30,
+                40
+              ]
+            },
+            {
+              "observed": "t308",
+              "before": [
+                51,
+                23,
+                52,
+                24
+              ],
+              "size": [
+                2,
+                2
+              ],
+              "after": [
+                29,
+                39,
+                30,
+                40
+              ]
+            }
+          ],
+          "current": {
+            "at": [
+              15,
+              39,
+              16,
+              40
+            ],
+            "size": [
+              2,
+              2
+            ],
+            "same_size": [
+              "t243",
+              "t308"
+            ]
+          },
+          "same_pixels_at_end": [
+            {
+              "observed": "t274",
+              "at": [
+                29,
+                39,
+                30,
+                40
+              ]
+            },
+            {
+              "observed": "t285",
+              "at": [
+                29,
+                39,
+                30,
+                40
+              ]
+            }
+          ],
+          "observed_resizes": [
+            {
+              "observed": "t240",
+              "inputs": [
+                [
+                  30,
+                  50
+                ],
+                [
+                  25,
+                  55
+                ],
+                [
+                  35,
+                  55
+                ],
+                [
+                  30,
+                  60
+                ]
+              ],
+              "before": [
+                51,
+                23,
+                54,
+                26
+              ],
+              "after": [
+                51,
+                23,
+                52,
+                24
+              ]
+            },
+            {
+              "observed": "t305",
+              "inputs": [
+                [
+                  30,
+                  50
+                ],
+                [
+                  25,
+                  55
+                ],
+                [
+                  35,
+                  55
+                ],
+                [
+                  30,
+                  60
+                ]
+              ],
+              "before": [
+                51,
+                23,
+                54,
+                26
+              ],
+              "after": [
+                51,
+                23,
+                52,
+                24
+              ]
+            }
+          ]
+        }
+      },
+      "linked_rules": {
+        "5": [
+          "separated_change"
+        ],
+        "6": [
+          "different_destinations"
+        ],
+        "7": [
+          "different_destinations"
+        ],
+        "9": [
+          "separated_change"
+        ]
+      }
+    },
+    "342": {
+      "cases": {
+        "different_destinations": {
+          "shared_input_suffix": [
+            [
+              25,
+              50
+            ],
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ]
+          ],
+          "cases": [
+            {
+              "observed": "t230",
+              "before": [
+                31,
+                15,
+                34,
+                18
+              ],
+              "size": [
+                4,
+                4
+              ],
+              "after": [
+                51,
+                35,
+                54,
+                38
+              ]
+            },
+            {
+              "observed": "t243",
+              "before": [
+                51,
+                23,
+                52,
+                24
+              ],
+              "size": [
+                2,
+                2
+              ],
+              "after": [
+                29,
+                39,
+                30,
+                40
+              ]
+            },
+            {
+              "observed": "t308",
+              "before": [
+                51,
+                23,
+                52,
+                24
+              ],
+              "size": [
+                2,
+                2
+              ],
+              "after": [
+                29,
+                39,
+                30,
+                40
+              ]
+            }
+          ],
+          "current": {
+            "at": [
+              29,
+              39,
+              30,
+              40
+            ],
+            "size": [
+              2,
+              2
+            ],
+            "same_size": [
+              "t243",
+              "t308"
+            ]
+          },
+          "same_pixels_at_end": [
+            {
+              "observed": "t274",
+              "at": [
+                29,
+                39,
+                30,
+                40
+              ]
+            },
+            {
+              "observed": "t285",
+              "at": [
+                29,
+                39,
+                30,
+                40
+              ]
+            }
+          ],
+          "observed_resizes": [
+            {
+              "observed": "t240",
+              "inputs": [
+                [
+                  30,
+                  50
+                ],
+                [
+                  25,
+                  55
+                ],
+                [
+                  35,
+                  55
+                ],
+                [
+                  30,
+                  60
+                ]
+              ],
+              "before": [
+                51,
+                23,
+                54,
+                26
+              ],
+              "after": [
+                51,
+                23,
+                52,
+                24
+              ]
+            },
+            {
+              "observed": "t305",
+              "inputs": [
+                [
+                  30,
+                  50
+                ],
+                [
+                  25,
+                  55
+                ],
+                [
+                  35,
+                  55
+                ],
+                [
+                  30,
+                  60
+                ]
+              ],
+              "before": [
+                51,
+                23,
+                54,
+                26
+              ],
+              "after": [
+                51,
+                23,
+                52,
+                24
+              ]
+            }
+          ]
+        }
+      },
+      "linked_rules": {
+        "6": [
+          "different_destinations"
+        ],
+        "7": [
+          "different_destinations"
+        ]
+      }
+    },
+    "344": {
+      "cases": {
+        "different_destinations": {
+          "shared_input_suffix": [
+            [
+              25,
+              50
+            ],
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              55
+            ]
+          ],
+          "cases": [
+            {
+              "observed": "t230",
+              "before": [
+                31,
+                15,
+                34,
+                18
+              ],
+              "size": [
+                4,
+                4
+              ],
+              "after": [
+                51,
+                35,
+                54,
+                38
+              ]
+            },
+            {
+              "observed": "t243",
+              "before": [
+                51,
+                23,
+                52,
+                24
+              ],
+              "size": [
+                2,
+                2
+              ],
+              "after": [
+                29,
+                39,
+                30,
+                40
+              ]
+            },
+            {
+              "observed": "t308",
+              "before": [
+                51,
+                23,
+                52,
+                24
+              ],
+              "size": [
+                2,
+                2
+              ],
+              "after": [
+                29,
+                39,
+                30,
+                40
+              ]
+            }
+          ],
+          "current": {
+            "at": [
+              29,
+              39,
+              30,
+              40
+            ],
+            "size": [
+              2,
+              2
+            ],
+            "same_size": [
+              "t243",
+              "t308"
+            ]
+          },
+          "same_pixels_at_end": [
+            {
+              "observed": "t274",
+              "at": [
+                29,
+                39,
+                30,
+                40
+              ]
+            },
+            {
+              "observed": "t285",
+              "at": [
+                29,
+                39,
+                30,
+                40
+              ]
+            }
+          ],
+          "observed_resizes": [
+            {
+              "observed": "t240",
+              "inputs": [
+                [
+                  30,
+                  50
+                ],
+                [
+                  25,
+                  55
+                ],
+                [
+                  35,
+                  55
+                ],
+                [
+                  30,
+                  60
+                ]
+              ],
+              "before": [
+                51,
+                23,
+                54,
+                26
+              ],
+              "after": [
+                51,
+                23,
+                52,
+                24
+              ]
+            },
+            {
+              "observed": "t305",
+              "inputs": [
+                [
+                  30,
+                  50
+                ],
+                [
+                  25,
+                  55
+                ],
+                [
+                  35,
+                  55
+                ],
+                [
+                  30,
+                  60
+                ]
+              ],
+              "before": [
+                51,
+                23,
+                54,
+                26
+              ],
+              "after": [
+                51,
+                23,
+                52,
+                24
+              ]
+            }
+          ]
+        }
+      },
+      "linked_rules": {
+        "6": [
+          "different_destinations"
+        ],
+        "7": [
+          "different_destinations"
+        ]
+      }
+    }
+  }
+}

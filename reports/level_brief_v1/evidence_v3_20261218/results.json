@@ -1,0 +1,404 @@
+{
+  "build": {
+    "base": "d2d0b7b6eaa4910f4ea88f4ea395b79c67c8d8b4",
+    "files": {
+      "alternative_runs.py": "ecae126c4ac4240ed7783ceab0ebc9a568dab7ddab00388431b734b261e58063",
+      "alternatives.py": "949d1b953c2b6b048757f33178fec5bbd463d0482402a1677a354fbaa1ee7c2b",
+      "dry_run.py": "38c86c40b3c342d67c1e326b2af8f1b1f845456e8daa0099cad5eee5606e5aa5",
+      "evidence.py": "5fde15d2cf6f8847b4e7b1ff431f1a471751d6020286e7687710dac7fa8b4f38",
+      "experiments.py": "949ceecc7aa116e0fcb1df4a6c6dc4f41bb77863cade0e9e140e8b775930e69f",
+      "interactions.py": "c377f940ffb1c5186923c2cdb1ebf0ccaeb1787c40b4324b17af27cd9ab20006",
+      "learning.py": "a376539b64d03bc942e5671d4b8a377c4fe92aeccf23bd74fa343ea823edd79a",
+      "replay_scorecard.py": "63dd0f87dd6efe81adb8c1d041a189fb4d484c26e4ca4d17865552956ddc530d",
+      "review.py": "9fa21542f2ea08cd69e73c7eea63cc19ff4460f9213d5bc1f3dc4045dc85c9fb",
+      "rule_checks.py": "373cf1438a78e8cf27699e15f9eebaf098fcb7d7981bf9ecf1b5f33447138798",
+      "runs.py": "f6d3297aa17a77606bfa31e3c3a2241948ed91464979068d4df43809ac1050ae",
+      "token_usage.py": "1bdabc1a065d8f6b2cc18a1b1be540600943817334873114852b2e7457747153",
+      "whole_continue_longer.py": "0b152dbac62e98ebcda924b778503661046d29fdd4abd0880cf7b55041c4624c",
+      "whole_games.py": "fd25198037b9b5c1a07e4dd3da0b353fd3f9e4c1b03b2752cfdb0fb12cf9281c",
+      "whole_games_last.py": "54192d3386d9914e70cb6e83d64413bdfaade022f6dcd9819704277c9ab144bf",
+      "whole_games_official.py": "2b2be24eeed44520ac1a6aa3c48967ba93edd7559702b8eff7dfc4b9c75de437",
+      "whole_games_rest.py": "2553fbbeaa82297fa5f7f2ba5afec776ac2f2385f608abdd4b2df3f48ad5e1a6",
+      "whole_results.py": "7a560b3a97457b9e524fdb4f2e40ae35f4330a354e6983a0c050477c7e35d69d",
+      "whole_verify.py": "0c126b0e31d74db6c10816d94995e9d416c3810d554e907654e27441cdb0f8c0"
+    }
+  },
+  "plan_sha256": "dd2e88eec34069bb06273164ef145e1b7fbfc1502a9519668a5a521ef6f8f6ac",
+  "totals": {
+    "decisions": 10921,
+    "original_characters": 402984022,
+    "variant_characters": 409169491,
+    "reported_exceptions_prompts": 1274,
+    "measured_cell_prompts": 2767,
+    "timelines": 3558,
+    "sampled": 793,
+    "returned": 41,
+    "resets": 30
+  },
+  "extra_prompt_characters": {
+    "median": 160,
+    "p95": 1885,
+    "maximum": 2417
+  },
+  "games": [
+    {
+      "game": "sk48-d8078629",
+      "cap": 1100,
+      "counts": {
+        "decisions": 506,
+        "original_characters": 17652380,
+        "variant_characters": 18027051,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 0,
+        "timelines": 466,
+        "sampled": 0,
+        "returned": 0
+      }
+    },
+    {
+      "game": "su15-1944f8ab",
+      "cap": 400,
+      "counts": {
+        "decisions": 181,
+        "original_characters": 6983538,
+        "variant_characters": 7182919,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 151,
+        "timelines": 154,
+        "sampled": 21,
+        "returned": 0,
+        "resets": 1
+      }
+    },
+    {
+      "game": "sp80-589a99af",
+      "cap": 550,
+      "counts": {
+        "decisions": 210,
+        "original_characters": 6844587,
+        "variant_characters": 6890474,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 0,
+        "timelines": 11,
+        "sampled": 11,
+        "returned": 1
+      }
+    },
+    {
+      "game": "g50t-5849a774",
+      "cap": 900,
+      "counts": {
+        "decisions": 415,
+        "original_characters": 15346266,
+        "variant_characters": 16025915,
+        "reported_exceptions_prompts": 341,
+        "measured_cell_prompts": 341,
+        "timelines": 408,
+        "sampled": 202,
+        "returned": 0
+      }
+    },
+    {
+      "game": "dc22-fdcac232",
+      "cap": 1250,
+      "counts": {
+        "decisions": 553,
+        "original_characters": 20974031,
+        "variant_characters": 21083539,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 0,
+        "timelines": 26,
+        "sampled": 4,
+        "returned": 16
+      }
+    },
+    {
+      "game": "m0r0-492f87ba",
+      "cap": 1150,
+      "counts": {
+        "decisions": 228,
+        "original_characters": 7690702,
+        "variant_characters": 7731759,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 0,
+        "timelines": 6,
+        "sampled": 0,
+        "returned": 0
+      }
+    },
+    {
+      "game": "re86-8af5384d",
+      "cap": 1300,
+      "counts": {
+        "decisions": 609,
+        "original_characters": 21539271,
+        "variant_characters": 21655696,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 0,
+        "timelines": 21,
+        "sampled": 14,
+        "returned": 0
+      }
+    },
+    {
+      "game": "cd82-fb555c5d",
+      "cap": 200,
+      "counts": {
+        "decisions": 147,
+        "original_characters": 5160996,
+        "variant_characters": 5238366,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 0,
+        "timelines": 36,
+        "sampled": 36,
+        "returned": 0
+      }
+    },
+    {
+      "game": "cn04-2fe56bfb",
+      "cap": 800,
+      "counts": {
+        "decisions": 695,
+        "original_characters": 26191628,
+        "variant_characters": 26305568,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 0,
+        "timelines": 5,
+        "sampled": 0,
+        "returned": 0,
+        "resets": 2
+      }
+    },
+    {
+      "game": "lf52-271a04aa",
+      "cap": 1350,
+      "counts": {
+        "decisions": 1097,
+        "original_characters": 41423753,
+        "variant_characters": 43342175,
+        "reported_exceptions_prompts": 933,
+        "measured_cell_prompts": 1082,
+        "timelines": 1096,
+        "sampled": 18,
+        "returned": 1
+      }
+    },
+    {
+      "game": "ar25-0c556536",
+      "cap": 750,
+      "counts": {
+        "decisions": 263,
+        "original_characters": 9187891,
+        "variant_characters": 9235188,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 0,
+        "timelines": 7,
+        "sampled": 0,
+        "returned": 0
+      }
+    },
+    {
+      "game": "tn36-ef4dde99",
+      "cap": 350,
+      "counts": {
+        "decisions": 348,
+        "original_characters": 12614257,
+        "variant_characters": 12748286,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 0,
+        "timelines": 67,
+        "sampled": 4,
+        "returned": 11,
+        "resets": 1
+      }
+    },
+    {
+      "game": "s5i5-18d95033",
+      "cap": 650,
+      "counts": {
+        "decisions": 276,
+        "original_characters": 9818960,
+        "variant_characters": 9893117,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 272,
+        "timelines": 11,
+        "sampled": 0,
+        "returned": 2
+      }
+    },
+    {
+      "game": "ls20-9607627b",
+      "cap": 800,
+      "counts": {
+        "decisions": 799,
+        "original_characters": 28736076,
+        "variant_characters": 28964893,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 540,
+        "timelines": 40,
+        "sampled": 27,
+        "returned": 1,
+        "resets": 1
+      }
+    },
+    {
+      "game": "ft09-0d8bbf25",
+      "cap": 100,
+      "counts": {
+        "decisions": 75,
+        "original_characters": 2294149,
+        "variant_characters": 2308283,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 0,
+        "timelines": 5,
+        "sampled": 0,
+        "returned": 0
+      }
+    },
+    {
+      "game": "lp85-305b61c3",
+      "cap": 400,
+      "counts": {
+        "decisions": 112,
+        "original_characters": 4062281,
+        "variant_characters": 4084020,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 0,
+        "timelines": 7,
+        "sampled": 0,
+        "returned": 0
+      }
+    },
+    {
+      "game": "wa30-ee6fef47",
+      "cap": 2025,
+      "counts": {
+        "decisions": 2008,
+        "original_characters": 79099547,
+        "variant_characters": 79426704,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 0,
+        "timelines": 8,
+        "sampled": 0,
+        "returned": 0,
+        "resets": 9
+      }
+    },
+    {
+      "game": "sb26-7fbdac44",
+      "cap": 150,
+      "counts": {
+        "decisions": 124,
+        "original_characters": 3925826,
+        "variant_characters": 4008602,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 0,
+        "timelines": 65,
+        "sampled": 7,
+        "returned": 0
+      }
+    },
+    {
+      "game": "bp35-0a0ad940",
+      "cap": 700,
+      "counts": {
+        "decisions": 689,
+        "original_characters": 26743921,
+        "variant_characters": 27568720,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 0,
+        "timelines": 688,
+        "sampled": 246,
+        "returned": 0,
+        "resets": 11
+      }
+    },
+    {
+      "game": "r11l-495a7899",
+      "cap": 250,
+      "counts": {
+        "decisions": 81,
+        "original_characters": 2798163,
+        "variant_characters": 2845501,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 0,
+        "timelines": 47,
+        "sampled": 12,
+        "returned": 0
+      }
+    },
+    {
+      "game": "ka59-38d34dbb",
+      "cap": 750,
+      "counts": {
+        "decisions": 555,
+        "original_characters": 19868436,
+        "variant_characters": 20093511,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 381,
+        "timelines": 106,
+        "sampled": 2,
+        "returned": 0,
+        "resets": 1
+      }
+    },
+    {
+      "game": "sc25-635fd71a",
+      "cap": 350,
+      "counts": {
+        "decisions": 262,
+        "original_characters": 9738379,
+        "variant_characters": 9826372,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 0,
+        "timelines": 49,
+        "sampled": 27,
+        "returned": 9,
+        "resets": 1
+      }
+    },
+    {
+      "game": "tr87-cd924810",
+      "cap": 450,
+      "counts": {
+        "decisions": 271,
+        "original_characters": 9242854,
+        "variant_characters": 9292198,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 0,
+        "timelines": 5,
+        "sampled": 5,
+        "returned": 0
+      }
+    },
+    {
+      "game": "vc33-5430563c",
+      "cap": 450,
+      "counts": {
+        "decisions": 209,
+        "original_characters": 7762534,
+        "variant_characters": 7815994,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 0,
+        "timelines": 19,
+        "sampled": 13,
+        "returned": 0
+      }
+    },
+    {
+      "game": "tu93-0768757b",
+      "cap": 500,
+      "counts": {
+        "decisions": 208,
+        "original_characters": 7283596,
+        "variant_characters": 7574640,
+        "reported_exceptions_prompts": 0,
+        "measured_cell_prompts": 0,
+        "timelines": 205,
+        "sampled": 144,
+        "returned": 0,
+        "resets": 3
+      }
+    }
+  ]
+}

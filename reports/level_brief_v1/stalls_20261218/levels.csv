@@ -1,0 +1,184 @@
+game,level,group,outcome,moves,human,difference,first_action,last_action,resets,life_restarts,undos,unchanged,revisits,repeat_transitions,exact_board_input_repeats,challenges,review_moves,review_game_actions,findings,signals,ignored_counter_xyxy,source
+AR25,1,Other,cleared,19,32,-13,1,19,0,0,0,0,2,0,0,0,,,,,"[[63, 0, 63, 63]]",.cache/claude_arc_runs/alternatives-ar25-20261217T084600Z-c20261217T094351Z
+AR25,2,Other,cleared,15,50,-35,20,34,0,0,0,2,3,0,0,0,,,,,"[[63, 0, 63, 63]]",.cache/claude_arc_runs/alternatives-ar25-20261217T084600Z-c20261217T094351Z
+AR25,3,Other,cleared,40,75,-35,35,74,0,0,0,0,0,0,0,0,,,,,"[[63, 0, 63, 63]]",.cache/claude_arc_runs/alternatives-ar25-20261217T084600Z-c20261217T094351Z
+AR25,4,Other,cleared,22,37,-15,75,96,0,0,0,0,0,0,0,0,,,,,"[[63, 0, 63, 63]]",.cache/claude_arc_runs/alternatives-ar25-20261217T084600Z-c20261217T094351Z
+AR25,5,Other,cleared,28,89,-61,97,124,0,0,0,0,0,0,0,1,,,,,"[[63, 0, 63, 63]]",.cache/claude_arc_runs/alternatives-ar25-20261217T084600Z-c20261217T094351Z
+AR25,6,Other,cleared,53,159,-106,125,177,0,0,0,0,0,0,0,0,,,,,"[[63, 0, 63, 63]]",.cache/claude_arc_runs/alternatives-ar25-20261217T084600Z-c20261217T094351Z
+AR25,7,Other,cleared,39,233,-194,178,216,0,0,0,0,0,0,0,0,,,,,"[[63, 0, 63, 63]]",.cache/claude_arc_runs/alternatives-ar25-20261217T084600Z-c20261217T094351Z
+AR25,8,Other,cleared,47,73,-26,217,263,0,0,0,0,0,0,0,0,,,,,"[[63, 0, 63, 63]]",.cache/claude_arc_runs/alternatives-ar25-20261217T084600Z-c20261217T094351Z
+BP35,1,Other,cleared,17,21,-4,1,17,0,0,0,0,1,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-bp35-20261217T104717Z-c20261217T144715Z
+BP35,2,Setback,cleared,43,48,-5,18,60,1,0,0,0,0,0,0,0,1-3,18-20,Removing the overhead tile sent the avatar into spikes on move 2. The agent learned about the spike face and recovered on the next attempt.,attempt lost,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-bp35-20261217T104717Z-c20261217T144715Z
+BP35,3,Other,cleared,36,44,-8,61,96,0,0,0,0,1,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-bp35-20261217T104717Z-c20261217T144715Z
+BP35,4,Other,cleared,23,38,-15,97,119,0,0,1,0,1,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-bp35-20261217T104717Z-c20261217T144715Z
+BP35,5,Other,cleared,31,33,-2,120,150,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-bp35-20261217T104717Z-c20261217T144715Z
+BP35,6,Setback,cleared,79,87,-8,151,229,1,0,0,2,2,0,7,0,1-34,151-184,Entered an open shaft on move 33 and died on spikes. After one reset it reached the goal on move 79.,attempt lost,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-bp35-20261217T104717Z-c20261217T144715Z
+BP35,7,Major,cleared,267,86,181,230,496,4,0,37,2,62,29,13,1,1-10 67-97 120-147 153-205 206-215,230-239 296-326 349-376 382-434 435-444,"A shaft led to a pocket. The agent kept undoing moves and revisiting the shaft, including moves 180, 190 and 200. It used 37 undos and deliberately hit spikes at 96 and 204. The fifth attempt took 52 moves.",10+ above reference | familiar boards | repeated transitions | attempt lost | returned to earlier board,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-bp35-20261217T104717Z-c20261217T144715Z
+BP35,8,Major,cleared,187,131,56,497,683,4,0,0,3,3,0,21,0,1-44 45-61 62-95 96-131,497-540 541-557 558-591 592-627,Four attempts ended on spikes while opening a route or climbing on spreading blocks. The notes at 94 and 130 explicitly describe restarting. The fifth attempt reached the goal in 56 moves.,10+ above reference | attempt lost,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-bp35-20261217T104717Z-c20261217T144715Z
+BP35,9,Cap,capped,17,163,-146,684,700,1,0,0,0,0,0,1,0,1-6 7-17,684-689 690-700,"Only 17 moves remained. Removing the tile above the avatar led to a spike at 5. After reset it had 11 moves to work on the new route. The log ends mid-plan, with too little evidence for a sustained loop here.",game cap | attempt lost,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-bp35-20261217T104717Z-c20261217T144715Z
+CD82,1,Probe,cleared,38,55,-17,1,38,0,0,0,9,12,1,0,0,10-20,10-20,"Tried moving, tilting and pouring while already tilted. Inputs 13–15 left the same final board. These were different control tests.",6+ unchanged results | unchanged,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-cd82-20261217T084755Z
+CD82,2,Other,cleared,14,8,6,39,52,0,0,0,0,1,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-cd82-20261217T084755Z
+CD82,3,Other,cleared,33,41,-8,53,85,0,0,0,3,3,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-cd82-20261217T084755Z
+CD82,4,Other,cleared,27,21,6,86,112,0,0,0,1,1,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-cd82-20261217T084755Z
+CD82,5,Other,cleared,18,23,-5,113,130,0,0,0,1,1,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-cd82-20261217T084755Z
+CD82,6,Other,cleared,17,23,-6,131,147,0,0,0,1,1,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-cd82-20261217T084755Z
+CN04,1,Probe,cleared,19,29,-10,1,19,0,0,0,5,5,0,0,0,2-6,2-6,Five input tests on the selected piece left the board unchanged. It then selected another piece.,unchanged | familiar boards,"[[16, 0, 47, 0]]",.cache/claude_arc_runs/alternatives-cn04-20261217T105453Z-c20261217T145219Z
+CN04,2,Other,cleared,31,54,-23,20,50,0,0,0,0,1,0,0,0,,,,,"[[16, 0, 47, 0]]",.cache/claude_arc_runs/alternatives-cn04-20261217T105453Z-c20261217T145219Z
+CN04,3,Other,cleared,24,85,-61,51,74,0,0,0,0,0,0,0,0,,,,,"[[16, 0, 47, 0]]",.cache/claude_arc_runs/alternatives-cn04-20261217T105453Z-c20261217T145219Z
+CN04,4,Other,cleared,55,300,-245,75,129,0,0,0,0,1,0,0,0,,,,,"[[16, 0, 47, 0]]",.cache/claude_arc_runs/alternatives-cn04-20261217T105453Z-c20261217T145219Z
+CN04,5,Other,cleared,48,208,-160,130,177,0,0,0,0,1,0,0,0,,,,,"[[16, 0, 47, 0]]",.cache/claude_arc_runs/alternatives-cn04-20261217T105453Z-c20261217T145219Z
+CN04,6,Major,cleared,520,113,407,178,697,2,0,0,2,81,9,3,7,65-141 142-201 202-402 403-520,242-318 319-378 379-579 580-697,"Repeatedly checked which tabs paired. Moves 100–107 and 115–129 revisit boards. Seven predictions were challenged, including one at 397 when apparent pairings still gave no win. Two 200-move attempts expired. A different layout and a final rotation cleared the third.",10+ above reference | 2+ challenged claims | familiar boards | repeated transitions | returned to earlier board | attempt lost,"[[16, 0, 47, 0]]",.cache/claude_arc_runs/alternatives-cn04-20261217T105453Z-c20261217T145219Z
+DC22,1,Short,cleared,46,59,-13,1,46,0,0,0,10,15,2,0,0,7-18,7-18,The marker was blocked. Eight of moves 9–17 changed no final cells outside the counter. All ten results at 9–18 were familiar. The agent then explored the lower track.,6+ unchanged results | unchanged | familiar boards | returned to earlier board,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-dc22-20261217T113807Z
+DC22,2,Other,cleared,44,102,-58,47,90,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-dc22-20261217T113807Z
+DC22,3,Other,cleared,45,67,-22,91,135,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-dc22-20261217T113807Z
+DC22,4,Other,cleared,64,98,-34,136,199,0,0,0,2,2,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-dc22-20261217T113807Z
+DC22,5,Short,cleared,161,324,-163,200,360,0,0,0,15,23,2,1,1,1-20 25-41 56-60,200-219 224-240 255-259,Struggled to move the gripped bar and key through the channel. Moves 36–40 and 56–60 revisited boards. It moved the marker off the bar at 60 and could move the assembly left at 61.,6+ unchanged results | familiar boards,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-dc22-20261217T113807Z
+DC22,6,Probe,cleared,193,578,-385,361,553,0,0,0,18,26,3,3,0,14-19 140-145 164-167,374-379 500-505 524-527,"Several control probes failed visibly. The last three identical-looking results at 164–166 were a deliberate test of a hidden tile, followed by a successful teleport.",6+ unchanged results | unchanged,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-dc22-20261217T113807Z
+FT09,1,Other,cleared,4,43,-39,1,4,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-ft09-20261217T084755Z
+FT09,2,Other,cleared,7,12,-5,5,11,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-ft09-20261217T084755Z
+FT09,3,Other,cleared,14,23,-9,12,25,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-ft09-20261217T084755Z
+FT09,4,Other,cleared,16,28,-12,26,41,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-ft09-20261217T084755Z
+FT09,5,Other,cleared,21,65,-44,42,62,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-ft09-20261217T084755Z
+FT09,6,Other,cleared,13,37,-24,63,75,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-ft09-20261217T084755Z
+G50T,1,Probe,cleared,32,78,-46,1,32,0,0,0,3,7,1,0,0,3-20,3-20,Tried the run recorder and returned to the opening area to record a ghost on a plate. Returning to the same board can be necessary here.,returned to earlier board,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-g50t-20261217T105453Z
+G50T,2,Other,cleared,31,175,-144,33,63,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-g50t-20261217T105453Z
+G50T,3,Other,cleared,72,179,-107,64,135,0,0,0,0,2,1,0,1,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-g50t-20261217T105453Z
+G50T,4,Other,cleared,31,230,-199,136,166,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-g50t-20261217T105453Z
+G50T,5,Probe,cleared,103,96,7,167,269,0,0,0,1,9,3,0,0,1-47 48-76,167-213 214-242,Rebuilt the recording sequence to synchronize a teleporter. The current frame can look the same despite different ghost histories.,returned to earlier board,"[[0, 63, 62, 63]]",.cache/claude_arc_runs/alternatives-g50t-20261217T105453Z
+G50T,6,Probe,cleared,63,54,9,270,332,0,0,0,2,8,3,0,3,2-24,271-293,Retested what moves the extra piece and challenged three movement predictions. Cleared the run slots at 14 and recorded the new sequence.,2+ challenged claims | familiar boards | repeated transitions | returned to earlier board,"[[0, 63, 62, 63]]",.cache/claude_arc_runs/alternatives-g50t-20261217T105453Z
+G50T,7,Short,cleared,83,67,16,333,415,0,0,0,0,29,19,0,1,17-23 36-40 41-58,349-355 368-372 373-390,"Ghost and plate were out of sync at 37. It cleared the recording slots at 40, then retraced 18 known moves to rebuild the setup. The repeat was purposeful. The revised timing worked.",10+ above reference | familiar boards | repeated transitions | returned to earlier board,"[[0, 63, 62, 63]]",.cache/claude_arc_runs/alternatives-g50t-20261217T105453Z
+KA59,1,Probe,cleared,28,28,0,1,28,0,0,0,5,6,1,0,0,7-13,7-13,"Tested the barrier, the hollow square and selection. Five controls had no visible result before it switched pieces.",unchanged | familiar boards,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-ka59-20261217T100400Z
+KA59,2,Other,cleared,61,109,-48,29,89,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-ka59-20261217T100400Z
+KA59,3,Probe,cleared,64,51,13,90,153,0,0,0,1,1,0,0,0,1-64,90-153,Thirteen over the reference. The moves trace a route around two pluses with no sustained board repeat or reset. Weak evidence of being stuck.,10+ above reference,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-ka59-20261217T100400Z
+KA59,4,Other,cleared,50,51,-1,154,203,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-ka59-20261217T100400Z
+KA59,5,Other,cleared,27,33,-6,204,230,0,0,0,0,0,0,0,1,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-ka59-20261217T100400Z
+KA59,6,Major,cleared,203,132,71,231,433,1,0,0,1,42,34,0,0,7-40 48-53 99-123 124-151,237-270 278-283 329-353 354-381,"Repeated timed block launches, then judged a misplaced plus unrecoverable. Moves 99–123 deliberately spent the counter, including 22 consecutive ACTION2 inputs. It tried another recovery, lost at 150, then cleared in 52 moves.",10+ above reference | familiar boards | repeated transitions | returned to earlier board | attempt lost,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-ka59-20261217T100400Z
+KA59,7,Other,cleared,123,326,-203,434,556,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-ka59-20261217T100400Z
+LF52,1,Other,cleared,8,32,-24,1,8,0,0,0,0,0,0,0,0,,,,,"[[0, 0, 63, 0]]",.cache/claude_arc_runs/alternatives-lf52-20261217T113807Z
+LF52,2,Other,cleared,37,81,-44,9,45,0,0,0,3,3,0,0,0,,,,,"[[0, 0, 63, 0]]",.cache/claude_arc_runs/alternatives-lf52-20261217T113807Z
+LF52,3,Other,cleared,48,60,-12,46,93,0,0,0,0,1,0,0,0,,,,,"[[0, 0, 63, 0]]",.cache/claude_arc_runs/alternatives-lf52-20261217T113807Z
+LF52,4,Other,cleared,52,71,-19,94,145,0,0,0,2,2,0,0,0,,,,,"[[0, 0, 63, 0]]",.cache/claude_arc_runs/alternatives-lf52-20261217T113807Z
+LF52,5,Probe,cleared,96,205,-109,146,241,0,0,1,1,6,3,0,1,19-24,164-169,Undid a jump that did not finish the level and repeated it to test carrying the remaining peg away. New carrier movement followed at 25.,familiar boards | repeated transitions,"[[0, 0, 63, 0]]",.cache/claude_arc_runs/alternatives-lf52-20261217T113807Z
+LF52,6,Other,cleared,100,148,-48,242,341,0,0,0,0,6,0,0,1,,,,,"[[0, 0, 63, 0]]",.cache/claude_arc_runs/alternatives-lf52-20261217T113807Z
+LF52,7,Short,cleared,222,244,-22,342,563,0,0,2,2,13,2,0,3,47-48 106-144,388-389 447-485,The expected finish failed with the 8 still in a carrier. It revisited the earlier position at 137 and tried scrolling and selecting pegs before moving the loaded carrier toward another board.,2+ challenged claims | returned to earlier board,"[[0, 0, 63, 0]]",.cache/claude_arc_runs/alternatives-lf52-20261217T113807Z
+LF52,8,Other,cleared,70,109,-39,564,633,0,0,0,0,0,0,0,0,,,,,"[[0, 0, 63, 0]]",.cache/claude_arc_runs/alternatives-lf52-20261217T113807Z
+LF52,9,Major,cleared,408,164,244,634,1041,0,0,2,11,217,122,6,0,32-79 80-162 163-225 244-342 345-361,665-712 713-795 796-858 877-975 978-994,"Carried a peg back and forth looking for a dock and off-screen moves. Every result at 273–334 had appeared before, including 30 repeated transitions at 305–334. Move 342 restored the view after 243. At 362 the agent switched to moving the board pegs and cleared at 408.",10+ above reference | 6+ unchanged results | familiar boards | repeated transitions | returned to earlier board,"[[0, 0, 63, 0]]",.cache/claude_arc_runs/alternatives-lf52-20261217T113807Z
+LF52,10,Other,cleared,56,225,-169,1042,1097,0,0,0,0,0,0,0,0,,,,,"[[0, 0, 63, 0]]",.cache/claude_arc_runs/alternatives-lf52-20261217T113807Z
+LP85,1,Other,cleared,5,17,-12,1,5,0,0,0,0,0,0,0,0,,,,,"[[0, 0, 0, 63]]",.cache/claude_arc_runs/alternatives-lp85-20261217T085132Z
+LP85,2,Other,cleared,10,38,-28,6,15,0,0,0,0,1,0,0,0,,,,,"[[0, 0, 0, 63]]",.cache/claude_arc_runs/alternatives-lp85-20261217T085132Z
+LP85,3,Other,cleared,16,31,-15,16,31,0,0,0,0,0,0,0,0,,,,,"[[0, 0, 0, 63]]",.cache/claude_arc_runs/alternatives-lp85-20261217T085132Z
+LP85,4,Other,cleared,13,16,-3,32,44,0,0,0,0,0,0,0,0,,,,,"[[0, 0, 0, 63]]",.cache/claude_arc_runs/alternatives-lp85-20261217T085132Z
+LP85,5,Other,cleared,18,41,-23,45,62,0,0,0,0,0,0,0,0,,,,,"[[0, 0, 0, 63]]",.cache/claude_arc_runs/alternatives-lp85-20261217T085132Z
+LP85,6,Other,cleared,21,60,-39,63,83,0,0,0,1,1,0,0,0,,,,,"[[0, 0, 0, 63]]",.cache/claude_arc_runs/alternatives-lp85-20261217T085132Z
+LP85,7,Other,cleared,13,26,-13,84,96,0,0,0,0,0,0,0,0,,,,,"[[0, 0, 0, 63]]",.cache/claude_arc_runs/alternatives-lp85-20261217T085132Z
+LP85,8,Other,cleared,16,159,-143,97,112,0,0,0,0,3,0,0,0,,,,,"[[0, 0, 0, 63]]",.cache/claude_arc_runs/alternatives-lp85-20261217T085132Z
+LS20,1,Other,cleared,15,22,-7,1,15,0,0,0,0,0,0,0,0,,,,,"[[13, 61, 54, 62]]",.cache/claude_arc_runs/alternatives-ls20-20261217T105453Z
+LS20,2,Setback,cleared,99,123,-24,16,114,0,1,0,0,2,1,0,1,51-54 72-73,66-69 87-88,Reached the goal area with an empty meter and lost a life at 54. At 72 it corrected its belief that the key already matched. It finished on the second life.,life lost,"[[13, 61, 54, 62]]",.cache/claude_arc_runs/alternatives-ls20-20261217T105453Z
+LS20,3,Setback,cleared,76,73,3,115,190,0,1,0,1,4,0,0,0,22-35,136-149,Too little budget remained to rotate the key and return. After testing entry it deliberately drained the last moves at 32–35 to restore the refills.,life lost,"[[13, 61, 54, 62]]",.cache/claude_arc_runs/alternatives-ls20-20261217T105453Z
+LS20,4,Other,cleared,52,84,-32,191,242,0,0,0,0,0,0,0,0,,,,,"[[13, 61, 54, 62]]",.cache/claude_arc_runs/alternatives-ls20-20261217T105453Z
+LS20,5,Other,cleared,60,96,-36,243,302,0,0,0,0,0,0,0,0,,,,,"[[13, 61, 54, 62]]",.cache/claude_arc_runs/alternatives-ls20-20261217T105453Z
+LS20,6,Setback,cleared,165,192,-27,303,467,0,1,0,0,0,0,0,0,79-81,381-383,"Approached the frame with a matching key but no reachable refill. The counter expired at 81, sending the agent back to the start. It subsequently cleared.",life lost,"[[13, 61, 54, 62]]",.cache/claude_arc_runs/alternatives-ls20-20261217T105453Z
+LS20,7,Major,capped,333,186,147,468,800,1,2,0,1,15,1,10,0,68-104 147-205 206-273 274-333,535-571 614-672 673-740 741-800,"The agent searched for a rotator, tried entering with a mismatched key at 197, then kept searching. Lives ran out at 104, 205 and 272. After the reset at 273 it was still cycling the key shape when the game cap arrived.",10+ above reference | game cap | familiar boards | life lost | returned to earlier board | attempt lost,"[[13, 61, 54, 62]]",.cache/claude_arc_runs/alternatives-ls20-20261217T105453Z
+M0R0,1,Other,cleared,16,30,-14,1,16,0,0,0,1,1,0,0,0,,,,,"[[0, 0, 63, 0], [0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-m0r0-20261217T113807Z
+M0R0,2,Other,cleared,23,111,-88,17,39,0,0,0,0,0,0,0,0,,,,,"[[0, 0, 63, 0], [0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-m0r0-20261217T113807Z
+M0R0,3,Other,cleared,68,203,-135,40,107,0,0,0,2,3,0,0,1,,,,,"[[0, 0, 63, 0], [0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-m0r0-20261217T113807Z
+M0R0,4,Other,cleared,15,26,-11,108,122,0,0,0,0,1,0,0,0,,,,,"[[0, 0, 63, 0], [0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-m0r0-20261217T113807Z
+M0R0,5,Other,cleared,56,500,-444,123,178,0,0,0,0,1,0,0,0,,,,,"[[0, 0, 63, 0], [0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-m0r0-20261217T113807Z
+M0R0,6,Other,cleared,50,237,-187,179,228,0,0,0,0,1,0,0,0,,,,,"[[0, 0, 63, 0], [0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-m0r0-20261217T113807Z
+R11L,1,Other,cleared,5,22,-17,1,5,0,0,0,0,0,0,0,0,,,,,"[[0, 0, 0, 63]]",.cache/claude_arc_runs/alternatives-r11l-20261217T085132Z
+R11L,2,Other,cleared,12,33,-21,6,17,0,0,0,1,1,0,0,0,,,,,"[[0, 0, 0, 63]]",.cache/claude_arc_runs/alternatives-r11l-20261217T085132Z
+R11L,3,Other,cleared,11,51,-40,18,28,0,0,0,0,0,0,0,0,,,,,"[[0, 0, 0, 63]]",.cache/claude_arc_runs/alternatives-r11l-20261217T085132Z
+R11L,4,Other,cleared,15,26,-11,29,43,0,0,0,0,0,0,0,0,,,,,"[[0, 0, 0, 63]]",.cache/claude_arc_runs/alternatives-r11l-20261217T085132Z
+R11L,5,Other,cleared,19,52,-33,44,62,0,0,0,0,0,0,0,0,,,,,"[[0, 0, 0, 63]]",.cache/claude_arc_runs/alternatives-r11l-20261217T085132Z
+R11L,6,Other,cleared,19,49,-30,63,81,0,0,0,1,1,0,0,0,,,,,"[[0, 0, 0, 63]]",.cache/claude_arc_runs/alternatives-r11l-20261217T085132Z
+RE86,1,Other,cleared,20,26,-6,1,20,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-re86-20261217T113807Z
+RE86,2,Other,cleared,36,42,-6,21,56,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-re86-20261217T113807Z
+RE86,3,Other,cleared,47,86,-39,57,103,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-re86-20261217T113807Z
+RE86,4,Other,cleared,48,108,-60,104,151,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-re86-20261217T113807Z
+RE86,5,Other,cleared,63,189,-126,152,214,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-re86-20261217T113807Z
+RE86,6,Other,cleared,55,139,-84,215,269,0,0,0,0,1,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-re86-20261217T113807Z
+RE86,7,Other,cleared,137,424,-287,270,406,0,0,0,0,2,1,1,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-re86-20261217T113807Z
+RE86,8,Other,cleared,203,241,-38,407,609,0,0,0,0,4,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-re86-20261217T113807Z
+S5I5,1,Other,cleared,13,20,-7,1,13,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-s5i5-20261217T104717Z
+S5I5,2,Probe,cleared,39,89,-50,14,52,0,0,0,1,6,0,0,0,6-16,19-29,Extended a bar toward a wall and retracted it to make room for another shift. A deliberate reversal.,familiar boards | returned to earlier board,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-s5i5-20261217T104717Z
+S5I5,3,Other,cleared,43,106,-63,53,95,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-s5i5-20261217T104717Z
+S5I5,4,Other,cleared,30,54,-24,96,125,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-s5i5-20261217T104717Z
+S5I5,5,Other,cleared,40,162,-122,126,165,0,0,0,2,4,1,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-s5i5-20261217T104717Z
+S5I5,6,Other,cleared,25,38,-13,166,190,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-s5i5-20261217T104717Z
+S5I5,7,Other,cleared,47,86,-39,191,237,0,0,0,2,2,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-s5i5-20261217T104717Z
+S5I5,8,Other,cleared,39,83,-44,238,276,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-s5i5-20261217T104717Z
+SB26,1,Other,cleared,9,18,-9,1,9,0,0,0,0,0,0,0,0,,,,,"[[0, 53, 63, 53]]",.cache/claude_arc_runs/alternatives-sb26-20261217T103729Z
+SB26,2,Other,cleared,15,28,-13,10,24,0,0,0,0,0,0,0,0,,,,,"[[0, 53, 63, 53]]",.cache/claude_arc_runs/alternatives-sb26-20261217T103729Z
+SB26,3,Other,cleared,15,18,-3,25,39,0,0,0,0,0,0,0,0,,,,,"[[0, 53, 63, 53]]",.cache/claude_arc_runs/alternatives-sb26-20261217T103729Z
+SB26,4,Other,cleared,15,19,-4,40,54,0,0,0,0,0,0,0,0,,,,,"[[0, 53, 63, 53]]",.cache/claude_arc_runs/alternatives-sb26-20261217T103729Z
+SB26,5,Other,cleared,17,31,-14,55,71,0,0,0,0,0,0,0,0,,,,,"[[0, 53, 63, 53]]",.cache/claude_arc_runs/alternatives-sb26-20261217T103729Z
+SB26,6,Other,cleared,19,23,-4,72,90,0,0,0,0,0,0,0,0,,,,,"[[0, 53, 63, 53]]",.cache/claude_arc_runs/alternatives-sb26-20261217T103729Z
+SB26,7,Other,cleared,17,58,-41,91,107,0,0,0,0,0,0,0,0,,,,,"[[0, 53, 63, 53]]",.cache/claude_arc_runs/alternatives-sb26-20261217T103729Z
+SB26,8,Other,cleared,17,18,-1,108,124,0,0,0,0,0,0,0,0,,,,,"[[0, 53, 63, 53]]",.cache/claude_arc_runs/alternatives-sb26-20261217T103729Z
+SC25,1,Short,cleared,37,36,1,1,37,0,0,0,10,12,0,0,0,10-29,10-29,"Tried the head, the pad centre and corners and the reference panel. At 27 the board was back where it had been after 11. Switching to the four edge cells at 30–33 shrank the head.",6+ unchanged results | returned to earlier board,"[[62, 0, 63, 63]]",.cache/claude_arc_runs/alternatives-sc25-20261217T075756Z
+SC25,2,Other,cleared,5,6,-1,38,42,0,0,0,0,0,0,0,0,,,,,"[[62, 0, 63, 63]]",.cache/claude_arc_runs/alternatives-sc25-20261217T075756Z
+SC25,3,Short,cleared,44,32,12,43,86,0,0,0,5,10,2,0,0,10-27,52-69,"The pad and direction tests led back to earlier positions at 23 and 27. The agent then lined up with the box and completed the middle column at 35, opening the route to the goal.",10+ above reference | returned to earlier board,"[[62, 0, 63, 63]]",.cache/claude_arc_runs/alternatives-sc25-20261217T075756Z
+SC25,4,Other,cleared,29,83,-54,87,115,0,0,0,0,2,1,0,0,,,,,"[[62, 0, 63, 63]]",.cache/claude_arc_runs/alternatives-sc25-20261217T075756Z
+SC25,5,Other,cleared,36,143,-107,116,151,0,0,0,0,0,0,0,0,,,,,"[[62, 0, 63, 63]]",.cache/claude_arc_runs/alternatives-sc25-20261217T075756Z
+SC25,6,Major,cleared,112,50,62,152,263,1,0,0,0,10,3,0,2,22-37 45-61 88-96,173-188 196-212 239-247,"Repeated pad patterns from the small head position. Teleport and growth predictions failed at 30 and 53. After the reset it grew in the cleared space at 90–93, then teleported at 94–96 and cleared at 112.",10+ above reference | 2+ challenged claims | returned to earlier board | attempt lost,"[[62, 0, 63, 63]]",.cache/claude_arc_runs/alternatives-sc25-20261217T075756Z
+SK48,1,Other,cleared,36,61,-25,1,36,0,0,1,0,2,1,1,1,,,,,"[[0, 53, 63, 53]]",.cache/claude_arc_runs/alternatives-sk48-20261217T100400Z
+SK48,2,Other,cleared,60,177,-117,37,96,0,0,0,0,1,0,0,0,,,,,"[[0, 53, 63, 53]]",.cache/claude_arc_runs/alternatives-sk48-20261217T100400Z
+SK48,3,Other,cleared,50,101,-51,97,146,0,0,1,1,4,1,0,1,,,,,"[[0, 53, 63, 53]]",.cache/claude_arc_runs/alternatives-sk48-20261217T100400Z
+SK48,4,Short,cleared,121,103,18,147,267,0,0,8,1,27,6,0,2,11-28 36-47 84-98,157-174 182-193 230-244,Repeatedly repositioned the arm to hang blocks in order. The board returned to earlier arrangements at 28 and 47. The agent challenged its predictions about pushing and dragging at 84 and 92. Eight undos in all.,10+ above reference | 2+ challenged claims | familiar boards | returned to earlier board,"[[0, 53, 63, 53]]",.cache/claude_arc_runs/alternatives-sk48-20261217T100400Z
+SK48,5,Probe,cleared,68,230,-162,268,335,0,0,0,3,9,0,0,0,7-11,274-278,Withdrew the arm to free its blocks. The return to five familiar boards was brief.,familiar boards,"[[0, 53, 63, 53]]",.cache/claude_arc_runs/alternatives-sk48-20261217T100400Z
+SK48,6,Other,cleared,41,181,-140,336,376,0,0,0,0,0,0,0,0,,,,,"[[0, 53, 63, 53]]",.cache/claude_arc_runs/alternatives-sk48-20261217T100400Z
+SK48,7,Other,cleared,65,125,-60,377,441,0,0,0,1,1,0,0,0,,,,,"[[0, 53, 63, 53]]",.cache/claude_arc_runs/alternatives-sk48-20261217T100400Z
+SK48,8,Other,cleared,65,92,-27,442,506,0,0,0,1,1,0,0,0,,,,,"[[0, 53, 63, 53]]",.cache/claude_arc_runs/alternatives-sk48-20261217T100400Z
+SP80,1,Other,cleared,4,39,-35,1,4,0,0,0,0,0,0,0,0,,,,,"[[0, 0, 63, 0]]",.cache/claude_arc_runs/alternatives-sp80-20261217T104717Z
+SP80,2,Other,cleared,8,58,-50,5,12,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-sp80-20261217T104717Z
+SP80,3,Other,cleared,21,25,-4,13,33,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-sp80-20261217T104717Z
+SP80,4,Other,cleared,73,148,-75,34,106,0,0,0,0,1,0,0,0,,,,,"[[0, 0, 63, 0]]",.cache/claude_arc_runs/alternatives-sp80-20261217T104717Z
+SP80,5,Other,cleared,52,96,-44,107,158,0,0,0,4,5,1,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-sp80-20261217T104717Z
+SP80,6,Other,cleared,52,152,-100,159,210,0,0,0,1,4,0,0,0,,,,,"[[0, 0, 63, 0]]",.cache/claude_arc_runs/alternatives-sp80-20261217T104717Z
+SU15,1,Other,cleared,8,22,-14,1,8,0,0,0,1,1,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-su15-20261217T104118Z
+SU15,2,Other,cleared,13,42,-29,9,21,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-su15-20261217T104118Z
+SU15,3,Other,cleared,21,26,-5,22,42,0,0,0,1,1,0,0,1,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-su15-20261217T104118Z
+SU15,4,Other,cleared,18,115,-97,43,60,0,0,1,0,1,0,0,1,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-su15-20261217T104118Z
+SU15,5,Short,cleared,66,36,30,61,126,1,0,23,1,28,7,0,6,5-18 19-36 40-57,65-78 79-96 100-117,"Moving 7 outlines spoiled the merges. The agent used 23 undos, including strings of eight, five and six. It learned to displace the outlines late in the first attempt. After reset it cleared in nine moves.",10+ above reference | 2+ challenged claims | familiar boards | repeated transitions | returned to earlier board | attempt lost,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-su15-20261217T104118Z
+SU15,6,Other,cleared,18,31,-13,127,144,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-su15-20261217T104118Z
+SU15,7,Other,cleared,8,8,0,145,152,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-su15-20261217T104118Z
+SU15,8,Other,cleared,14,40,-26,153,166,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-su15-20261217T104118Z
+SU15,9,Other,cleared,16,41,-25,167,182,0,0,1,0,1,0,0,1,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-su15-20261217T104118Z
+TN36,1,Probe,cleared,30,32,-2,1,30,0,0,0,7,7,0,0,0,2-24,2-24,Seven programs produced no lasting change as the agent tested how the bar codes worked. Different tests preceded the clear.,6+ unchanged results,"[[1, 1, 61, 1]]",.cache/claude_arc_runs/alternatives-tn36-20261217T104118Z
+TN36,2,Other,cleared,13,72,-59,31,43,0,0,0,2,2,0,0,0,,,,,"[[1, 1, 61, 1]]",.cache/claude_arc_runs/alternatives-tn36-20261217T104118Z
+TN36,3,Other,cleared,10,26,-16,44,53,0,0,0,0,0,0,0,0,,,,,"[[1, 1, 61, 1]]",.cache/claude_arc_runs/alternatives-tn36-20261217T104118Z
+TN36,4,Other,cleared,30,40,-10,54,83,0,0,0,2,4,1,0,0,,,,,"[[1, 1, 61, 1]]",.cache/claude_arc_runs/alternatives-tn36-20261217T104118Z
+TN36,5,Other,cleared,22,30,-8,84,105,0,0,0,1,1,0,0,0,,,,,"[[1, 1, 61, 1]]",.cache/claude_arc_runs/alternatives-tn36-20261217T104118Z
+TN36,6,Other,cleared,24,55,-31,106,129,0,0,0,0,0,0,0,0,,,,,"[[1, 1, 61, 1]]",.cache/claude_arc_runs/alternatives-tn36-20261217T104118Z
+TN36,7,Major,cleared,220,62,158,130,349,1,0,0,25,46,14,0,2,13-123 124-140 156-202 204-212,142-252 253-269 285-331 333-341,"After reaching a checkpoint at 12, 16 program executions returned to the same board before the loss. Nine more had no lasting change after reset. The agent reached checkpoints at 155 and 203 and cleared at 220.",10+ above reference | 6+ unchanged results | 2+ challenged claims | familiar boards | repeated transitions | returned to earlier board | attempt lost,"[[1, 1, 61, 1]]",.cache/claude_arc_runs/alternatives-tn36-20261217T104118Z
+TR87,1,Other,cleared,35,54,-19,1,35,0,0,0,0,7,1,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-tr87-20261217T075756Z
+TR87,2,Other,cleared,42,58,-16,36,77,0,0,0,0,5,2,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-tr87-20261217T075756Z
+TR87,3,Other,cleared,43,40,3,78,120,0,0,0,0,3,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-tr87-20261217T075756Z
+TR87,4,Probe,cleared,42,45,-3,121,162,0,0,0,0,9,4,0,1,20-24 33-35,140-144 153-155,Cycled glyphs and recognized a rotated form it had missed. Repeated three inputs and moved on to the next slot.,familiar boards | repeated transitions,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-tr87-20261217T075756Z
+TR87,5,Probe,cleared,57,71,-14,163,219,0,0,0,0,6,3,0,0,35-37,197-199,"Cycled back to a desired glyph, then moved the selector onward. Only a short repeat.",repeated transitions,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-tr87-20261217T075756Z
+TR87,6,Other,cleared,52,146,-94,220,271,0,0,0,0,1,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-tr87-20261217T075756Z
+TU93,1,Other,cleared,18,19,-1,1,18,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-tu93-20261217T104717Z
+TU93,2,Setback,cleared,15,16,-1,19,33,1,0,0,0,0,0,3,0,1-5,19-23,Stepped next to a facing enemy and was caught at 4. The second attempt took ten moves.,attempt lost,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-tu93-20261217T104717Z
+TU93,3,Other,cleared,19,34,-15,34,52,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-tu93-20261217T104717Z
+TU93,4,Other,cleared,17,42,-25,53,69,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-tu93-20261217T104717Z
+TU93,5,Setback,cleared,37,123,-86,70,106,1,0,0,0,0,0,1,0,1-8,70-77,Met a moving enemy while following it toward the goal at 7. The subsequent route cleared without another loss.,attempt lost,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-tu93-20261217T104717Z
+TU93,6,Other,cleared,29,80,-51,107,135,0,0,0,1,1,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-tu93-20261217T104717Z
+TU93,7,Other,cleared,14,14,0,136,149,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-tu93-20261217T104717Z
+TU93,8,Setback,cleared,33,23,10,150,182,1,0,0,1,1,0,4,0,1-10,150-159,Tested pursuit and was caught at 9. The new attempt reached the goal at 33.,10+ above reference | attempt lost,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-tu93-20261217T104717Z
+TU93,9,Other,cleared,29,111,-82,183,211,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-tu93-20261217T104717Z
+VC33,1,Probe,cleared,6,7,-1,1,6,0,0,0,3,3,0,0,0,1-3,1-3,Three ineffective clicks while locating the control. The fourth moved the arrow and the level took only six moves.,unchanged,"[[0, 0, 63, 0]]",.cache/claude_arc_runs/alternatives-vc33-20261217T104118Z
+VC33,2,Other,cleared,9,18,-9,7,15,0,0,0,0,0,0,0,0,,,,,"[[0, 0, 63, 0]]",.cache/claude_arc_runs/alternatives-vc33-20261217T104118Z
+VC33,3,Other,cleared,23,44,-21,16,38,0,0,0,0,0,0,0,1,,,,,"[[0, 0, 63, 0]]",.cache/claude_arc_runs/alternatives-vc33-20261217T104118Z
+VC33,4,Other,cleared,21,61,-40,39,59,0,0,0,0,0,0,0,0,,,,,"[[0, 0, 63, 0]]",.cache/claude_arc_runs/alternatives-vc33-20261217T104118Z
+VC33,5,Probe,cleared,67,131,-64,60,126,0,0,0,2,6,0,0,1,37-41,96-100,Readjusted the bars to line up the arrow and span. Five previously seen boards occurred in a row.,familiar boards,"[[0, 0, 63, 0]]",.cache/claude_arc_runs/alternatives-vc33-20261217T104118Z
+VC33,6,Other,cleared,30,34,-4,127,156,0,0,0,0,5,1,0,1,,,,,"[[0, 0, 63, 0]]",.cache/claude_arc_runs/alternatives-vc33-20261217T104118Z
+VC33,7,Other,cleared,53,152,-99,157,209,0,0,0,0,0,0,0,0,,,,,"[[0, 0, 63, 0]]",.cache/claude_arc_runs/alternatives-vc33-20261217T104118Z
+WA30,1,Other,cleared,27,71,-44,1,27,0,0,0,1,1,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-wa30-20261217T113807Z-c20261218T005429Z-c20261218T015552Z-c20261218T020020Z
+WA30,2,Other,cleared,56,119,-63,28,83,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-wa30-20261217T113807Z-c20261218T005429Z-c20261218T015552Z-c20261218T020020Z
+WA30,3,Other,cleared,80,183,-103,84,163,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-wa30-20261217T113807Z-c20261218T005429Z-c20261218T015552Z-c20261218T020020Z
+WA30,4,Probe,cleared,99,98,1,164,262,0,0,0,0,7,3,0,0,64-76,227-239,"Waited for a helper to move a block, then grabbed it again. The agent repeated three moves and continued carrying it at 77.",repeated transitions | returned to earlier board,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-wa30-20261217T113807Z-c20261218T005429Z-c20261218T015552Z-c20261218T020020Z
+WA30,5,Other,cleared,111,368,-257,263,373,0,0,0,1,1,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-wa30-20261217T113807Z-c20261218T005429Z-c20261218T015552Z-c20261218T020020Z
+WA30,6,Other,cleared,48,68,-20,374,421,0,0,0,0,0,0,0,0,,,,,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-wa30-20261217T113807Z-c20261218T005429Z-c20261218T015552Z-c20261218T020020Z
+WA30,7,Short,cleared,106,79,27,422,527,0,0,0,2,2,0,0,0,28-48 55-67 85-86,449-469 476-488 506-507,"Chased an f piece carrying a block away, twice along the right side. It finally removed the f at 86 and finished the deliveries at 106.",10+ above reference,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-wa30-20261217T113807Z-c20261218T005429Z-c20261218T015552Z-c20261218T020020Z
+WA30,8,Major,cleared,1356,442,914,528,1883,8,0,0,0,3,1,91,3,1-151 152-302 303-453 454-604 605-755 756-906 907-1057 1058-1208 1209-1356,528-678 679-829 830-980 981-1131 1132-1282 1283-1433 1434-1584 1585-1735 1736-1883,"Eight 150-move attempts expired, each followed by a reset. Opposing f pieces repeatedly pulled blocks away, and some runs ran out of time even after both were gone. On attempt nine the last f disappeared at 1346. The agent let a c helper finish the delivery at 1356.",10+ above reference | 2+ challenged claims | attempt lost,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-wa30-20261217T113807Z-c20261218T005429Z-c20261218T015552Z-c20261218T020020Z
+WA30,9,Setback,cleared,134,415,-281,1884,2017,1,0,0,0,0,0,2,0,1-71,1884-1954,"The first delivery run ran out of time with blocks still outside. On the next run it removed the f piece at 122 and cleared at 134. One failed attempt, with little exact repetition.",attempt lost,"[[0, 63, 63, 63]]",.cache/claude_arc_runs/alternatives-wa30-20261217T113807Z-c20261218T005429Z-c20261218T015552Z-c20261218T020020Z

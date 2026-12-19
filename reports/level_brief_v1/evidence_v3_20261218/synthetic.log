@@ -1,0 +1,22 @@
+Testing .cache/alternatives/evidence-v3-cjqq9pgn
+test_contradiction_has_specific_rule_and_verified_input (__main__.Experiments.test_contradiction_has_specific_rule_and_verified_input) ... ok
+test_failed_execution_never_counts_as_disproof (__main__.Experiments.test_failed_execution_never_counts_as_disproof) ... ok
+test_loss_stays_citable_once (__main__.Experiments.test_loss_stays_citable_once) ... ok
+test_mismatched_trial_cannot_return_as_a_rule_challenge (__main__.Experiments.test_mismatched_trial_cannot_return_as_a_rule_challenge) ... ok
+test_pending_unplanned_or_inconclusive_result_cannot_refute (__main__.Experiments.test_pending_unplanned_or_inconclusive_result_cannot_refute) ... ok
+test_version_changes_and_failed_parses (__main__.Experiments.test_version_changes_and_failed_parses) ... ok
+test_long_sequence_and_equal_counts (__main__.Frames.test_long_sequence_and_equal_counts) ... ok
+test_random_rotations_reflections_and_palette_permutations (__main__.Frames.test_random_rotations_reflections_and_palette_permutations) ... ok
+test_reversion_identity_and_retry (__main__.Frames.test_reversion_identity_and_retry) ... ok
+test_comparison_reads_both_frames_and_no_future (__main__.Rules.test_comparison_reads_both_frames_and_no_future) ... ok
+test_different_claim_using_same_slot_is_clean (__main__.Rules.test_different_claim_using_same_slot_is_clean) ... ok
+test_exception_survives_reset_and_queue_eviction (__main__.Rules.test_exception_survives_reset_and_queue_eviction) ... ok
+test_full_store_keeps_metadata_on_the_right_item (__main__.Rules.test_full_store_keeps_metadata_on_the_right_item) ... ok
+test_legacy_errors_and_irrelevant_comparisons_stay_deferred (__main__.Rules.test_legacy_errors_and_irrelevant_comparisons_stay_deferred) ... ok
+test_newest_reports_bounded_without_losing_references (__main__.Rules.test_newest_reports_bounded_without_losing_references) ... ok
+test_shape_and_limits (__main__.Rules.test_shape_and_limits) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.186s
+
+OK

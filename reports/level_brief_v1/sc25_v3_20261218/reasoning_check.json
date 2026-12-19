@@ -1,0 +1,73 @@
+{
+  "through": 269,
+  "same_visible_center_click_different_outcome": [
+    2,
+    59
+  ],
+  "position_unchanged_at_114": true,
+  "first_full_prompt": 104,
+  "rejected_for_capacity": [
+    104,
+    106,
+    115,
+    132,
+    148,
+    197,
+    210,
+    220,
+    231,
+    237,
+    258
+  ],
+  "unsaved_by_reason": {
+    "All rule slots are in use.": 11,
+    "The cited cell behaved identically in both observations. Compare a distinguishing cell.": 1,
+    "Compare an original citation with a later observation before revising.": 1
+  },
+  "level1_rules_created_before_or_at_101_still_present": 8,
+  "repeated_inputs": [
+    151,
+    186
+  ],
+  "identical_frames_excluding_timer": 25,
+  "cell_at_215": [
+    48,
+    36
+  ],
+  "observed_pairs": {
+    "144": [
+      13,
+      2
+    ],
+    "214": [
+      13,
+      2
+    ]
+  },
+  "piece_bounds_after_offline_controls": {
+    "jump_from_264": [
+      29,
+      39,
+      30,
+      40
+    ],
+    "resize_then_jump_from_264": [
+      51,
+      35,
+      54,
+      38
+    ],
+    "move_onto_small_pad_then_jump_from_269": [
+      29,
+      39,
+      30,
+      40
+    ],
+    "resize_then_jump_from_269": [
+      29,
+      39,
+      30,
+      40
+    ]
+  }
+}

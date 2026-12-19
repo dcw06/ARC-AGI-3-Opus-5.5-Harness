@@ -1,0 +1,438 @@
+[
+  {
+    "game": "SK48",
+    "action": 315,
+    "prior_result": "mismatch",
+    "cell": {
+      "earlier": "t75",
+      "later": "t314",
+      "at": [
+        11,
+        32
+      ],
+      "prior": [
+        4,
+        4
+      ],
+      "current": [
+        2,
+        4
+      ]
+    },
+    "blocked_by": null
+  },
+  {
+    "game": "SK48",
+    "action": 479,
+    "prior_result": "mismatch",
+    "cell": {
+      "earlier": "t19",
+      "later": "t477",
+      "at": [
+        22,
+        28
+      ],
+      "prior": [
+        4,
+        4
+      ],
+      "current": [
+        1,
+        1
+      ]
+    },
+    "blocked_by": null
+  },
+  {
+    "game": "SK48",
+    "action": 480,
+    "prior_result": "mismatch",
+    "cell": {
+      "earlier": "t19",
+      "later": "t477",
+      "at": [
+        23,
+        28
+      ],
+      "prior": [
+        4,
+        4
+      ],
+      "current": [
+        2,
+        4
+      ]
+    },
+    "blocked_by": null
+  },
+  {
+    "game": "SU15",
+    "action": 30,
+    "prior_result": "visible",
+    "cell": {
+      "earlier": "t27",
+      "later": "t29",
+      "at": [
+        18,
+        25
+      ],
+      "prior": [
+        5,
+        5
+      ],
+      "current": [
+        5,
+        11
+      ]
+    },
+    "blocked_by": null
+  },
+  {
+    "game": "G50T",
+    "action": 74,
+    "prior_result": "visible",
+    "cell": {
+      "earlier": "t71",
+      "later": "t73",
+      "at": [
+        50,
+        20
+      ],
+      "prior": [
+        11,
+        5
+      ],
+      "current": [
+        5,
+        11
+      ]
+    },
+    "blocked_by": null
+  },
+  {
+    "game": "RE86",
+    "action": 18,
+    "prior_result": "citation_or_comparison",
+    "cell": {
+      "earlier": "t15",
+      "later": "t17",
+      "at": [
+        21,
+        12
+      ]
+    },
+    "blocked_by": "Cite both the original observation and a distinct later observation in basis."
+  },
+  {
+    "game": "CN04",
+    "action": 133,
+    "prior_result": "citation_or_comparison",
+    "cell": {
+      "earlier": "t12",
+      "later": "t132",
+      "at": [
+        16,
+        0
+      ]
+    },
+    "blocked_by": "Cite both the original observation and a distinct later observation in basis."
+  },
+  {
+    "game": "LF52",
+    "action": 15,
+    "prior_result": "visible",
+    "cell": {
+      "earlier": "t11",
+      "later": "t13",
+      "at": [
+        2,
+        0
+      ],
+      "prior": [
+        0,
+        1
+      ],
+      "current": [
+        1,
+        1
+      ]
+    },
+    "blocked_by": null
+  },
+  {
+    "game": "LF52",
+    "action": 211,
+    "prior_result": "citation_or_comparison",
+    "cell": {
+      "earlier": "t45",
+      "later": "t210",
+      "at": [
+        0,
+        0
+      ]
+    },
+    "blocked_by": "Cite both the original observation and a distinct later observation in basis."
+  },
+  {
+    "game": "S5I5",
+    "action": 4,
+    "prior_result": "visible",
+    "cell": {
+      "earlier": "t2",
+      "later": "t3",
+      "at": [
+        60,
+        63
+      ],
+      "prior": [
+        3,
+        3
+      ],
+      "current": [
+        3,
+        4
+      ]
+    },
+    "blocked_by": null
+  },
+  {
+    "game": "S5I5",
+    "action": 5,
+    "prior_result": "visible",
+    "cell": {
+      "earlier": "t3",
+      "later": "t4",
+      "at": [
+        59,
+        63
+      ],
+      "prior": [
+        3,
+        3
+      ],
+      "current": [
+        3,
+        4
+      ]
+    },
+    "blocked_by": null
+  },
+  {
+    "game": "S5I5",
+    "action": 6,
+    "prior_result": "citation_or_comparison",
+    "cell": {
+      "earlier": "t4",
+      "later": "t5",
+      "at": [
+        58,
+        63
+      ]
+    },
+    "blocked_by": "Cite both the original observation and a distinct later observation in basis."
+  },
+  {
+    "game": "LS20",
+    "action": 259,
+    "prior_result": "visible",
+    "cell": {
+      "earlier": "t254",
+      "later": "t256",
+      "at": [
+        7,
+        55
+      ],
+      "prior": [
+        5,
+        12
+      ],
+      "current": [
+        12,
+        5
+      ]
+    },
+    "blocked_by": null
+  },
+  {
+    "game": "LP85",
+    "action": 32,
+    "prior_result": "mismatch",
+    "cell": {
+      "earlier": "t15",
+      "later": "t31",
+      "at": [
+        15,
+        28
+      ],
+      "prior": [
+        8,
+        9
+      ],
+      "current": [
+        2,
+        4
+      ]
+    },
+    "blocked_by": null
+  },
+  {
+    "game": "LP85",
+    "action": 63,
+    "prior_result": "mismatch",
+    "cell": {
+      "earlier": "t15",
+      "later": "t62",
+      "at": [
+        17,
+        6
+      ],
+      "prior": [
+        3,
+        3
+      ],
+      "current": [
+        9,
+        4
+      ]
+    },
+    "blocked_by": null
+  },
+  {
+    "game": "BP35",
+    "action": 394,
+    "prior_result": "mismatch",
+    "cell": {
+      "earlier": "t101",
+      "later": "t393",
+      "at": [
+        15,
+        37
+      ],
+      "prior": [
+        10,
+        5
+      ],
+      "current": [
+        10,
+        9
+      ]
+    },
+    "blocked_by": null
+  },
+  {
+    "game": "BP35",
+    "action": 590,
+    "prior_result": "mismatch",
+    "cell": {
+      "earlier": "t497",
+      "later": "t589",
+      "at": [
+        44,
+        44
+      ],
+      "prior": [
+        10,
+        10
+      ],
+      "current": [
+        15,
+        15
+      ]
+    },
+    "blocked_by": null
+  },
+  {
+    "game": "KA59",
+    "action": 174,
+    "prior_result": "visible",
+    "cell": {
+      "earlier": "t165",
+      "later": "t173",
+      "at": [
+        38,
+        29
+      ],
+      "prior": [
+        1,
+        1
+      ],
+      "current": [
+        1,
+        11
+      ]
+    },
+    "blocked_by": null
+  },
+  {
+    "game": "KA59",
+    "action": 180,
+    "prior_result": "visible",
+    "cell": {
+      "earlier": "t173",
+      "later": "t179",
+      "at": [
+        38,
+        29
+      ],
+      "prior": [
+        1,
+        11
+      ],
+      "current": [
+        11,
+        1
+      ]
+    },
+    "blocked_by": null
+  },
+  {
+    "game": "SC25",
+    "action": 180,
+    "prior_result": "mismatch",
+    "cell": {
+      "earlier": "t134",
+      "later": "t178",
+      "at": [
+        37,
+        37
+      ],
+      "prior": [
+        5,
+        5
+      ],
+      "current": [
+        6,
+        6
+      ]
+    },
+    "blocked_by": null
+  },
+  {
+    "game": "TR87",
+    "action": 45,
+    "prior_result": "citation_or_comparison",
+    "cell": {
+      "earlier": "t39",
+      "later": "t43",
+      "at": [
+        12,
+        52
+      ]
+    },
+    "blocked_by": "Cite both the original observation and a distinct later observation in basis."
+  },
+  {
+    "game": "TU93",
+    "action": 172,
+    "prior_result": "citation_or_comparison",
+    "cell": {
+      "earlier": "t149",
+      "later": "t168",
+      "at": [
+        39,
+        27
+      ]
+    },
+    "blocked_by": "Cite both the original observation and a distinct later observation in basis."
+  }
+]
