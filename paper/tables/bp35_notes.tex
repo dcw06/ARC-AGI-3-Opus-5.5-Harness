@@ -1,0 +1,14 @@
+\begin{table}[H]
+\centering
+
+{\small
+\begin{tabularx}{\linewidth}{@{}rlY@{}}\toprule
+\textbf{Move} & \textbf{Status} & \textbf{What the model wrote about the purple tiles}\\\midrule
+25 & Supported & ``The f objects with b0b at the bottom are hazards: rising into them causes GAME\_OVER. [\ldots]''\\
+33 & Tentative & ``The f/b0b objects are hazards, and they sit above every column from x37 to x53. [\ldots]''\\
+36 & & No note about the tiles, in this reply or the next five\\
+42 & Tentative & ``The f tiles with b0b bottoms are hazards or goals. Their role is unknown, so avoid them for now.''\\
+48 & Tentative & ``The f tiles with b0b bottoms are hazards or goals; their role is unknown.''\\
+50 & Supported & ``The f tiles with b0b bottoms are downward spikes. If the piece rises to directly beneath one, it dies and the game ends. [\ldots]''\\\bottomrule
+\end{tabularx}}\caption{\textbf{How the model described the same hazard over time.} The first loss occurred on move 23 and the second on move 48. Each entry shows the model's note and assessment before the indicated move. The model used \texttt{f} for purple and \texttt{b0b} for the yellow--white--yellow pattern beneath the tile. Ellipses mark omissions \citep{dai2026memoryfix}.}\label{tab:bp35-notes}
+\end{table}

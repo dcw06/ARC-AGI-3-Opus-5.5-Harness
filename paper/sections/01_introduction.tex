@@ -1,16 +1,28 @@
+% Keep each explanation and its visual on one page, even if the abstract grows.
+\par\medskip\noindent\begin{minipage}{\linewidth}
+\setlength{\parskip}{3pt}
 \section{Introduction}\label{sec:introduction}
 On move 23 of a game called \texttt{bp35}, an agent controlled by Claude Opus 5.5 removed a green tile above its piece. The piece rose into a purple tile, ending the attempt. The model recorded that rising into this kind of tile was fatal. On move 48, it steered the piece beneath another purple tile and lost the same way (Figure~\ref{fig:bp35-example}) \citep{dai2026memoryfix}.
 
 Why did the agent repeat a mistake it could already explain? In ARC-AGI-3, an agent discovers each game's rules and goal by trying moves and observing how a grid of colored squares changes. Its score depends partly on how many moves it uses compared with human players. An agent that repeatedly rediscovers the same rule can solve a level and still earn a low score \citep{arc2026technical,arc2026scoring}.
 
-I examined what the model could see before each move on level 2 of \texttt{bp35}. I call the software that prepares the model's input the \emph{harness}. The original harness showed the model its last eight actions and up to eight hypotheses it had written. By action 32, the first loss had disappeared from that history. At action 33, the model marked the rule as tentative. By action 36, it had dropped the rule. Before the second loss, it described the tiles as possible hazards or goals \citep{dai2026memoryfix}.
-
 \input{figures/bp35_example}
 
+\end{minipage}\par
+\noindent\begin{minipage}{\linewidth}
+\setlength{\parskip}{3pt}
+\noindent\textbf{What the model remembered.}
+I examined what the model could see before each move on level 2 of \texttt{bp35}. The original \emph{harness}, the software that prepared each request, showed the model its last eight actions and up to eight hypotheses it had written. By action 32, the first loss had disappeared from that history. At action 33, the model marked the rule as tentative. By action 36, it had dropped the rule. Before the second loss, it described the tiles as possible hazards or goals (Table~\ref{tab:bp35-notes}) \citep{dai2026memoryfix}.
+
+\input{tables/bp35_notes}
+\end{minipage}\par\smallskip
+\textbf{What changed when I restored the evidence.}
 I returned to the position just before the second loss and asked the model to choose again. With the original information, it chose the fatal move in all eight trials. When I showed it the boards immediately before and after the first loss, it chose that move in four of eight trials. When I gave it a written lesson and asked it to check its move against the lesson, it chose the fatal move in five of eight trials \citep{dai2026positiontest,dai2026memoryfix}.
 
+\textbf{From one move to whole games.}
 The trials tested one decision. I wanted to know whether the agent could solve more levels if it kept evidence from earlier moves throughout a game. I added four kinds of memory. The harness kept lessons from mistakes, tracked how objects responded, saved rules across levels and summarized what to try next. A later version kept up to 16 rules, linked them to observations and tracked unfinished tests.
 
 I tested three configurations once per game across 25 public games. Under the same move limits, the baseline solved 125 of 183 levels and scored 46.20\%. The first layered harness solved 166 and scored 85.37\%. The 16-rule harness solved 181 and scored 94.01\% after I extended the limit in one game. Applying the earlier limit to the recorded moves gives 93.01\% (Section~\ref{sec:result-dec}).
 
-Even when the model remembered a rule, it could miss a condition that mattered. In one game, the same clicks sent pieces of different sizes to different destinations (Figure~\ref{fig:sc25-jumps}). I later built V5 to help the model compare such outcomes before acting. I checked which examples V5 would have shown during the 25 recorded games. I then used V5 to play selected games from the beginning (Section~\ref{sec:fresh}). All 25 games informed development, so performance on unseen games remains unknown.
+\textbf{When an earlier rule applies.}
+Even when the model remembered a rule, it could miss a condition that mattered. For example, a sequence of clicks that moved a small piece to the left sent a larger piece to the right. I later built V5 to help the model compare such outcomes before acting. I checked which examples V5 would have shown during the 25 recorded games. I then used V5 to play selected games from the beginning (Section~\ref{sec:fresh}). All 25 games informed development, so performance on unseen games remains unknown.
