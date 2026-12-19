@@ -1,4 +1,4 @@
-\section{Layered Per-Game Results and Evidence Status}\label{app:layered}
+\section{November per-game results and evidence status}\label{app:layered}
 Table~\ref{tab:layered-games} compares the final baseline and layered runs, using results from their closing scorecards. All 25 layered runs had ended or halted. The End column describes the layered run. W denotes a win, C an action-cap ending, and H a timeout halt. These were local stopping reasons. A replay state of \texttt{NOT\_FINISHED} could still describe a run that reached its action cap.
 
 A dagger marks a game used to design or tune a layer, or studied during development. This includes \texttt{g50t}, which I used for ledger tests and replay study, although I designed no layer on it. The games without a dagger were not a held-out test set.
@@ -48,7 +48,7 @@ In the layered \texttt{wa30} run, the agent completed level 7 at action 1,560 an
 \textbf{Layered configuration record.} The evaluated layered runs disabled the optional \texttt{pattern\_relations} setting.
 
 \section{Historical Baseline Prompts, Inputs, and Configuration}\label{app:prompts}
-This appendix documents the original November 6 baseline, which used a 100-action cap per game. Its prompts, configuration, and exposure ledger were historical records. They did not describe the layered prompts or the eight-game development-exposure grouping used in the main study.
+This appendix documents the original November 6 baseline, which used a 100-action cap per game. Its prompts, configuration, and exposure ledger were historical records. They did not describe the layered prompts or the eight-game development-exposure grouping used in the November comparison.
 
 \subsection{Exact system prompt}
 The original baseline system prompt concatenated \texttt{SYSTEM}, \texttt{HEX\_NOTE}, and \texttt{RESET\_NOTE} from the archived policy. The text below is exact apart from display wrapping. The machine-readable file preserved it as a single string.

@@ -1,5 +1,5 @@
 \section{Historical Baseline and Tycho Analyses}\label{app:analysis}
-Sections D.1--D.3 describe the original November 6 baseline with a 100-action cap per game. Section~\ref{app:followup} records selected November 9 Tycho follow-up cases. Section~\ref{app:continued-audit} reports the baseline after continuation used in the main comparison. Keeping these records separate distinguishes the original 23.16\% result from the final 46.20\% baseline score. Neither the original score decomposition nor the Tycho cases isolates a layer's effect in a whole-game experiment. The original D/R exposure labels below also differ from the layer-design categories used in the main study.
+The first three subsections describe the original November 6 baseline with a 100-action cap per game. Section~\ref{app:followup} records selected November 9 Tycho follow-up cases. Section~\ref{app:continued-audit} reports the baseline after continuation used in the November comparison. Keeping these records separate distinguishes the original 23.16\% result from the final 46.20\% baseline score. Neither the original score decomposition nor the Tycho cases isolates a layer's effect in a whole-game experiment. The original D/R exposure labels below also differ from the layer-design categories used in the November comparison.
 
 \subsection{Score reconstruction and cap analysis}
 The scoring script reconstructed the original 100-action baseline score from the 183 pairs of integer action counts and official human baselines in \code{data/level_results.csv}. It assigned zero to uncompleted levels, calculated completed-level efficiencies using Equation~\eqref{eq:level}, applied the level weights and completion cap, and averaged over 25 games. The reconstructed overall score was 23.16434010\%. Every displayed level and game score matched at its printed precision, and 60 completed levels reached the maximum efficiency of 1.15.
@@ -14,7 +14,7 @@ Table~\ref{tab:decomposition} separates the effects of aggregation, level weight
 \input{tables/ablations}
 
 \subsection{Original 100-action game list}
-Table~\ref{tab:games} lists all 25 games in the original 100-action evaluation, including the game with zero score. D denotes the original development partition, which included every game with recorded prior exposure. The remaining games were assigned to partitions using a fixed seed and hashes of their full game IDs. R combined the reduced-exposure \texttt{h1} and \texttt{h2} groups from that partition. These labels recorded the original exposure classification; they did not guarantee that R games were unseen, and they differed from the main study's eight-game development group.
+Table~\ref{tab:games} lists all 25 games in the original 100-action evaluation, including the game with zero score. D denotes the original development partition, which included every game with recorded prior exposure. The remaining games were assigned to partitions using a fixed seed and hashes of their full game IDs. R combined the reduced-exposure \texttt{h1} and \texttt{h2} groups from that partition. These labels recorded the original exposure classification; they did not guarantee that R games were unseen, and they differed from the November comparison's eight-game development group.
 
 In this run, each successful action-selection call produced one model-chosen action, while the controller issued resets. The number of action-selection calls was therefore actions minus resets. The saved scorecard file retains the public replay URLs.
 \input{tables/per_game_results}
@@ -67,7 +67,7 @@ Running \texttt{python3 verify\_followup.py} reconstructed the follow-up scores 
 
 
 \subsection{Baseline after continuation and final replay}\label{app:continued-audit}
-The baseline used in the main comparison extended the original runs under the archived per-game caps. It completed 125 of 183 levels, won seven games, and used 16,560 actions, including 127 resets. Its third competition-mode replay, card \code{0f882c2e-0451-41bd-86c5-211a54785c56}, confirmed 46.19821647\% RHAE and matched all 16,560 recorded observations \citep{dai2026baselinefinalcard}. Earlier cards recorded intermediate checkpoints. Table~\ref{tab:continued-games} gives the final per-game results.
+The baseline used in the November comparison extended the original runs under the archived per-game caps. It completed 125 of 183 levels, won seven games, and used 16,560 actions, including 127 resets. Its third competition-mode replay, card \code{0f882c2e-0451-41bd-86c5-211a54785c56}, confirmed 46.19821647\% RHAE and matched all 16,560 recorded observations \citep{dai2026baselinefinalcard}. Earlier cards recorded intermediate checkpoints. Table~\ref{tab:continued-games} gives the final per-game results.
 
 \begin{table}[H]
 \centering\small
@@ -109,7 +109,7 @@ For the final baseline \texttt{wa30} run, per-level action counts were $(36,59,1
 
 Across all games, the baseline after continuation had a mean weighted completion cap of 54.28600289\%. This was the mean of the highest scores permitted by the levels completed in each game, before losses from action inefficiency. Later levels received greater weight, and each game contributed equally to this mean, so it differed from the unweighted completion fraction of 125/183. Its RHAE was 8.08778642 percentage points below that cap after accounting for action efficiency. These calculations described the extended baseline. They did not isolate a policy change.
 
-The original \code{verify_continuation.py} retained its historical checkpoint transcription and offline extension arithmetic. For the final comparison, \code{verify_layered.py} read the final baseline and layered replay records and checked the full 25-game results and reported usage. These arithmetic checks did not launch model runs or independently verify the private restoration logs.
+The original \code{verify_continuation.py} retained its historical checkpoint transcription and offline extension arithmetic. For the November comparison, \code{verify_layered.py} read the final baseline and layered replay records and checked the full 25-game results and reported usage. These arithmetic checks did not launch model runs or independently verify the private restoration logs.
 
 
 \section{Step Counters and the No-Effect Examples}\label{app:no-effect-traces}
@@ -128,7 +128,7 @@ The click at action 343 returned 15 animation frames. Relative to the board befo
 The model received the final board and a summary of the intermediate frame with the most changed cells. From this evidence, it wrote, ``A control that toggles same-colour bridges between solid and checkered will not run while the e marker stands on a bridge that would become checkered. The toggle plays out in the intermediate frames and then reverts, so the final board is unchanged.'' This was the model's interpretation, not a verified game rule. The letter e is a color code \citep{dai2026runfigures}.
 
 \FloatBarrier
-\section{Continuation Checks and Call Accounting}\label{app:continuation}
+\section{November continuation checks and call accounting}\label{app:continuation}
 If an interruption stopped a run, the runner used its saved model replies and game observations to restore its progress. Before requesting a new decision, it reconstructed the input shown to the model at each earlier decision and checked that it matched the saved input exactly. It also checked the recorded actions, observations, model name, settings, and action caps. The public experiment plans included a unique identifier, or hash, for each code file to record the exact version used. The resumed run continued from its earlier progress, and its previous actions still counted toward the same cap. It was therefore part of the original trial. I stored the complete logs of model inputs and replies locally and did not include them in the public archive.
 
 Across the 25 layered runs, the harness rejected 461 of 11,111 replies (4.1\%). Each rejected reply tried to add a rule to the full 12-rule list without identifying an existing rule to replace. Five additional replies had the same error, but the model returned them during decisions that an interruption prevented from finishing. When the run continued, the runner started the interrupted decision again. The reported reply and token totals excluded those five replies.

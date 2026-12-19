@@ -46,7 +46,7 @@
 \fancyfoot[C]{\small\thepage}
 \setlength{\headheight}{14pt}
 \renewcommand{\headrulewidth}{0.3pt}
-\hypersetup{pdftitle={\PaperTitle},pdfsubject={Layered evidence and memory on 25 public ARC-AGI-3 games, with confirmed final replay and full 25-game resource accounting},pdfauthor={\AuthorName}}
+\hypersetup{pdftitle={\PaperTitle},pdfsubject={Layered memory for ARC-AGI-3. December 16-rule evaluation on 25 public games and selected V5 trials},pdfauthor={\AuthorName}}
 \lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,breakatwhitespace=false,columns=fullflexible,keepspaces=true,showstringspaces=false,frame=single,rulecolor=\color{accent!30},backgroundcolor=\color{wash},aboveskip=6pt,belowskip=7pt,xleftmargin=3pt,xrightmargin=3pt}
 \title{\PaperTitleBlock}
 \makeatletter
@@ -79,12 +79,14 @@
 \maketitle
 \vspace{-1.2em}
 \begin{abstract}
-\noindent ARC-AGI-3 asks an agent to discover the rules of 64$\times$64 grid games and scores the agent by the number of actions it takes to solve each game level. A language model can infer a useful game rule, remove it from its notes once the supporting observations leave its context, and then repeat an earlier mistake. I tested whether a harness that kept the model's lessons, rules, and notes about the board completed more levels and scored higher than a Claude Opus 5.5 baseline under the same action caps. The baseline already showed the model the current board, up to two earlier boards, its eight most recent actions, and up to eight hypotheses it had written. The layered harness added four memory layers: lessons after game overs and after actions that changed nothing, an object ledger, a separate rule list, and a brief at each new level. Across 25 public games, the layered harness scored 85.37\% Relative Human Action Efficiency (RHAE), compared with 46.20\% for the baseline. It completed 166 of 183 levels and won 17 games, compared with 125 levels and 7 games, and it used 35.5\% fewer environment actions and 11.0\% fewer reported tokens. I evaluated the baseline and the harness with all four layers once on each game, running the two conditions on different days. Three layered runs stopped because of timeouts, and I had already used or studied eight of the games during development. These results support using the four layers together on the public games tested, but do not establish each layer’s contribution or performance on unseen games.
+\noindent An agent can remember a successful action and still misunderstand when it works. I studied this problem with Claude Opus 5.5 on 25 public ARC-AGI-3 games. The December harness stored up to 16 rules, linked claims to observations, tracked experiments across actions and checked proposed revisions against the recorded boards. With one whole-game run per condition per game, the December harness completed 181 of 183 levels and won 23 games in 10,951 actions. Replaying those actions through the ARC service confirmed \textbf{94.01\%} Relative Human Action Efficiency. The November baseline and original layered harness scored 46.20\% and 85.37\% under the same caps as each other. I extended one December cap during play. Truncating that recording at the earlier limit gives 93.01\% overall. A subsequent version, V5, retrieves counterexamples and compares earlier outcomes before the model acts. In an offline audit it supplied reminders in 60 of 62 selected intervals where the earlier agent struggled. In fresh local trials V5 scored 100\% on \texttt{sc25} and \texttt{cd82}. A full V5 evaluation remains open. The games informed development, and the comparisons cannot establish the effect of a particular change or performance on unseen games.
 \end{abstract}
 \begin{center}\footnotesize
-Artifacts: \href{https://arcprize.org/scorecards/0f882c2e-0451-41bd-86c5-211a54785c56}{Baseline replay card} \quad
-\href{https://arcprize.org/scorecards/96932ddf-ab6a-4354-94b2-9644447dae14}{Layered replay card} \quad
-\href{https://github.com/dcw06/ARC-AGI-3-Opus-5.5-Harness/tree/17d00cfdef7944dda9fd9388efa49fccce4877aa}{Code and evidence at commit 17d00cf}
+\href{https://arcprize.org/scorecards/31de0c83-5db9-4ab9-8b3c-f098aaab1d69}{\textbf{December replay (94.01\%)}} \quad
+\href{https://github.com/dcw06/ARC-AGI-3-Opus-5.5-Harness/tree/98a08f59b37060608dad4ac5ec3c99a81680446c}{December code and evidence} \quad
+\href{https://arcprize.org/scorecards/0f882c2e-0451-41bd-86c5-211a54785c56}{November baseline} \quad
+\href{https://arcprize.org/scorecards/96932ddf-ab6a-4354-94b2-9644447dae14}{November layers} \quad
+\href{https://github.com/dcw06/ARC-AGI-3-Opus-5.5-Harness/tree/17d00cfdef7944dda9fd9388efa49fccce4877aa}{November archive}
 \end{center}
 \input{sections/01_introduction}
 \input{sections/02_background}
@@ -105,6 +107,10 @@ Artifacts: \href{https://arcprize.org/scorecards/0f882c2e-0451-41bd-86c5-211a547
 \FloatBarrier
 \clearpage
 \appendix
+\input{sections/december_tables}
+\clearpage
+\input{sections/november}
+\FloatBarrier
 \input{sections/appendix}
 \FloatBarrier
 \input{sections/appendix_analysis}

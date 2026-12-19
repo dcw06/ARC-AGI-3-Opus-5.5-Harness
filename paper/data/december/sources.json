@@ -1,0 +1,72 @@
+{
+  "repository": "https://github.com/dcw06/ARC-AGI-3-Opus-5.5-Harness",
+  "commit": "98a08f59b37060608dad4ac5ec3c99a81680446c",
+  "files": {
+    "suite.json": {
+      "file_sha256": "2592ed782b7030070d18c3602338666516ad14e5ee0cc2b9af91c3143143e214",
+      "source": "reports/level_brief_v1/local_16rules_20261217/results.json",
+      "source_sha256": "2592ed782b7030070d18c3602338666516ad14e5ee0cc2b9af91c3143143e214",
+      "omitted_columns": []
+    },
+    "replay.json": {
+      "file_sha256": "1e96fc80b7d053c22385711af8b04be7c535bb69c311dddaa39fdb1f8f1f68a3",
+      "source": "reports/level_brief_v1/data/scorecard_replay_manifest_16rules_wa30_win_20261218.json",
+      "source_sha256": "1e96fc80b7d053c22385711af8b04be7c535bb69c311dddaa39fdb1f8f1f68a3",
+      "omitted_columns": []
+    },
+    "levels.csv": {
+      "file_sha256": "0a8f12d84a4365dd44920da7e0ba591b8cb192a5caa46e83c80293b9a04ac515",
+      "source": "reports/level_brief_v1/evidence_v5_20261218/levels.csv",
+      "source_sha256": "4e9151f9eaa2ecdde7368b9d64131d7fde17546c5eb338b066a7076f33822a71",
+      "omitted_columns": [
+        "board"
+      ]
+    },
+    "windows.csv": {
+      "file_sha256": "e477c592912a3de4e39a121e6437666b8056d3e6d4eb306fb0ba385952d9e9ea",
+      "source": "reports/level_brief_v1/evidence_v5_20261218/windows.csv",
+      "source_sha256": "e190d448314b8d75e3b873ef668175e1227f78d8cf348aa814729a3825f875da",
+      "omitted_columns": [
+        "board"
+      ]
+    },
+    "divergences.csv": {
+      "file_sha256": "0066c949a304f0f0562a89e998c63a319153f23e4ec94b316224d37848fb3297",
+      "source": "reports/level_brief_v1/evidence_v5_20261218/divergences.csv",
+      "source_sha256": "de32a5f9d30030840195aadaa58ba82a47874bc401d930909fb78b9096dd2758",
+      "omitted_columns": [
+        "first_board",
+        "second_board"
+      ]
+    },
+    "rules.csv": {
+      "file_sha256": "d764573d455c5dcc65ad06b7bbcfedc124ec97c233dab9dba2af57a586888245",
+      "source": "reports/level_brief_v1/rule_gaps_20261218/levels.csv",
+      "source_sha256": "d764573d455c5dcc65ad06b7bbcfedc124ec97c233dab9dba2af57a586888245",
+      "omitted_columns": []
+    },
+    "sc25.json": {
+      "file_sha256": "0b37a20e8e8ed048cecba1a316fa9c26f4512fb0df58ea96427ac4051ea5650c",
+      "source": "reports/level_brief_v1/sc25_v5_20261218/results.json",
+      "source_sha256": "0b37a20e8e8ed048cecba1a316fa9c26f4512fb0df58ea96427ac4051ea5650c",
+      "omitted_columns": []
+    },
+    "cd82.json": {
+      "file_sha256": "70c1f64b1d0937e0bff63f0ba61e69bb24f9ceebcc4a8a4e5b36eb6d49d4875e",
+      "source": "reports/level_brief_v1/cd82_v5_20261219/results.json",
+      "source_sha256": "70c1f64b1d0937e0bff63f0ba61e69bb24f9ceebcc4a8a4e5b36eb6d49d4875e",
+      "omitted_columns": []
+    }
+  },
+  "links_checked": "2026-12-19",
+  "links": [
+    {
+      "url": "https://arcprize.org/scorecards/31de0c83-5db9-4ab9-8b3c-f098aaab1d69",
+      "http_status": 200
+    },
+    {
+      "url": "https://github.com/dcw06/ARC-AGI-3-Opus-5.5-Harness/tree/98a08f59b37060608dad4ac5ec3c99a81680446c",
+      "http_status": 200
+    }
+  ]
+}

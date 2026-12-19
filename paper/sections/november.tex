@@ -1,0 +1,249 @@
+\section{November methods and matched-cap comparison}\label{app:november}
+This appendix gives the design, resource accounting and component tests for the November baseline and original 12-rule layered harness. All references here to the layered runs, final caps and development groups concern that comparison. The December trials use the method in Section~\ref{sec:methods}.
+
+\subsection{Shared baseline and execution process}\label{sec:harness}
+Both the baseline and layered harnesses used Claude Opus 5.5 with high effort through the Claude Code command-line interface (CLI), version 2.1.318. They shared the \texttt{hypotheses} stage of \code{research/claude_arc_v1} as their baseline implementation \citep{dai2026code,dai2026layered}. For each decision, the harness started a new CLI session and sent the prompt together with the required JSON response format. I configured the CLI to disable tools, reuse of saved model sessions, project-specific settings, and external connections. To give the model memory between decisions, the harness included the game's saved observations and notes in later requests. The study did not train or fine-tune the model.
+
+
+The baseline represented each board as rows of hexadecimal color codes and summarized which cells changed between observations. Each request included the current board, up to two earlier full boards, the eight most recent actions, and up to eight hypotheses written by the model. The harness retained these hypotheses across levels and resets within a game, then cleared them before the next game.
+
+Before executing an action, the harness checked that the action was currently allowed, its coordinates were valid, and the reply followed the required JSON structure. If the model cited an earlier board or action result, the harness checked that the reference used an identifier assigned to that record. These checks enforced the required model reply format and reference rules. They did not establish whether the cited evidence supported the model's claim.
+
+Appendix~\ref{app:prompts} reproduces the instructions given to the model (the system prompt) and the required JSON reply structure used in the original 100-action baseline.
+
+\subsection{Memory layers}\label{sec:novlayers}
+The layered harness added four memory layers to the baseline: lessons from game overs or unchanged boards, an object ledger that grouped board regions and stored the model's notes about them, a separate rule list kept across decisions, and a brief for the new level. The baseline included none of these layers.
+
+Table~\ref{tab:feature-configurations} lists the features behind each layer and which of them each configuration enabled. One distinction matters for the controlled tests. The level brief is one layer. The \emph{level-brief package} is the harness setting \texttt{level\_brief}, which enabled the rule list and the brief together with two supporting features. The following sections explain each feature.
+
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabularx}{\linewidth}{@{}Ycccc@{}}\toprule
+ & \multicolumn{2}{c}{Whole-game comparison} & \multicolumn{2}{c}{Level-brief tests}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Feature & Baseline & Layered & \shortstack{Without\\package} & \shortstack{With\\package}\\\midrule
+\multicolumn{5}{@{}l}{\emph{Baseline evidence}}\\
+\quad Current board, up to two earlier boards, eight recent actions, and up to eight hypotheses & Yes & Yes & Yes & Yes\\\addlinespace[3pt]
+\multicolumn{5}{@{}l}{\emph{Layer 1: lessons}}\\
+\quad Lessons after game overs & No & Yes & Yes & Yes\\
+\quad Lessons after no-effect actions & No & Yes & Yes & Yes\\
+\quad Model checked actions against lessons & No & Yes & Yes & Yes\\\addlinespace[3pt]
+\multicolumn{5}{@{}l}{\emph{Layer 2: object ledger}}\\
+\quad Object ledger, notes, and target checks & No & Yes & Yes & Yes\\\midrule
+\multicolumn{5}{@{}l}{\emph{Level-brief package: layers 3 and 4, with two supporting features}}\\
+\quad Layer 3: separate persistent rule list & No & Yes & No & Yes\\
+\quad Layer 4: brief at level transitions & No & Yes & No & Yes\\
+\quad Completion feedback: selected frame and changes & No & Yes & No & Yes\\
+\quad Flags for newly observed appearance groups & No & Yes & No & Yes\\\bottomrule
+\end{tabularx}
+\caption{The table lists the features that each configuration enabled. Yes means enabled, with information supplied when applicable. The whole-game comparison switched on every layer at once. The level-brief tests switched only the level-brief package on and off, in both test sets. All four configurations turned off the optional feature for comparing similar board patterns \citep{dai2026layered,dai2026brieftests}.}\label{tab:feature-configurations}
+\end{table}
+
+Figure~\ref{fig:harness} shows how the controller prepared the model's input, checked the reply format and whether the selected action was allowed, and executed an accepted action \citep{dai2026layered}. Figures~\ref{fig:lesson-game-over}--\ref{fig:level-brief} show examples from the evaluated runs. They illustrate how the layers worked, but do not measure each layer's effect on performance.
+
+\input{figures/harness}
+
+\subsubsection{Lessons from failures and unchanged boards}
+After a game over, the controller reset the level and the model wrote a lesson about what happened. The harness stored the lesson separately from the baseline's hypothesis list and included it in every later request within the same game. Figure~\ref{fig:lesson-game-over} shows one lesson, from the game over that prompted it to the next request. A lesson recorded the model’s interpretation of its observations. The harness did not verify whether that interpretation was correct.
+
+\input{figures/lesson_game_over}
+
+Some games display a counter or bar that changes as the agent uses actions. The bottom-row bar in Figure~\ref{fig:lesson-game-over} is one, and Figure~\ref{fig:step-counter} in Appendix~\ref{app:no-effect-traces} shows three more. The harness used a heuristic to identify cells belonging to such a counter and excluded them when comparing the boards before and after an action. If no other cells differed, it labeled the action a \emph{no-effect action}. A change in the counter alone therefore did not count as a change to the rest of the board. The class \texttt{CounterMask} in \code{research/claude_arc_v1/recovery.py} of the archived code implements this heuristic \citep{dai2026harnessexport}.
+
+This definition concerns only the compared cells in the final board. Intermediate animation frames could still differ, and game state that was not visible on the board could still change (Figure~\ref{fig:no-effect-examples} in Appendix~\ref{app:no-effect-traces}).
+
+For each no-effect action, the harness kept the action, the board, and a summary of the intermediate frame with the most changed cells relative to the board before the action. The model could write a lesson after taking one additional action and had to write one after taking four additional actions. In later replies, the prompt required the model to check its proposed action against the applicable lessons. These lessons, like those written after game overs, could be wrong.
+
+\Needspace{5\baselineskip}
+\subsubsection{Object ledger}
+The object ledger recorded detected board regions and the model’s notes about them (Figure~\ref{fig:object-ledger}). The controller identified connected regions, grouped those that looked alike, and recorded where clicks or changes occurred. Each group could contain more than one region on the current board. The model could write notes about a group and select a particular region as the target of its next action. The ledger also marked regions that the agent had not yet clicked and that had not yet changed during recorded play.
+
+The controller detected and grouped regions using fixed rules, which could combine separate objects into a single region or fail to detect relevant objects. The ledger used no object labels or source code provided by the game.
+
+\input{figures/object_ledger}
+
+\subsubsection{Persistent rules}
+The harness kept rules written by the model in a list separate from the baseline's hypotheses and carried the list across decisions within the same game. It held up to 12 rules, each limited to 300 characters. For each rule, the harness stored the level and observation at which it was recorded. When the model replaced a rule, the harness updated the entry with the new rule and its recording information. Once the list was full, the model had to identify an existing rule to replace before adding a new one.
+
+The prompt asked the model to state only what its observations supported and to use less definite wording when the evidence did not support a stronger claim. The harness checked the list size and the identifiers of rules selected for replacement. It did not verify whether the rules were correct.
+
+\subsubsection{Level-transition brief and completion feedback}
+Starting with level 2, the model wrote a brief when it entered each level, describing how the previous level ended, what had changed, and what to try next (Figure~\ref{fig:level-brief}).
+
+The brief had four fields. \texttt{won\_by} described how the previous level ended. \texttt{different} described changes in the new level. \texttt{why} gave possible reasons for those changes. \texttt{first} specified the first action to investigate the new level. The harness included the brief in requests throughout the level and allowed the model to correct it.
+
+When the game reported that an action had completed a level, the controller selected an image from that action's animation to help the model understand how the level ended. It excluded the final image, then selected the last remaining image whose dimensions matched the board before the action.
+
+In the next request, the harness showed the selected frame and summarized how its cells differed from the board before the action that completed the level. I call these two items \emph{completion feedback}. If no earlier frame had the required dimensions, the harness reported that it had found no matching frame. Because the selection checked only frame dimensions, the selected frame could already show the next level.
+
+When the object ledger was enabled, the harness flagged groups of board regions whose appearance was not recorded in earlier levels of the same game. A new color or shape did not necessarily mean that a region behaved differently.
+
+The controlled tests compared the package enabled with it disabled, while keeping the object ledger and all other harness settings the same. They measured the package’s combined effect and could not isolate the level brief’s contribution.
+
+\input{figures/level_brief}
+
+\subsection{Budgets, validation, and continuation}\label{sec:continuation-design}
+I fixed the final cap table on November 18, 2026, before the layered runs began. By then, the baseline had already used 8,402 actions under earlier caps. For 23 of the 25 games, I set the final cap by rounding the whole-game human-baseline action count up to a multiple of 50. For example, the human count of 171 for \texttt{cd82} gave a cap of 200, and the count of 1,843 for \texttt{wa30} gave a cap of 1,850.
+
+Two games kept their earlier caps because the baseline had already won them: \texttt{ft09} kept a cap of 100 despite a human count of 208, and \texttt{sb26} kept a cap of 150 despite a human count of 213. The baseline archive stores the final table. The baseline's later continuations used this table, and each layered run used it from its first action. The caps totaled 17,500 actions across all 25 games for each harness. A run could stop before reaching its game's cap \citep{dai2026continuationfinal}.
+
+The official leaderboard instead gives each level a budget of five times its human-baseline action count and stops the agent once it exhausts that budget \citep{arc2026technical}. I did not enforce this per-level budget during the runs. Section~\ref{sec:result-budget} reports scores recalculated from the recorded action sequences using this budget.
+
+The baseline initially allowed the controller to reset levels up to 10 times across each game. For the baseline continuations, I raised this limit to 50, including for \texttt{tu93}, which had stopped after 10 resets. The layered runs allowed 50 resets per game from the start. Each reset counted toward the game's action cap. The prompts did not tell the model about the reset limit \citep{dai2026continuationfinal}.
+
+For each decision, the controller normally allowed 240 seconds per model call and up to two retries after the initial attempt. For the last 43 recorded actions in \texttt{tr87}, it allowed 400 seconds per call and one retry. The agent completed no additional level during those 43 actions.
+
+Subscription usage limits, slow calls, a lost internet connection, and switches between two subscriptions interrupted some runs. The lost connection stopped \texttt{wa30} at action 1,169. An interrupted run resumed from its saved model replies and game observations, after the runner had checked that it could rebuild every earlier model input exactly. Its earlier actions still counted toward the same cap, so the resumed run was part of the original trial (Appendix~\ref{app:continuation}).
+
+Using the same action caps did not mean that the harnesses made the same number of model calls or sent the same amount of text in each call. The memory layers made model inputs longer, and a rejected reply required another call before the harness could execute a game action. Across the 25 layered runs, the harness rejected 461 of 11,111 replies (4.1\%). Each rejected reply tried to add a rule to the full 12-rule list without identifying an existing rule to replace. Separately, 97 calls exceeded the time limit without returning a reply. Appendix~\ref{app:continuation} gives the full accounting \citep{dai2026logcounts,dai2026wholeverify}.
+
+\subsection{Evaluation design and prior exposure}\label{sec:design}
+I compared one recorded baseline run and one recorded layered run per game, played on different days. Here, a run included the model's decisions and game actions, including level resets and any later continuations from saved play. Both the baseline and layered harnesses used the same model identifier, per-game action caps, and shared execution code. They differed in the evidence and memory features enabled.
+
+The baseline combined the original November 6 run, which allowed 100 actions per game, with continuations under larger action caps: first under earlier caps, then under the final cap table (Section~\ref{sec:continuation-design}). Each continuation resumed saved play rather than starting the game again. Each larger cap counted the original and additional actions together. These continuations raised its replay score from 23.16\% to 46.20\% (Table~\ref{tab:main}).
+
+Each layered run began at the first action with all evaluated layers enabled. I ran the layered harness in three batches: first the 11 games on which the baseline scored below 40\%, then 11 more, and then the last three (\texttt{dc22}, \texttt{re86}, and \texttt{wa30}). I wrote the public plan for each batch before its runs began \citep{dai2026layered}.
+
+I did not run repeated whole-game trials to measure variation between runs or test the effects of removing individual layers. The comparison therefore describes these recorded runs and does not estimate variation across repeated trials.
+
+\subsubsection{Development exposure}
+The eight games I used to design or tune layers, test their behavior, or study replays were \texttt{bp35}, \texttt{cd82}, \texttt{g50t}, \texttt{ls20}, \texttt{tr87}, \texttt{s5i5}, \texttt{su15}, and \texttt{vc33}. I played levels of \texttt{tr87} and \texttt{cd82} myself, and those observations informed the level brief.
+
+The remaining 17 games were not a held-out test set. I had reviewed baseline summaries across all 25 games, including actions used on unfinished levels, game overs, and repeated boards. These summaries informed harness development.
+
+The controlled level-brief tests described in Section~\ref{sec:brief-design} included sixteen of those 17 games, after I had stopped changing the relevant layer code. These tests began at saved positions from baseline play, except for \texttt{tn36}, which began at the first action. They did not include the remaining game, \texttt{ft09}. Both test sets used the same prompt wording. The November comparison used the layer code fixed for these tests.
+
+In the November analyses, \emph{used or studied during development} refers to the eight games listed above. The appendix retains the original baseline's separate exposure categories. Clearing the agent's memory and omitting hints from its prompts did not remove the researcher's prior exposure to the games.
+
+\subsubsection{Operational interventions and stopping}
+Each continuation restored the run’s saved observations, model replies, and accumulated notes. I added no human answers or hints. While preparing to replay the recorded actions, I found an apparent observation mismatch in \texttt{lf52} and discovered that the runner looked for game files in an older folder first. As a precaution, I stopped \texttt{wa30} after 17 actions and restarted it with the toolkit’s files. The reported run used those files from the start. The discarded 17 actions were additional execution work excluded from the results.
+
+Later checks showed that the older files differed only in license comments and unused helper functions. The \texttt{lf52} mismatch affected intermediate animation frames, while the final board matched. The restart therefore proved unnecessary.
+
+After \texttt{wa30} ended, I corrected a comment in the runner script describing the restart. This correction changed only documentation and did not affect the model’s prompts or the evaluated layer code. Within the November comparison, I did not repeat a game because of its score or completion outcome \citep{dai2026replaycorrection}.
+
+Three games---\texttt{tr87}, \texttt{bp35}, and \texttt{s5i5}---stopped after repeated model calls exceeded the time limit. I reported their action and completion counts at the point they stopped. Section~\ref{sec:continuation-design} explains the different time limit and retry allowance used for \texttt{tr87}.
+
+\subsubsection{Local play and action replay}
+The comparison used local copies of the public game files. The baseline archive also included the original portion played online. To check the results, I replayed the recorded actions through the ARC service in competition mode, without asking the model to make new decisions (Figure~\ref{fig:evaluation-flow}). The resulting scorecards matched the scores calculated locally \citep{dai2026baselinefinalcard,dai2026finalmanifest}. This replay checked the saved actions and scores; it was not another model trial or an independent Verified Leaderboard evaluation.
+
+All 16,560 baseline actions produced observations that matched the saved records. I checked these matches using hashes, which are short values calculated from every returned image---including animation frames---and the game identifier, game state, level counts, and available actions.
+
+The ARC service accepted all 10,686 layered actions. For 10,661 actions, the observation hashes matched the saved records. The remaining 25 actions, all in \texttt{lf52}, produced matching final boards, game states, and completed-level counts, but different intermediate animation frames. I reported these 25 checks separately because the observations did not match in full \citep{dai2026finalmanifest,dai2026replaycorrection}. Every replay reached the last recorded action, including runs that had stopped before winning.
+
+The three layered scorecards showed updates to the same collection of runs, rather than separate trials. The first reported 82.56\%, with \texttt{dc22}, \texttt{re86}, and \texttt{wa30} still in progress. The second reported 84.14\%, with \texttt{wa30} still in progress and a connection error stopping the \texttt{ls20} replay at action 404 of 800. The final scorecard included every recorded action from all 25 games and reported 85.37\% \citep{scorecard2026layers,scorecard2026layerssecond,scorecard2026finalreplay}.
+
+\input{figures/evaluation_flow}
+\FloatBarrier
+
+\subsection{Controlled tests of the level-brief package}\label{sec:brief-design}
+I compared two harness configurations that differed only in whether the level-brief package was enabled. Both configurations used lessons written after game overs or actions that had no effect, required the model to check its proposed actions against those lessons, and included the object ledger. I ran each configuration twice on each game, giving four runs per game. Each run allowed up to 100 actions after its starting position and stopped early if the agent won the game. All four runs for a game began at the same saved position from baseline play, except for \texttt{tn36}, where all four began at the first action because its saved baseline run had completed no level.
+
+Before each test, I fixed a decision rule based on levels completed during the new actions. For each game and configuration, I added the completed-level counts from the two runs; levels completed before the starting position did not count. I then compared these per-game counts and their totals across the test set. The package met the benefit criterion, and received the label \emph{helps}, if it completed more levels overall, completed more levels in at least two games, and completed at least as many levels in every game. It received the label \emph{hurts} if it completed fewer levels overall. All other outcomes received the label \emph{no detectable difference}, including mixed outcomes in which the package improved the overall total but performed worse on one game. I applied this rule separately to each test set. These labels describe whether the results met the rule; they are not statistical significance tests and do not establish that the configurations performed equally \citep{dai2026brieftests}.
+
+The seven games in the first test set were \texttt{ar25}, \texttt{ka59}, \texttt{lf52}, \texttt{sc25}, \texttt{sk48}, \texttt{sp80}, and \texttt{wa30}. The nine additional games in the second test set were \texttt{cn04}, \texttt{dc22}, \texttt{lp85}, \texttt{m0r0}, \texttt{r11l}, \texttt{re86}, \texttt{sb26}, \texttt{tn36}, and \texttt{tu93}. The code and prompt wording remained fixed across the two sets.
+
+In the second set, all four runs on each of \texttt{lp85}, \texttt{r11l}, and \texttt{sb26} won the game. Completed-level counts therefore could not distinguish the configurations on those games. I reported the verdict for each test set separately. I disclosed and repeated once any run that ended with an error while calling the model, or whose saved logs failed checks for missing or inconsistent records. The repeat replaced the affected attempt in the verdict, and I interpreted the results only after this procedure. Separate exploratory runs on development games did not contribute to either verdict.
+
+\subsection{Data and resource accounting}\label{sec:analysis-method}
+The analysis used the records archived at commit \code{17d00cfdef7944dda9fd9388efa49fccce4877aa} \citep{dai2026harnessexport,dai2026finalmanifest}. This archive contained the final result files from commit \code{5284dc7}, made after all 25 layered runs ended or halted. It also included the log counts reported in Section~\ref{sec:continuation-design}, the figures illustrating the runs, the records behind Figures~\ref{fig:bp35-example}, \ref{fig:lesson-game-over}, and~\ref{fig:step-counter}, and the game-over counts, all of which I added later.
+
+I compared action counts, token usage, and performance, including separate results for games used or studied during development and for the remaining games. These comparisons included one baseline run and one layered run for each of the 25 games. The paper’s supporting files keep earlier scorecards and summaries of unfinished runs as records of results reported before the final evaluation was complete \citep{dai2026baselinefinalcard,dai2026layered,scorecard2026finalreplay,dai2026tokens}.
+
+Reported input usage included uncached input tokens, tokens read from the cache, and tokens written to the cache for later reuse. Reported output usage already included thinking tokens, which the model used for its internal reasoning. I therefore calculated total reported usage by adding input and output once, without adding thinking tokens again.
+
+Calls stopped by the time limit reported no usage, so both the baseline and layered harnesses' token totals excluded them. The layered runs had 97 such calls (Section~\ref{sec:continuation-design}). The reported totals therefore omit an unknown amount of token usage. They do not measure total compute consumed or billing savings.
+
+The November comparison covered all 25 games. It replaced an earlier comparison that excluded \texttt{wa30}, whose layered run was still in progress. I retain the 17.1\% token reduction reported for those 24 games only as a historical result \citep{dai2026tokens}.
+
+\FloatBarrier
+\section{November results and component tests}\label{app:novresults}
+The results in this appendix concern the November configurations only. The 12-rule harness scored higher than the baseline on 20 games, tied on four and scored lower on one.
+
+\input{figures/per_game_scores}
+\subsection{The layered runs scored 85.37\% RHAE and the baseline scored 46.20\%}\label{sec:result-score}
+Across 25 public games, the layered harness scored 85.37\% RHAE and the baseline scored 46.20\% (Table~\ref{tab:main}). The difference, calculated from the unrounded scores, was 39.17 percentage points. The comparison included one recorded baseline run and one recorded layered run per game, including runs that halted before winning. The layered runs completed 166 of 183 levels and won 17 of 25 games. The baseline completed 125 levels and won seven games. The layered runs used 10,686 actions, compared with 16,560 for the baseline. For example, the layered harness won \texttt{dc22} in 619 actions and \texttt{re86} in 655, while the baseline used its full caps of 1,250 and 1,300 actions on those games and won neither. Both scorecards covered all 25 games \citep{scorecard2026baselinefinal,scorecard2026finalreplay,dai2026baselinefinalcard,dai2026finalmanifest}.
+
+\input{tables/main_results}
+
+Additional actions did not necessarily increase the score. On \texttt{wa30}, the layered harness completed seven of nine levels and used all 1,850 allowed actions. It scored 52.68\%, compared with the baseline's 41.44\%. The agent completed the seventh level at action 1,560. The remaining 290 actions completed no further level, so they used tokens and left the score unchanged.
+
+\subsection{Completion improved in 15 of 25 games and declined in one}\label{sec:result-completion}
+The layered harness completed more levels than the baseline in 15 games, the same number in nine, and fewer in one (Figure~\ref{fig:per-game-outcomes}a). It scored higher in 20 games and lower in one (Figure~\ref{fig:per-game-outcomes}b). In the other four games, both harnesses won with scores of 100\%. The only decline in either completion or score occurred on \texttt{s5i5}. The baseline won that game, while the layered run halted after completing six of eight levels. Table~\ref{tab:layered-games} reports each game's final outcome, including runs halted by timeouts.
+
+\input{figures/per_game_outcomes}
+
+Most of the additional completed levels came from games on which the baseline scored below 40\%. These 11 games formed the first of the three batches of layered runs (Section~\ref{sec:design}). The layered harness completed 66 levels on them, compared with 34 for the baseline, and raised the mean score from 14.69\% to 75.39\%. These 11 games accounted for 32 of the 41 additional levels. On the six games in that set outside the eight-game development group, completion increased from 20 to 35 levels and mean score from 15.86\% to 71.81\%. On the second batch of 11 games, the layered harness completed 79 levels and the baseline completed 74. On the final batch of three games, the layered harness completed 21 levels and the baseline completed 17 \citep{dai2026layered}.
+
+The layered harness had a higher mean score than the baseline in each development-exposure group (Table~\ref{tab:layer-exposure}). On the 17 games outside the eight-game development group, mean score increased from 52.06\% to 87.22\%. On the eight games within that group, it increased from 33.74\% to 81.44\%. Neither group is a held-out test set, because baseline failures on all 25 games informed development (Section~\ref{sec:design}).
+
+\begin{table}[H]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}\toprule
+Development exposure & Games & \shortstack{Mean score\\baseline / layered} & \shortstack{Levels\\baseline / layered} & \shortstack{Action totals\\baseline / layered}\\\midrule
+Other games & 17 & 52.06 / 87.22 & 89 / 113 & 12,178 / 8,048\\
+Used or studied & 8 & 33.74 / 81.44 & 36 / 53 & 4,382 / 2,638\\\bottomrule
+\end{tabularx}
+\caption{The table reports results by development exposure on 25 games, with one run per condition per game, including halted runs. Each pair reports the baseline value followed by the layered value. The eight-game group contains games used to design or tune a layer, or studied during development. Work on \texttt{g50t} consisted of ledger tests and replay study. The other 17 games include \texttt{wa30}. Baseline failures on all 25 games informed development, so neither group is a held-out test set.}\label{tab:layer-exposure}
+\end{table}
+
+\subsection{The layered runs had fewer game overs}\label{sec:result-game-overs}
+The introduction's example was a repeated game over, so I counted game overs in both sets of runs. The baseline had 127 in 16,560 actions, and the layered runs had 36 in 10,686 actions, or 0.77 and 0.34 per 100 actions. On \texttt{bp35}, the game in that example, the baseline had 22 game overs in 700 actions and the layered run had 5 in 397. These counts include every game over, so they do not show how many repeated an earlier mistake. The baseline count is the number of level resets in its recorded actions: the controller sent one after each game over, and no baseline run ended on a game over \citep{dai2026baselineactions,dai2026layered}.
+
+\subsection{Actions on unfinished levels decreased from 7,940 to 2,170, and reported tokens decreased by 11.0\%}\label{sec:result-resources}
+The layered runs used 35.5\% fewer actions overall, 10,686 compared with 16,560. They used fewer actions in 19 games and the same number in six (Figure~\ref{fig:per-game-outcomes}c).
+
+Nearly all of this reduction came from actions used on levels that were unfinished when the runs ended. The baseline used 7,940 actions on its unfinished levels, compared with 2,170 for the layered harness on its unfinished levels. That is a decrease of 5,770 actions, out of an overall decrease of 5,874. The totals for actions used on completed levels were similar, 8,620 for the baseline and 8,516 for the layered harness. Those totals covered different sets of completed levels, with 125 for the baseline and 166 for the layered harness. Relative to the human-baseline action count, the layered harness completed 151 levels at or below that count, compared with 86 for the baseline (Figure~\ref{fig:level-action-ratio}).
+
+\input{figures/level_action_ratio}
+
+The overall action totals cover both completed and unfinished games, including runs stopped by timeouts. The three halted runs left 943 actions unused under their caps. On the other 22 games, the layered runs used 34.1\% fewer actions than the baseline, 9,829 compared with 14,924. If the three halted runs had used every remaining action, the overall reduction would have been 29.8\% rather than 35.5\%.
+
+On the six games that both harnesses won, the baseline used 1,324 actions and the layered harness used 881, a reduction of 33.5\%. This subset does not represent performance across all 25 games. It excludes \texttt{s5i5}, which the baseline won and the layered run did not finish before it halted.
+
+\begin{table}[H]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}\toprule
+Reported measure, 25 games & Baseline & Layered & Reduction\\\midrule
+Environment actions & 16,560 & 10,686 & 35.5\%\\
+\quad on levels left unfinished & 7,940 & 2,170 & 72.7\%\\
+\quad on completed levels & 8,620 & 8,516 & 1.2\%\\
+Model replies with reported token counts & 16,433 & 11,111 & 32.4\%\\
+Input tokens (millions) & 219.307 & 201.030 & 8.3\%\\
+Output tokens (millions) & 37.194 & 27.316 & 26.6\%\\
+Input plus output (millions) & 256.501 & 228.346 & 11.0\%\\\bottomrule
+\end{tabularx}
+\caption{The table reports usage for each condition across 25 games, including halted runs and \texttt{wa30}. Reduction is relative to the baseline. The two indented rows split the actions by whether the agent completed the level; the completed levels differ between the harnesses (125 and 166). Reply and token totals include rejected replies retained in the final records; Appendix~\ref{app:continuation} describes the exclusions. Output already includes thinking tokens. Calls stopped by timeouts reported no usage, so the totals for both harnesses exclude them. The layered runs had 97 such calls (Section~\ref{sec:continuation-design}). The totals do not measure total compute consumed or billing savings.}\label{tab:tokens}
+\end{table}
+
+Reported token usage decreased by 11.0\%, compared with the 35.5\% reduction in actions (Table~\ref{tab:tokens}). The layered harness used longer requests, and reported input tokens per environment action were 42.1\% higher with the layers. I calculated this average by dividing total reported input tokens by total executed environment actions. On \texttt{wa30}, both the baseline and layered harnesses used 1,850 actions and completed seven levels, but reported tokens increased from 28.408 million to 39.208 million. Including this game reduced the token saving from the earlier 24-game estimate of 17.1\% to 11.0\% across all 25 games \citep{dai2026tokens}.
+
+Two cautions apply to these totals. Calls stopped by timeouts reported no usage, so the totals do not establish a reduction in total compute consumed. The totals do include the extra model calls that the layered harness needed to correct rejected replies: 4.1\% of its replies tried to add a rule to a full list without naming one to replace, and the harness returned them for correction (Section~\ref{sec:continuation-design}).
+
+\subsection{Applying the leaderboard's per-level budget changed each score by less than 0.3 points}\label{sec:result-budget}
+The action budget in this study differed from the official leaderboard's. The leaderboard stops an agent at five times the human-baseline action count on each level, whereas this study limited each game's total actions \citep{arc2026technical}. To see how much this difference mattered, I applied the leaderboard's budget to the saved action sequences. For each game, I stopped the saved action sequence when the agent exhausted a level's budget before completing that level, and I discarded all later actions in that game. Applying this cutoff without new model decisions gave scores of 45.92\% for the baseline and 85.13\% for the layered harness, a difference of 39.20 percentage points when calculated from the unrounded scores.
+
+This cutoff removed one completed layered level, the seventh level of \texttt{wa30}, which took 921 actions against a human count of 79. It removed four completed baseline levels. Three exceeded the budget (Figure~\ref{fig:level-action-ratio}) and one followed a level that exceeded the budget in the same game. The calculation could only remove actions from the saved runs. It cannot show what either agent would have done if a different budget had allowed play beyond the study's whole-game action cap.
+
+\subsection{The level-brief package met its benefit criterion in one of two tests}\label{sec:result-brief}
+The configuration with the package completed more levels in both test sets, but only the second set met the benefit criterion set in advance (Table~\ref{tab:brief}, Figure~\ref{fig:brief-tests}). In the first set, the package added seven completed levels overall but completed one fewer level on \texttt{wa30}. It therefore failed the requirement to match or exceed completion in every game and received the rule's label \emph{no detectable difference}. In the second set, it added nine completed levels, improved completion in five games, and reduced it in none, meeting the criterion for \emph{helps} \citep{dai2026brieftests}.
+
+\begin{table}[H]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}YrrrY@{}}\toprule
+Test set & Games & \shortstack{Levels\\without / with} & \shortstack{Games\\ahead / behind} & Verdict under the rule\\\midrule
+First set & 7 & 10 / 17 & 4 / 1 & No detectable difference\\
+Second set & 9 & 29 / 38 & 5 / 0 & Helps\\\bottomrule
+\end{tabularx}
+\caption{The controlled tests of the level-brief package used two runs per configuration per game and up to 100 new actions per run, stopping early on a win. Runs began from specified restored positions, except \texttt{tn36}, which started at the first action. The configuration without the package retained the other memory layers and object ledger. Level counts sum the two runs for each configuration and include only levels completed during the new actions. Ahead and behind count games where this sum was higher or lower with the package enabled. Verdicts follow the rule set in advance, applied separately to each set (Section~\ref{sec:brief-design}). They are not statistical significance tests.}\label{tab:brief}
+\end{table}
+
+\input{figures/brief_tests}
+
+In the second set, every run on \texttt{lp85}, \texttt{r11l}, and \texttt{sb26} won in both tested harness configurations, so the number of completed levels could not distinguish the configurations on those games. These tests do not establish a general benefit or isolate the contributions of persistent rules, completion feedback, the brief, or the flags for newly observed appearance groups. They also did not test the removal of individual layers from whole-game runs.
+
+\subsection{Eight layered runs did not win, and earlier tests gave null or negative results}\label{sec:result-failures}
+Eight layered runs did not win. Repeated calls exceeding the time limit halted three of them: after four of six levels on \texttt{tr87}, eight of nine on \texttt{bp35}, and six of eight on \texttt{s5i5}. I retained each run's counts at the point it stopped. The baseline won \texttt{s5i5}, making it the only game in which the layered harness completed fewer levels. The other five runs used their whole action cap: \texttt{wa30} (seven of nine levels), \texttt{ls20} and \texttt{tn36} (six of seven each), \texttt{lf52} (five of ten), and \texttt{sc25} (three of six). Of these five, \texttt{sc25} and \texttt{wa30} ended with the same number of completed levels as the baseline, and \texttt{lf52} with one more.
+
+Four earlier tests also temper these findings \citep{dai2026negatives}. At 50 saved turns the model repeated an ineffective move 31 times with the scoring rule in the prompt and 28 times without it. None of 100 replies at ten positions chose a reset, even when prompted to consider one. All four trials of \texttt{bp35} level 2 succeeded, two with game-over lessons and two without. An agent with the level brief failed on \texttt{tr87} level 2 during development.

@@ -1,42 +1,28 @@
 # Learning from Earlier Actions: Layered Memory for ARC-AGI-3 Agents
 
-Chongwei (Alan) Dai. Version of November 25, 2026.
+Chongwei (Alan) Dai · December 19, 2026
 
-The paper: [`Dai_Layered_Memory_for_ARC-AGI-3_Agents.pdf`](Dai_Layered_Memory_for_ARC-AGI-3_Agents.pdf)
+The December 16-rule harness scored **94.01%** on the 25 public ARC-AGI-3 games. The [ARC replay](https://arcprize.org/scorecards/31de0c83-5db9-4ab9-8b3c-f098aaab1d69) matched 10,951 recorded actions, including 30 resets, with 181 of 183 levels completed and 23 games won. The final WA30 cap was 2,025. Truncating the same history at the November limit of 1,850 yields 93.01% across the 25 games.
 
-## What is in this folder
+The [December code and evidence archive](https://github.com/dcw06/ARC-AGI-3-Opus-5.5-Harness/tree/98a08f59b37060608dad4ac5ec3c99a81680446c) includes the 16-rule player and the V3, V4 and V5 extensions. V5 adds checks before the next decision. The offline study covers all 25 recorded games. Its 60 of 62 figure counts reviewed stall intervals containing a reminder. Across the union of those intervals, reminders occurred on 832 of 3,199 decisions.
 
-| Files | What they are |
-|---|---|
-| `main.tex`, `metadata.tex`, `sections/`, `figures/`, `tables/`, `references.bib` | The paper's LaTeX source. Build it with `latexmk -pdf main.tex`. |
-| `data/` | The records behind the paper's numbers: copies of result files from this repository's `reports/` folder, and the paper's own tables. |
-| `verify_layered.py` | Recomputes the paper's scores, counts and comparisons from `data/` and checks them against the text. |
-| `figures/make_result_figures.py` | Redraws the paper's four charts from `data/`. Needs Matplotlib. |
-| `verify_continuation.py`, `verify_followup.py`, `analyze_results.py` | Checks for the historical appendices: the original 100-action baseline and the two-game Tycho follow-up. |
-| `experiment_plan.yaml`, `schemas/` | The study record, and the reply schema that Appendix B refers to. |
+The fresh V5 tests used selected public development games. SC25 and CD82 each scored 100 locally, in 244 and 91 actions respectively. The paper reports these trials separately. TN36 was still running at this cutoff. There is no full-suite V5 score.
 
-## Checking the paper's numbers
+## Reproduce the paper
 
-```
-cd paper
-python3 verify_layered.py
+Run these commands from the directory containing `main.tex` with Python 3.10 or later, pdfLaTeX, BibTeX and latexmk.
+
+```sh
+python3 -B verify_december.py
+python3 -B verify_layered.py
+python3 -B verify_continuation.py
+python3 -B verify_followup.py
+latexmk -pdf -halt-on-error main.tex
 ```
 
-The script needs only Python 3. It makes no model calls and uses no network. It prints one line for each group of
-checks and stops with an error if any number in the paper does not follow from the data.
+- `data/december/sources.json` identifies the source commit and hashes. `suite.json` and `replay.json` preserve the local per-level counts and ARC response. The CSV files contain the rule audit and pre-decision coverage. Individual game files include the results, source bindings and continuation checks.
+- `python3 -B verify_december.py --write` regenerates the per-game and selected-run tables and the delay chart. The verifier also checks the SC25 board matrices and lossless renderings. To check the four matrices against the pinned replay in a repository checkout, run `python3 -B figures/render_jumps.py --replay ../reports/level_brief_v1/sc25_v5_20261218/replay.html`.
+- The [November archive](https://github.com/dcw06/ARC-AGI-3-Opus-5.5-Harness/tree/17d00cfdef7944dda9fd9388efa49fccce4877aa) covers the [46.20% baseline](https://arcprize.org/scorecards/0f882c2e-0451-41bd-86c5-211a54785c56) and [85.37% original layered harness](https://arcprize.org/scorecards/96932ddf-ab6a-4354-94b2-9644447dae14). Both used the same final per-game caps. The 35.5% action reduction and 11.0% reported token reduction concern those two runs. Calls that timed out had no reported token counts. The earlier baseline, November plans, review notes and interim evidence retain their original scope.
+- `figures/make_result_figures.py` redraws the November charts with Matplotlib. The remaining verification scripts check historical baseline continuations and Tycho cases.
 
-Two files say where the data comes from:
-
-- `data/final_evidence_provenance.json` lists each source file in this repository with its hash at the commit the
-  paper cites.
-- `data/figure_sources.json` says where each figure's images and quoted text come from.
-
-## What the checks do not do
-
-They do not run the model again. The run logs, with every request and reply, are not in this repository; the
-paper says which statements rest on them.
-
-## Which commit the paper cites
-
-The paper cites this repository at commit `17d00cf`, which holds the code and the evidence. This folder was added
-after that commit, so the paper's links do not include it.
+These checks need no subscription or model calls. Reconstructing the prompt study from scratch requires private event logs. The recorded runs used public games that informed development. They cannot measure variation across trials or establish transfer to unseen games.

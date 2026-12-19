@@ -4,6 +4,12 @@ This harness plays the 25 public [ARC-AGI-3](https://arcprize.org) games with Cl
 The model chooses actions from board observations and the evidence it collects during play.
 Its memory carries across levels and resets within a game. Each new game starts with empty memory.
 
+## Research paper · December 19, 2026
+
+[Read the revised paper](paper/Dai_Layered_Memory_for_ARC-AGI-3_Agents.pdf) · [Source, data and offline checks](paper/) · [94.01% ARC replay](https://arcprize.org/scorecards/31de0c83-5db9-4ab9-8b3c-f098aaab1d69)
+
+The 16-rule harness won 23 of 25 public games. The paper reports the 94.01% full run and a 93.01% calculation using the earlier WA30 cap. It describes V5 separately, with an offline review of those decisions and fresh trials on selected games.
+
 ## V5 decision checks
 
 [V5](research/level_brief_v1/evidence_v5/README.md) asks the player to check whether a remembered
@@ -50,9 +56,9 @@ The following command spends subscription quota. Substitute any public game ID f
 The runner writes to `$TREE/.cache/claude_arc_runs/`. The first event identifies the variant as
 `evidence-v5`. Running the original command from the repository root still selects the previous player.
 
-## December 2026 baseline
+## December 2026 full evaluation
 
-The 16-rule harness scored **94.01% locally**. It solved **23 of 25 games** and completed
+The 16-rule harness scored **94.01% locally and in ARC action replay**. It solved **23 of 25 games** and completed
 **181 of 183 levels** in 10,951 actions. Only BP35 level 9 and LS20 level 7 remained unsolved.
 
 The [baseline runner](research/level_brief_v1/alternative_runs.py) keeps up to 16 rules.
@@ -65,12 +71,9 @@ these changes, so this is a development-set result.
 - [Recorded actions and observation hashes](reports/level_brief_v1/data/recorded_actions_16rules_20261218.json)
 - [ARC scorecard for the recorded actions](https://arcprize.org/scorecards/31de0c83-5db9-4ab9-8b3c-f098aaab1d69)
 
-## Original paper results
+## November comparison
 
-The paper compares the baseline (**46.20%**) with the original layered harness (**85.37%**)
-under the same per-game action caps. The tables below describe that experiment. The
-[paper](paper/Dai_Layered_Memory_for_ARC-AGI-3_Agents.pdf), [source, data and verification scripts](paper/)
-and [original code](https://github.com/dcw06/ARC-AGI-3-Opus-5.5-Harness/tree/e47281bde34c749c7301feed8c59e47eb9e362b6) remain available.
+The tables below compare the November baseline (**46.20%**) with the original layered harness (**85.37%**) under the same per-game caps. The [November evidence archive](https://github.com/dcw06/ARC-AGI-3-Opus-5.5-Harness/tree/17d00cfdef7944dda9fd9388efa49fccce4877aa) preserves that experiment.
 
 | | Baseline | With the layers |
 |---|---|---|
@@ -88,8 +91,7 @@ The layered runs used 35.5% fewer actions and 11.0% fewer tokens in total. Each 
 time limit, which report no usage.
 
 Scores are ARC's own (competition mode). The games were played on local copies of the public game files, and each
-scorecard was then made by sending the recorded actions to the ARC service, with no model call; the service has to
-return the recorded board after every action.
+scorecard was then made by sending the recorded actions to the ARC service, with no model call. All final boards matched. In the November layered replay, 25 LF52 actions differed in intermediate animation frames.
 
 ### Per game
 
@@ -124,7 +126,7 @@ return the recorded board after every action.
 Every game score in this table equals the one on the official scorecard. Two earlier scorecards were taken on 22 November 2026 while games were still playing (82.56 and 84.14); their records are in `reports/level_brief_v1/data/`.
 
 Three games halted before their cap because the model's reply to one turn kept running past the harness's
-240-second limit (tr87, bp35, s5i5). They are counted where they stopped. s5i5 is the one game that did worse than
+time limit (tr87, bp35, s5i5). They are counted where they stopped. s5i5 is the one game that did worse than
 the baseline, which had won it.
 
 ## How the original harness works
@@ -145,9 +147,9 @@ action is legal and sends it. Nothing is kept between games.
 Everything in these layers is written by the model from its own play, or derived by the harness from the boards.
 None of it is checked against the game's real rules.
 
-## How the paper's comparison was made
+## How the November comparison was made
 
-- All 25 public games, the same action cap per game on both sides (the human action count for the game), the same
+- All 25 public games, the same per-game cap table on both sides, the same
   model and harness code, one run per game.
 - The baseline is the harness with every layer off. The layered runs start each game from its first action.
 - A game that was interrupted (usage limit, slow calls, lost connection) continues from its own saved replies:
@@ -157,10 +159,10 @@ None of it is checked against the game's real rules.
 Limits to keep in mind:
 
 - These are the public games, and there is no hidden test set. Eight games were used to design or tune layers, or
-  had their replays studied (bp35, cd82, g50t, ls20, tr87, s5i5, su15, vc33); the other 17 were not.
+  had their replays studied (bp35, cd82, g50t, ls20, tr87, s5i5, su15, vc33); baseline summaries from all 25 informed development.
 - One run per game on each side, on different days, so a difference in a single game may be chance.
 - The comparison is all four layers together against none. It does not show what each layer contributes. The level
-  brief alone was tested separately on 16 games, from mid-game, with mixed results
+  brief package was tested separately on 16 games, mostly from saved positions, with mixed results
   (`reports/level_brief_v1/results-*.json`).
 - About 4% of replies (461 of 11,111) were sent back and asked again because the 12-rule list was full, and slow
   replies halted three games. Both are costs of the layers. An earlier version of this page said about 6%: that
@@ -205,7 +207,7 @@ Useful starting points:
 - `reports/memory_fix_v1/bp35_rule_trace.json`: what the baseline's notes said about the fatal tiles of bp35
   level 2, reply by reply, between its first two game overs.
 - `reports/baseline_continue_v1/README.md`: how the baseline was run.
-- `reports/logic_test_v1/README.md`: tests made after the paper of a "fresh look" at levels that run long. No
+- `reports/logic_test_v1/README.md`: tests after the November comparison of a "fresh look" at levels that run long. No
   version did better than the unchanged harness by the rule fixed before each test; it is not part of the harness.
 
 ## Running it

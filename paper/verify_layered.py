@@ -380,7 +380,10 @@ def main():
     assert links['urls'] == links['http_status_200'] == len(links['results']) >= 30
     assert all(row['http_status'] == 200 for row in links['results'])
     linked = {url for url in re.findall(r'\\href\{([^}]*)\}', manuscript) if url.startswith('http')}
-    assert linked <= {row['url'] for row in links['results']}, linked - {row['url'] for row in links['results']}
+    december_links = load('december/sources.json')['links']
+    assert len(december_links) == 2 and all(x['http_status'] == 200 for x in december_links)
+    known = {row['url'] for row in links['results'] + december_links}
+    assert linked <= known, linked - known
     assert status['submission_preparation']['fresh_interleaved_replication'] == 'recommended_future_work_not_conducted'
     assert re.search(r'confirmatory runs (?:have|had) not been conducted|(?:have|had) not conducted these confirmatory runs', manuscript)
     print('headline scope, direct artifact links, dated access record and proposed-only replication guards pass')
