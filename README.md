@@ -10,11 +10,14 @@ Its memory carries across levels and resets within a game. Each new game starts 
 rule fits the current board. It can show earlier counterexamples, compare outcomes of similar inputs
 and recall observations that did not fit in the 16 rule slots. Each game starts with a fresh history.
 
-On **SC25**, V5 cleared all six levels in **244 of 350 actions** and scored **100.00 locally**.
-The [comparison replay](reports/level_brief_v1/sc25_v5_20261218/replay.html) includes V5, V3 and the
-earlier 16-rule run. [The move-by-move review](reports/level_brief_v1/sc25_v5_20261218/README.md)
-shows how the player used a distant shot and learned to match a jump to the piece size.
-SC25 informed development, so one run cannot establish generalization.
+Two fresh runs with Opus 5.5 at high effort reached the local score cap. Follow the links for level breakdowns and downloadable comparison replays.
+
+| Game | Earlier 16-rule actions | V3 actions | V5 actions | V5 levels | V5 local score |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [SC25](reports/level_brief_v1/sc25_v5_20261218/README.md) | 263 | 350, capped on level 5 | 244 | 6/6 | 100.00 |
+| [CD82](reports/level_brief_v1/cd82_v5_20261219/README.md) | 147 | 104 | 91 | 6/6 | 100.00 |
+
+The [SC25 replay](reports/level_brief_v1/sc25_v5_20261218/replay.html) shows how the player used a distant shot and learned to match a jump to the piece size. In the [CD82 replay](reports/level_brief_v1/cd82_v5_20261219/replay.html), the player reused stamp positions across levels. Both games informed development. These two runs cannot establish generalization.
 
 The [offline evaluation](reports/level_brief_v1/evidence_v5_20261218/README.md) measures what information
 was available before recorded actions. It covers 10,921 decisions and 30 resets from the previous
