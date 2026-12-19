@@ -79,7 +79,7 @@
 \maketitle
 \vspace{-1.2em}
 \begin{abstract}
-\noindent ARC-AGI-3 tests whether an artificial intelligence system can play games without instructions. The agent tries moves on a grid of colored squares and infers the rules and the goal. The score of the games reflects the levels it solves and the number of moves it uses compared to human players.
+\noindent ARC-AGI-3 tests whether an artificial intelligence system can play games without knowing the rules. The agent tries moves on a grid of colored squares and infers the rules and the goal. The score of the games reflects the levels it solves and the number of moves it uses compared to human players.
 
 I studied whether organizing evidence from earlier moves helped Claude Opus 5.5, a language model, solve more levels. I built a harness, software that selects what the model sees before each move. To discourage repeated mistakes, the agent preserved lessons from losses and ineffective moves. It tracked how different objects responded and summarized what to try on each new level.
 
