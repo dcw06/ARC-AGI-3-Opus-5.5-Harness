@@ -4,9 +4,12 @@
 \section{Introduction}\label{sec:introduction}
 On move 23 of a game called \texttt{bp35}, an agent controlled by Claude Opus 5.5 removed a green tile above the player. The player rose into a purple tile and died. The model recorded that rising into this kind of tile was fatal. On move 48, it moved the player beneath another purple tile and lost the same way (Figure~\ref{fig:bp35-example}) \citep{dai2026memoryfix}.
 
+
 Why did the agent repeat a mistake it could already explain? In ARC-AGI-3, an agent discovers each game's rules and goal by trying moves and observing how a grid of colored squares changes. Its score depends partly on how many moves it uses compared with human players. An agent that repeatedly rediscovers the same rule can solve a level and still earn a low score \citep{arc2026technical,arc2026scoring}.
 
+
 \input{figures/bp35_example}
+
 
 \end{minipage}\par
 \noindent\begin{minipage}{\linewidth}
@@ -14,15 +17,18 @@ Why did the agent repeat a mistake it could already explain? In ARC-AGI-3, an ag
 \noindent\textbf{What the model remembered.}
 I examined what the model could see before each move on level 2 of \texttt{bp35}. The original \emph{harness}, the software that prepared each request, showed the model its last eight actions and up to eight hypotheses it had written. By action 32, the first game over had disappeared from that history. At action 33, the model marked the rule as tentative. By action 36, it had dropped the rule. Before the second loss, it described the tiles as possible hazards or goals (Table~\ref{tab:bp35-notes}) \citep{dai2026memoryfix}.
 
+
 \input{tables/bp35_notes}
 \end{minipage}\par\smallskip
-\textbf{What changed when I restored the evidence.}
-I returned to the position just before the second loss and asked the model to choose again. With the original information, it chose the fatal move in all eight trials. When I showed it the boards immediately before and after the first loss, it chose that move in four of eight trials. When I gave it a written lesson and asked it to check its move against the lesson, it chose the fatal move in five of eight trials \citep{dai2026positiontest,dai2026memoryfix}.
+\textbf{Would a reminder have helped?}
+I went back to the moment before move 48 and asked the model to choose its next move. I varied the information the model could see and ran each test eight times. With only the information it originally had, the model repeated the fatal move all eight times. When I also showed it the board just before and just after the first loss, it repeated the mistake in four of eight trials. In the third test, I gave it a written warning about the purple tiles and asked it to check its planned move against that warning. It repeated the mistake in five of eight trials \citep{dai2026positiontest,dai2026memoryfix}.
 
-\textbf{From one move to whole games.}
-The trials tested one decision. I wanted to know whether the agent could solve more levels if it kept evidence from earlier moves throughout a game. I added four kinds of memory. The harness kept lessons from mistakes, tracked how objects responded, saved rules across levels and summarized what to try next. A later version kept up to 16 rules, linked them to observations and tracked unfinished tests.
+\textbf{Would better memory help over a whole game?}
+A reminder sometimes helped on move 48. Could the agent solve more levels if it could look back at what it had learned throughout a game? I added four layers of memory to the harness. It recorded lessons from mistakes, kept notes on how objects responded to moves, carried rules across levels, and suggested what to try at the start of each level. A later version kept up to 16 rules, linked each rule to the moves that supported it, and reminded the model which ideas it still needed to test.
 
-I tested three configurations once per game across 25 public games. Under the same move limits, the baseline solved 125 of 183 levels and scored 46.20\%. The first layered harness solved 166 and scored 85.37\%. The 16-rule harness solved 181 and scored 94.01\% after I extended the limit in one game. Applying the earlier limit to the recorded moves gives 93.01\% (Section~\ref{sec:result-dec}).
+I tested all three versions on 25 public games, running each version once per game. The original harness solved 125 of 183 levels and scored 46.20\%. With the same move limits, the first version with four layers of memory solved 166 levels and scored 85.37\%. The 16-rule version solved 181 levels and scored 94.01\%. I allowed extra moves in one game for that run. Counting only the moves within the original limit gives a score of 93.01\% (Section~\ref{sec:result-dec}).
 
-\textbf{When an earlier rule applies.}
-Even when the model remembered a rule, it could miss a condition that mattered. For example, a sequence of clicks that moved a small piece to the left sent a larger piece to the right. I later built V5 to help the model compare such outcomes before acting. I checked which examples V5 would have shown during the 25 recorded games. I then used V5 to play selected games from the beginning (Section~\ref{sec:fresh}). All 25 games informed development, so performance on unseen games remains unknown.
+\textbf{When does a rule apply?}
+In one game, the same sequence of clicks sent a small piece to the left and a larger piece to the right. Remembering where the first piece went could mislead the model if it overlooked what had changed. I built V5 to help the model compare similar moves that led to different outcomes.
+
+I used recordings of all 25 games to check which examples V5 would have shown the model. I then had the agent play three of those games from scratch with V5 (Section~\ref{sec:fresh}). All 25 games helped shape the harness, so I do not yet know how well it will work on unfamiliar games.
