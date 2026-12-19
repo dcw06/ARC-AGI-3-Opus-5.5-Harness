@@ -86,8 +86,6 @@ I studied whether organizing evidence from earlier moves helped Claude Opus 5.5,
 The next version reminded the model what it had tried and what it still needed to test. It kept up to 16 rules the model inferred during play. The harness checked the proposed rule changes of the model against the saved game boards.
 
 I tested three configurations once per game on 25 public games. The starting system scored 46.20\%. The first version with layered memory scored 85.37\%. The 16-rule harness scored \textbf{94.01\%}, winning 23 games and solving 181 of 183 levels in 10,951 moves.
-
-The model sometimes assumed a move would always have the same effect. My latest harness, V5, helps it spot exceptions by comparing past attempts and highlighting brief changes on the board. I tested V5 only on games that shaped its design, so its performance on new games remains unknown.
 \end{abstract}
 \begin{center}\footnotesize
 \href{https://arcprize.org/scorecards/31de0c83-5db9-4ab9-8b3c-f098aaab1d69}{\textbf{December replay (94.01\%)}} \quad
