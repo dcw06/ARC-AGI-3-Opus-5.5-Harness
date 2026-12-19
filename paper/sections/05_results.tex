@@ -53,7 +53,7 @@ On level 5 the small piece stayed on the left pad when the model expected a jump
 \input{figures/sc25_jumps}
 
 \textbf{Reuse without a disputed rule in \texttt{cd82}.}
-The agent reused stamp positions across levels and checked the selected color against an earlier observation. V5 showed related rules on 29 decisions and retrieved no disputed claim or deferred observation. Both V3 and V5 reached the game score cap, despite using 104 and 91 actions respectively. Action counts distinguish these runs even when the score saturates.
+V5 reused stamp positions across levels. It showed earlier rules on 29 decisions and recalled no disputed claims or deferred observations. Both V3 and V5 scored 100\%, in 104 and 91 actions respectively.
 
-
-A third V5 trial on \texttt{tn36} was in progress at the time of this analysis. I exclude its partial trajectory from Table~\ref{tab:fresh}.
+\textbf{A slower sixth level and a faster finish in \texttt{tn36}.}
+V5 won without a reset in 208 actions, scoring 100\% locally. The earlier run took 349 actions and scored 88.19\%. V5 spent 64 actions on level 6, compared with 24 in the earlier run. It learned that ending a sequence on a checkered square let the player start the next sequence there. On level 7, it predicted and reached two such checkpoints on moves 25 and 52. The earlier agent reached them on moves 155 and 203. V5 finished in 60 moves, saving 160 on that level after spending 19 extra across the first six.

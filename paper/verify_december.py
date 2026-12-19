@@ -151,8 +151,6 @@ def selected(games):
     trials = {}
     build = None
     for short in ('sc25','cd82','tn36'):
-        if short == 'tn36' and not (DATA/'tn36.json').exists():
-            continue
         d, g = read(short+'.json'), games[short]
         assert d['game'] == g['game'] and d['action_cap'] == g['action_cap']
         assert d['model'] == 'claude-opus-5-5' and d['effort'] == 'high' and d['rule_limit'] == 16
@@ -173,6 +171,15 @@ def selected(games):
         trials[short] = d
         print(f"{short.upper()} V5  {v['levels_completed']} levels, {v['actions']} actions, {v['local_score']:.2f}% locally")
     assert trials['sc25']['updated_v5']['actions'] == 244 and trials['cd82']['updated_v5']['actions'] == 91
+    tn = trials['tn36']
+    latest, previous = tn['updated_v5'], tn['previous_v2']
+    assert latest['actions'] == 208 and latest['level_actions'] == [13,15,22,15,19,64,60]
+    assert latest['levels_completed'] == 7 and latest['resets'] == 0
+    assert [s['through_action'] for s in latest['verified_continuations']] == [87,150]
+    assert previous['actions'] == 349 and previous['level_actions'][-2:] == [24,220]
+    assert sum(latest['level_actions'][:6])-sum(previous['level_actions'][:6]) == 19
+    assert round(previous['local_score'], 2) == 88.19 and latest['local_score'] == 100
+    assert '208 actions' in (ROOT/'sections/05_results.tex').read_text()
     return trials
 
 
@@ -226,7 +233,7 @@ def exhibits(games, old, costs, trials):
         detail.append(r'\addlinespace[2pt]')
         fresh.append(' & '.join(line)+r'\\')
     fresh.extend([r'\bottomrule\end{tabular*}',
-        r'\caption{One run per available version on each selected game. Scores are percentages calculated locally. The 16-rule columns repeat the corresponding December records. The other columns use fresh play. Table~\ref{tab:dec-levels} gives per-level action counts.}\label{tab:fresh}',
+        r'\caption{One run per available version on each selected game. Scores are percentages calculated locally. The 16-rule columns repeat the corresponding December records. The other columns use fresh play. A dash means no V3 trial. Table~\ref{tab:dec-levels} gives per-level action counts.}\label{tab:fresh}',
         r'\end{table}'])
     detail.extend([r'\bottomrule\end{tabular*}',
         r'\caption{Actions per level, including resets. Human rows show the scoring references. An asterisk marks an unfinished level. A dash indicates an unreached or inapplicable entry.}\label{tab:dec-levels}',r'\end{table}'])

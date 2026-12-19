@@ -16,14 +16,15 @@ The 16-rule harness won 23 of 25 public games. The paper reports the 94.01% full
 rule fits the current board. It can show earlier counterexamples, compare outcomes of similar inputs
 and recall observations that did not fit in the 16 rule slots. Each game starts with a fresh history.
 
-Two fresh runs with Opus 5.5 at high effort reached the local score cap. Follow the links for level breakdowns and downloadable comparison replays.
+Three fresh runs with Opus 5.5 at high effort reached the local score cap. Follow the links for the results by level.
 
 | Game | Earlier 16-rule actions | V3 actions | V5 actions | V5 levels | V5 local score |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [SC25](reports/level_brief_v1/sc25_v5_20261218/README.md) | 263 | 350, capped on level 5 | 244 | 6/6 | 100.00 |
 | [CD82](reports/level_brief_v1/cd82_v5_20261219/README.md) | 147 | 104 | 91 | 6/6 | 100.00 |
+| [TN36](paper/data/december/tn36.json) | 349 | No trial | 208 | 7/7 | 100.00 |
 
-The [SC25 replay](reports/level_brief_v1/sc25_v5_20261218/replay.html) shows how the player used a distant shot and learned to match a jump to the piece size. In the [CD82 replay](reports/level_brief_v1/cd82_v5_20261219/replay.html), the player reused stamp positions across levels. Both games informed development. These two runs cannot establish generalization.
+The [SC25 replay](reports/level_brief_v1/sc25_v5_20261218/replay.html) shows how the player used a distant shot and learned to match a jump to the piece size. In the [CD82 replay](reports/level_brief_v1/cd82_v5_20261219/replay.html), the player reused stamp positions across levels. On TN36, V5 took 40 more actions on level 6 and 160 fewer on level 7 than the earlier 16-rule run. All three games informed development. These trials cannot establish performance on unseen games.
 
 The [offline evaluation](reports/level_brief_v1/evidence_v5_20261218/README.md) measures what information
 was available before recorded actions. It covers 10,921 decisions and 30 resets from the previous

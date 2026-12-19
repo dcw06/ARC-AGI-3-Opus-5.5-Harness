@@ -1,0 +1,144 @@
+{
+  "game": "tn36-ef4dde99",
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "rule_limit": 16,
+  "action_cap": 350,
+  "restored_actions": 0,
+  "scoring": "Local estimate using ARC level baselines. No new ARC scorecard submitted.",
+  "level_baseline_actions": [
+    32,
+    72,
+    26,
+    40,
+    30,
+    55,
+    62
+  ],
+  "updated_v5": {
+    "run": "evidence-v5-tn36-20261219T080508Z-c20261219T094008Z-c20261219T125007Z",
+    "actions": 208,
+    "level_actions": [
+      13,
+      15,
+      22,
+      15,
+      19,
+      64,
+      60
+    ],
+    "levels_completed": 7,
+    "resets": 0,
+    "final_state": "WIN",
+    "model_responses": 212,
+    "local_score": 100.0,
+    "level_scores": [
+      115.0,
+      115.0,
+      115.0,
+      115.0,
+      115.0,
+      73.8525390625,
+      106.7777777777778
+    ],
+    "offline_replay_actions_matched": 208,
+    "evidence": {
+      "decisions_with_frame_changes": 42,
+      "decisions_with_review": 5,
+      "proposed_notes": 25,
+      "conditions": 0,
+      "explanation": 11,
+      "comparison": 1,
+      "test_edits": 5,
+      "rule_cases": 0,
+      "decision_check": 47,
+      "visits": 1,
+      "compare_rules": 40,
+      "reported_difference": 0,
+      "unsaved_observation": 15
+    },
+    "stop_reason": "win",
+    "elapsed_seconds": 8148.257071041968,
+    "elapsed_seconds_last_segment": 2343.094577499898,
+    "verified_continuations": [
+      {
+        "run": "evidence-v5-tn36-20261219T080508Z",
+        "through_action": 87,
+        "elapsed_seconds": 2391.2670124999713,
+        "event_log_sha256": "9ad5f5b706406d69eaa2cf52532a11c579a6d4828239aafbb246724d779db8f4",
+        "actions_uncertain": 0,
+        "record_integrity_verified": true,
+        "next_request_matched": true
+      },
+      {
+        "run": "evidence-v5-tn36-20261219T080508Z-c20261219T094008Z",
+        "through_action": 150,
+        "elapsed_seconds": 3413.8954810420983,
+        "event_log_sha256": "452704fce8288a0a807af779888d509e1f2c234b7bdc7ebf862588bd0b471fca",
+        "actions_uncertain": 0,
+        "record_integrity_verified": true,
+        "next_request_matched": true
+      }
+    ],
+    "actions_uncertain": 0,
+    "model_requests": 212,
+    "record_integrity_verified": true,
+    "build_hashes_verified": true,
+    "event_log_sha256": "07180eb0b9b596bc54556aa629c78fe471a5cd6f6de09bedcb491fa618e94758"
+  },
+  "previous_v2": {
+    "run": "alternatives-tn36-20261217T104118Z",
+    "actions": 349,
+    "level_actions": [
+      30,
+      13,
+      10,
+      30,
+      22,
+      24,
+      220
+    ],
+    "levels_completed": 7,
+    "resets": 1,
+    "final_state": "WIN",
+    "model_responses": 349,
+    "local_score": 88.19188639643185,
+    "level_scores": [
+      113.77777777777777,
+      115.0,
+      115.0,
+      115.0,
+      115.0,
+      115.0,
+      7.942148760330578
+    ],
+    "offline_replay_actions_matched": 349
+  },
+  "score_change_vs_v2": 11.808113603568145,
+  "updated_build": {
+    "base": "04fad64b77874fb8b4be7400ce74eda937c7a2c0",
+    "files": {
+      "alternative_runs.py": "840d521ce469c09cdaf90a2b45563b26d0e57e15484668d1187da272ec7507d3",
+      "alternatives.py": "949d1b953c2b6b048757f33178fec5bbd463d0482402a1677a354fbaa1ee7c2b",
+      "decision_checks.py": "b4575fa5acd532d21847a6f6331739c5b046a343f42d15ba188b35013f3f2976",
+      "dry_run.py": "38c86c40b3c342d67c1e326b2af8f1b1f845456e8daa0099cad5eee5606e5aa5",
+      "evidence.py": "5fde15d2cf6f8847b4e7b1ff431f1a471751d6020286e7687710dac7fa8b4f38",
+      "experiments.py": "949ceecc7aa116e0fcb1df4a6c6dc4f41bb77863cade0e9e140e8b775930e69f",
+      "interactions.py": "c377f940ffb1c5186923c2cdb1ebf0ccaeb1787c40b4324b17af27cd9ab20006",
+      "learning.py": "2215f94fdd24b6a8e86c90fb423efb53b6e03ef817139b671873970df745ae14",
+      "replay_scorecard.py": "63dd0f87dd6efe81adb8c1d041a189fb4d484c26e4ca4d17865552956ddc530d",
+      "review.py": "9fa21542f2ea08cd69e73c7eea63cc19ff4460f9213d5bc1f3dc4045dc85c9fb",
+      "rule_cases.py": "2e668f2a08fbb787dfa38d7150c47d964da543879b6dcbacd1f0fb9cea5116db",
+      "rule_checks.py": "373cf1438a78e8cf27699e15f9eebaf098fcb7d7981bf9ecf1b5f33447138798",
+      "runs.py": "f6d3297aa17a77606bfa31e3c3a2241948ed91464979068d4df43809ac1050ae",
+      "token_usage.py": "1bdabc1a065d8f6b2cc18a1b1be540600943817334873114852b2e7457747153",
+      "whole_continue_longer.py": "0b152dbac62e98ebcda924b778503661046d29fdd4abd0880cf7b55041c4624c",
+      "whole_games.py": "fd25198037b9b5c1a07e4dd3da0b353fd3f9e4c1b03b2752cfdb0fb12cf9281c",
+      "whole_games_last.py": "54192d3386d9914e70cb6e83d64413bdfaade022f6dcd9819704277c9ab144bf",
+      "whole_games_official.py": "ae840c32ffb1fefb5c129c85158fb1a049bf2f72703facea533804320708477e",
+      "whole_games_rest.py": "2553fbbeaa82297fa5f7f2ba5afec776ac2f2385f608abdd4b2df3f48ad5e1a6",
+      "whole_results.py": "f2e63b4cf6cbbcf30d3a2d2813f580d500e6463146d9928260d4dfa460c29936",
+      "whole_verify.py": "e7cdb06ff7cfbf01c8d309864a82e54a336d3812efb3fbcd166a300077a92c65"
+    }
+  }
+}

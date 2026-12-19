@@ -56,6 +56,10 @@
       "source": "reports/level_brief_v1/cd82_v5_20261219/results.json",
       "source_sha256": "70c1f64b1d0937e0bff63f0ba61e69bb24f9ceebcc4a8a4e5b36eb6d49d4875e",
       "omitted_columns": []
+    },
+    "tn36.json": {
+      "file_sha256": "bc0efc7e70c1018af3ecbf41cda8f111d1fcfd4389af03bb359d2114ae6bc2ee",
+      "source": "Local TN36 V5 run, 19 December 2026. Account metadata omitted."
     }
   },
   "links_checked": "2026-12-19",

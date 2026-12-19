@@ -6,7 +6,7 @@ The December 16-rule harness scored **94.01%** on the 25 public ARC-AGI-3 games.
 
 The [December code and evidence archive](https://github.com/dcw06/ARC-AGI-3-Opus-5.5-Harness/tree/98a08f59b37060608dad4ac5ec3c99a81680446c) includes the 16-rule player and the V3, V4 and V5 extensions. V5 adds checks before the next decision. The offline study covers all 25 recorded games. Its 60 of 62 figure counts reviewed stall intervals containing a reminder. Across the union of those intervals, reminders occurred on 832 of 3,199 decisions.
 
-The fresh V5 tests used selected public development games. SC25 and CD82 each scored 100 locally, in 244 and 91 actions respectively. The paper reports these trials separately. TN36 was still running at this cutoff. There is no full-suite V5 score.
+The fresh V5 tests used selected public development games. SC25, CD82 and TN36 each scored 100 locally, in 244, 91 and 208 actions respectively. The TN36 trial finished after the pinned archive. Its verified measurements are included in `data/december/tn36.json`. There is no full-suite V5 score.
 
 ## Reproduce the paper
 
