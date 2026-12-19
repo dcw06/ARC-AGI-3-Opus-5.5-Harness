@@ -2,7 +2,7 @@
 \par\medskip\noindent\begin{minipage}{\linewidth}
 \setlength{\parskip}{3pt}
 \section{Introduction}\label{sec:introduction}
-On move 23 of a game called \texttt{bp35}, an agent controlled by Claude Opus 5.5 removed a green tile above its piece. The piece rose into a purple tile, ending the attempt. The model recorded that rising into this kind of tile was fatal. On move 48, it steered the piece beneath another purple tile and lost the same way (Figure~\ref{fig:bp35-example}) \citep{dai2026memoryfix}.
+On move 23 of a game called \texttt{bp35}, an agent controlled by Claude Opus 5.5 removed a green tile above the player. The player rose into a purple tile and died. The model recorded that rising into this kind of tile was fatal. On move 48, it moved the player beneath another purple tile and lost the same way (Figure~\ref{fig:bp35-example}) \citep{dai2026memoryfix}.
 
 Why did the agent repeat a mistake it could already explain? In ARC-AGI-3, an agent discovers each game's rules and goal by trying moves and observing how a grid of colored squares changes. Its score depends partly on how many moves it uses compared with human players. An agent that repeatedly rediscovers the same rule can solve a level and still earn a low score \citep{arc2026technical,arc2026scoring}.
 

@@ -1,12 +1,13 @@
 \begin{figure}[H]
 \centering
 \begin{tabular}{@{}c@{\hspace{4pt}}c@{\hspace{13pt}}c@{\hspace{4pt}}c@{}}
-\multicolumn{2}{@{}c}{\small\textbf{Move 23 \enspace\textcolor{accent}{\textbar}\enspace First loss}} &
-\multicolumn{2}{c@{}}{\small\textbf{Move 48 \enspace\textcolor{accent}{\textbar}\enspace Repeated loss}}\\[3pt]
+\multicolumn{2}{@{}c}{\small\textbf{Move 23 \enspace\textcolor{accent}{\textbar}\enspace A green tile disappears}} &
+\multicolumn{2}{c@{}}{\small\textbf{Move 48 \enspace\textcolor{accent}{\textbar}\enspace The player moves left}}\\[3pt]
 \board[0.235\linewidth]{baseline-forgetting-a.png} & \board[0.235\linewidth]{baseline-forgetting-b.png} &
 \board[0.235\linewidth]{baseline-forgetting-c.png} & \board[0.235\linewidth]{baseline-forgetting-d.png}\\[1pt]
-\small (a) Before the click & \small (b) The piece rises &
-\small (c) Before moving left & \small (d) The piece rises
+\small (a) Before the click & \small (b) The player hits a spike &
+\small (c) Before moving left & \small (d) The player hits a spike
 \end{tabular}
-\caption{\textbf{Two moves that ended the same way on level 2 of \texttt{bp35}.} In (a), the ring marks the tile the agent removed. In (c), the agent moved one step to the left. In both cases, the blue and yellow piece rose into a purple tile with a yellow--white--yellow underside. Panels (b) and (d) show frames 15 of 28 and 17 of 32. The model saw only the final frame of each move, encoded as text \citep{dai2026memoryfix}.}\label{fig:bp35-example}
+% The two replay panels show frame 15 of 28 on move 23 and frame 17 of 32 on move 48.
+\caption{\textbf{The same hazard ended both attempts on level 2 of \texttt{bp35}.} The small blue and yellow figure is the player. On move 23, removing the circled green tile let the player rise. On move 48, stepping left had the same effect. Both times, the player hit a purple spike and died. Panels (b) and (d) show the collisions in the replay. The model saw only the final board after each move \citep{dai2026memoryfix}.}\label{fig:bp35-example}
 \end{figure}
