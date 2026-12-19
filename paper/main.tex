@@ -79,11 +79,13 @@
 \maketitle
 \vspace{-1.2em}
 \begin{abstract}
-\noindent ARC-AGI-3 tests whether an artificial intelligence system can learn unfamiliar games without instructions. The player tries moves on a grid of colored squares and infers the goal and rules from what changes. The score reflects which levels it solves and how many moves it uses compared with human players.
+\noindent ARC-AGI-3 tests whether an artificial intelligence system can play games without instructions. The agent tries moves on a grid of colored squares and infers the rules and the goal. The score of the games reflects the levels it solves and the number of moves it uses compared to human players.
 
-I studied whether organizing evidence from earlier moves helped Claude Opus 5.5, a language model, solve more levels. I built a harness, software that selects what the model sees before each move. To discourage repeated mistakes, it preserved lessons from losses and ineffective moves. It tracked how objects responded and summarized what to try on each new level. A later version tracked unfinished experiments, stored up to 16 rules and checked proposed revisions against earlier observations.
+I studied whether organizing evidence from earlier moves helped Claude Opus 5.5, a language model, solve more levels. I built a harness, software that selects what the model sees before each move. To discourage repeated mistakes, the agent preserved lessons from losses and ineffective moves. It tracked how different objects responded and summarized what to try on each new level.
 
-I tested three configurations once per game across 25 public games. The starting system, which recorded recent moves and hypotheses, scored 46.20\%. The first version with layered memory scored 85.37\%. The 16-rule harness scored \textbf{94.01\%}, winning 23 games and solving 181 of 183 levels in 10,951 moves. I extended one game's move limit. Applying the earlier limit to the recording gives 93.01\% overall.
+The next version reminded the model what it had tried and what it still needed to test. It kept up to 16 rules the model inferred during play. To revise a rule backed by at least two observations, the model had to compare the same square on two different moves. The harness checked the square's color before and after each move to confirm the difference the model reported.
+
+I tested three configurations once per game across 25 public games. The starting system, which recorded recent moves and hypotheses, scored 46.20\%. The first version with layered memory scored 85.37\%. The 16-rule harness scored \textbf{94.01\%}, winning 23 games and solving 181 of 183 levels in 10,951 moves. Applying the earlier limit to the recording gives 93.01\% overall.
 
 The model still applied some rules too broadly. In one game, identical clicks sent pieces of different sizes to different destinations. V5, the newest version, highlights brief changes during a move, compares similar attempts and recalls exceptions and observations omitted from the rule list. V5 played only selected games. The games informed development, so performance on unseen games remains unknown.
 \end{abstract}
