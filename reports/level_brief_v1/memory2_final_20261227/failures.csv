@@ -1,0 +1,54 @@
+game,level,after_game_action,type,outcome,recorded_error
+SU15,4,47,citation,Retry,basis needs 1-4 different observed transition IDs before this action
+SU15,5,121,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+BP35,7,233,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+BP35,7,233,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+BP35,7,233,citation,Stopped,basis needs 1-4 different observed transition IDs before this action
+BP35,7,243,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+BP35,7,262,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+BP35,7,334,citation,Stopped,basis needs 1-4 different observed transition IDs before this action
+BP35,9,571,citation,Stopped,basis needs 1-4 different observed transition IDs before this action
+G50T,6,283,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+G50T,7,344,citation,Retry,basis needs 1-4 different observed transition IDs before this action
+WA30,9,1387,citation,Retry,basis needs 1-4 different observed transition IDs before this action
+SP80,5,136,citation,Retry,basis needs 1-4 different observed transition IDs before this action
+SP80,5,253,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+SP80,5,280,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+SP80,5,297,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+SP80,5,297,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+SP80,5,297,timeout,Stopped,Claude Code call exceeded its deadline; usage unknown
+SP80,5,322,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+SP80,5,327,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+SP80,6,357,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+LF52,7,619,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+LF52,7,619,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+LF52,7,619,timeout,Stopped,Claude Code call exceeded its deadline; usage unknown
+LF52,7,619,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+LF52,7,673,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+LF52,7,674,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+LF52,8,733,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+LF52,8,733,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+LF52,8,733,timeout,Stopped,Claude Code call exceeded its deadline; usage unknown
+KA59,6,242,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+KA59,6,291,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+LS20,6,300,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+R11L,5,47,citation,Retry,basis needs 1-4 different observed transition IDs before this action
+S5I5,7,215,citation,Retry,basis needs 1-4 different observed transition IDs before this action
+SK48,4,182,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+SK48,4,182,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+SK48,4,222,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+SK48,6,312,citation,Retry,basis needs 1-4 different observed transition IDs before this action
+SK48,6,318,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+SK48,8,436,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+SK48,8,438,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+SK48,8,453,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+SK48,8,453,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+SK48,8,455,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+SK48,8,458,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+SK48,8,458,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+SK48,8,458,timeout,Stopped,Claude Code call exceeded its deadline; usage unknown
+SK48,8,458,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+SK48,8,458,timeout,Retry,Claude Code call exceeded its deadline; usage unknown
+SK48,8,458,timeout,Stopped,Claude Code call exceeded its deadline; usage unknown
+SK48,8,462,ValueError,Retry,"challenge needs an existing target, observed tN and a short difference"
+TR87,3,53,citation,Retry,basis needs 1-4 different observed transition IDs before this action

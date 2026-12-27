@@ -1,0 +1,18 @@
+{
+  "research/action_waste_v1/level_runs.py": "ac3d0747235873b701dade14eb6d0202f56d85b6d9d8986be20fce0fc137a96a",
+  "research/action_waste_v1/local_game.py": "441c201f3db1004edea132a916a6679d9f8b7d4e392fe090554b8bd7728a7c5a",
+  "research/claude_arc_v1/config.py": "95a328c2339f0875fa31f7fc9ce9976d86e5b566259bdd21ace56158f047a84b",
+  "research/claude_arc_v1/policy.py": "cf5dcee2b0581267c7b3fd55779bbecda6bd6f9e6d421715f3ff4cffd80b6644",
+  "research/claude_arc_v1/run.py": "496997d5d71f6d960cc5a95bef57e47095b13e9d64aaed9c5f6a89e6a2a4e92c",
+  "research/claude_arc_v1/things.py": "dd259f05072b8bd9907420300ec74c1003f90785bac5ad629cb2cc3542b62fac",
+  "research/level_brief_v1/alternative_runs.py": "d161a67f2b1a3334148c3d9673a58070191b9741a430e16f6ed1e7037494543f",
+  "research/level_brief_v1/alternatives.py": "fbfb5b9a3e2452f14efc51a6b1c8ae7769170d70b5366479f92ab3a280741cb2",
+  "research/level_brief_v1/experiments.py": "2c7135aa4a4ed2c2d8cff522f457f62690024ae1a98dd7ee84970fab34263bfb",
+  "research/level_brief_v1/interactions.py": "c377f940ffb1c5186923c2cdb1ebf0ccaeb1787c40b4324b17af27cd9ab20006",
+  "research/level_brief_v1/learning.py": "60a673ac09d39f17de96fd61885ce8370cd940544d169c3e35dc5d368c5fc791",
+  "research/level_brief_v1/review.py": "cb38b056e13dd85d3a410c41ee3ca25636cc313170cb499dafc3ef4949506970",
+  "research/level_brief_v1/rule_checks.py": "a932883e9b1dabb3469b3dd902696b26a590cb96eff1070e4d2651fd0c1fa224",
+  "research/level_brief_v1/runs.py": "f6d3297aa17a77606bfa31e3c3a2241948ed91464979068d4df43809ac1050ae",
+  "research/level_brief_v1/v3_memory.py": "6f0db4a5292a1580b4108408a326bb87f43d7d4f612e797af703c745fb12bed7",
+  "research/level_brief_v1/whole_games.py": "fd25198037b9b5c1a07e4dd3da0b353fd3f9e4c1b03b2752cfdb0fb12cf9281c"
+}

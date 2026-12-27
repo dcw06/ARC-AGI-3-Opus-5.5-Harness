@@ -4,6 +4,12 @@ This harness plays the 25 public [ARC-AGI-3](https://arcprize.org) games with Cl
 The model chooses actions from board observations and the evidence it collects during play.
 Its memory carries across levels and resets within a game. Each new game starts with empty memory.
 
+## V3 Memory.2 · December 27, 2026
+
+[**95.66% ARC scorecard**](https://arcprize.org/scorecards/69c5e2f3-903f-45d3-bcc9-250a9c99bb9a) · [Run Memory.2](research/level_brief_v1/memory2/) · [Results and failure analysis](reports/level_brief_v1/memory2_final_20261227/) · [Token usage](reports/level_brief_v1/memory2_final_20261227/usage.csv)
+
+Memory.2 won 23 of 25 public games and cleared 181 of 183 levels using Opus 5.5 at high effort. All 10,136 actions matched in ARC replay. The snapshot includes SU15 through action 450 and BP35 through action 673. With the original 400 and 700 action limits, the local score is 94.51%. The snapshot used 235.60 million reported tokens, 8.15% fewer than the 46.20% November baseline. This is a development-set result.
+
 ## Research paper · December 19, 2026
 
 [Read the revised paper](paper/Dai_Layered_Memory_for_ARC-AGI-3_Agents.pdf) · [Source, data and offline checks](paper/) · [94.01% ARC replay](https://arcprize.org/scorecards/31de0c83-5db9-4ab9-8b3c-f098aaab1d69)
