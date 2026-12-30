@@ -1,0 +1,28 @@
+--- a/research/level_brief_v1/alternative_runs.py
++++ b/research/level_brief_v1/alternative_runs.py
+@@ -252,7 +252,7 @@
+     if last and last > len(row['level_actions']):
+         raise ValueError('Requested final level is outside this game')
+     cfg = replace(W.settings(game, cap), stop_after_levels=last or 0)
+-    arm = 'control' if args.control else 'v3-memory-4'
++    arm = 'control' if args.control else 'v3-memory-8c'
+     span = str(args.level) if last == args.level else f'{args.level}-{last}'
+     suffix = f'-L{span}-opening' if args.from_opening else ''
+     name = f'{arm}-{game.split("-")[0]}{suffix}-{time.strftime("%Y%m%dT%H%M%SZ", time.gmtime())}'
+--- a/research/level_brief_v1/learning.py
++++ b/research/level_brief_v1/learning.py
+@@ -20,6 +20,7 @@
+     'If new evidence challenges a stored claim, use challenge and qualify any affected notes. '
+     'A review marker means the advice remains disputed. review_index lists the observations to compare.'
+ )
++RECONSIDER = 'Check whether past negative conclusions apply under the current conditions.'
+ REVIEW = (
+     'Entries marked review may conflict. Shared timing or observations suggest a comparison only. '
+     'Compare the earlier outcome with the later one, including motion, orientation and neighbors. '
+@@ -106,5 +107,6 @@
+             self.rule_manager.prompt(body, observation.levels_completed+1)
+         if 'review' in body['evidence']:
+             instructions.append(REVIEW)
++        instructions.append(RECONSIDER)
+         message['content'] = json.dumps(body, separators=(',', ':'), allow_nan=False)
+         return request

@@ -1,0 +1,21 @@
+{
+  "A": {
+    "research/level_brief_v1/alternative_runs.py": "89879c5cea3aec2ffc0bea658a15c74945c270f2626de9df27c4574e4eb2d815",
+    "research/level_brief_v1/learning.py": "f9870732cf512fddf8a263ef3410d0b83fb25be6d03d54956e1e7c2ce51937ab",
+    "research/level_brief_v1/v3_retry.py": "262152c6063f5deaa1f29a6d9f290c2edbe343aaeadb0fe184e90f02c3d9988b",
+    "research/level_brief_v1/v3_route.py": "a1a25e2a1efed5e37c43e8dcbfd7622aa3f01a93e49c1fa4d28f35fbadb66f41"
+  },
+  "B": {
+    "research/level_brief_v1/alternative_runs.py": "af73c80f2fce0ba742a6acd212ddb021fe3fb9a76bf0376eba53071604ef5085",
+    "research/level_brief_v1/learning.py": "3de8d1a3e8b720d597ba801eae01774440ef14d7f12c25d7fac414d695645719"
+  },
+  "C": {
+    "research/level_brief_v1/alternative_runs.py": "842b982c73b6e70760d2c5b30535bf9c7f5d247216304feecae2a64579d99a01",
+    "research/level_brief_v1/learning.py": "8f5d16937094f18a98e6c143b38ad6d0d1e6cebe505480805bb2d0e116b39147"
+  },
+  "D": {
+    "research/level_brief_v1/alternative_runs.py": "43b7b91882972b91d14f0c844e41df36138e7ea754b9d7c32eb885a22611e8b6",
+    "research/level_brief_v1/learning.py": "431a7149990c68de443504e76b8c8147c1d36c1499588d17896dda9473a0c182",
+    "research/level_brief_v1/v3_question.py": "f12d16b3c0f5e7e0044b295a9b124ca0b106609cc28a880b75edba7f9a3f6dbb"
+  }
+}

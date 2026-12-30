@@ -4,6 +4,12 @@ This harness plays the 25 public [ARC-AGI-3](https://arcprize.org) games with Cl
 The model chooses actions from board observations and the evidence it collects during play.
 Its memory carries across levels and resets within a game. Each new game starts with empty memory.
 
+## Memory.8 · Four experimental players
+
+[Build and check A, B, C and D](research/level_brief_v1/memory8/README.md) with Python 3.12 and Git. A is the unchanged Memory.4 control with short routes and retry plans. B adds a general evidence reminder, C asks whether earlier negative conclusions still apply, and D can retain one unresolved question across route changes. Each player builds separately. Run `python -B research/level_brief_v1/memory8/check.py` for offline checks without game files or a model.
+
+These are experimental builds. The published scores below belong to earlier players.
+
 ## V3 Memory.2 · December 27, 2026
 
 [**95.66% ARC scorecard**](https://arcprize.org/scorecards/69c5e2f3-903f-45d3-bcc9-250a9c99bb9a) · [Run Memory.2](research/level_brief_v1/memory2/) · [Results and failure analysis](reports/level_brief_v1/memory2_final_20261227/) · [Token usage](reports/level_brief_v1/memory2_final_20261227/usage.csv)
