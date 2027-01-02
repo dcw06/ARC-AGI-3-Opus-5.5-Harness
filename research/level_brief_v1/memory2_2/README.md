@@ -2,7 +2,7 @@
 
 Does the player do better when it can still see its own earlier reasoning? In [Memory.2](../memory2/) every move is a separate call. The model sees the board, recent moves and its written notes, but its earlier thinking is gone. Memory.2.2 adds a switch, `--keep-reasoning`, that plays each level as one conversation. Notes, lessons, rules and action limits are those of Memory.2.
 
-**Result, January 2, 2027.** In one run of the 25 public games with the switch on, it took 11% fewer moves per level than Memory.2 (range 2.8% to 18.5%) and scored 98.10% against 94.51% in local scoring. It did worse on three games and has no official ARC scorecard. [Full results and limits](../../../reports/level_brief_v1/memory2_2_final_20270102/README.md). The switch is off by default. Turn it on to reproduce this result.
+**Result, January 2, 2027.** In one run of the 25 public games with the switch on, it took 11% fewer moves per level than Memory.2 (range 2.8% to 18.5%) and scored 98.10% on the [official ARC scorecard](https://arcprize.org/scorecards/07aad902-4790-486c-bdb2-a117b81e0dba), against 94.51% for Memory.2 at the same move limits. It did worse on three games, and it did not take detectably fewer moves than V5, an earlier player with a fresh call for every move. [Full results and limits](../../../reports/level_brief_v1/memory2_2_final_20270102/README.md). The switch is off by default. Turn it on to reproduce this result.
 
 ## What changes
 

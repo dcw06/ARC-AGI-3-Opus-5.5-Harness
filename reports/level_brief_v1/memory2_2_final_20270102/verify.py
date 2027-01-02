@@ -41,6 +41,9 @@ def check(run_games):
     levels = {(r['game'], int(r['level'])): r for r in table(HERE / 'levels.csv')}
     assert records.keys() == earlier.keys() == scores.keys() == usage.keys() and len(records) == 25
     assert len(levels) == 183
+    card = json.loads((HERE / 'scorecard.json').read_bytes())
+    official = {e['id']: e for e in card['environments']}
+    assert card['competition_mode'] and official.keys() == records.keys()
     pairs, changed = {}, 0
     for game, record in records.items():
         row, limit = scores[game], int(scores[game]['move_limit'])
@@ -56,6 +59,10 @@ def check(run_games):
             assert sum(used) == int(row[side + 'moves']) <= limit, game
             assert [int(r[side + 'moves']) for r in rows] == used, game
             assert all(isclose(a, float(r[side + 'level_score'])) for a, r in zip(per_level, rows, strict=True)), game
+            if not side:
+                env, (run,) = official[game], official[game]['runs']
+                assert run['level_actions'] == used and run['level_baseline_actions'] == human, game
+                assert env['levels_completed'] == done and isclose(env['score'], total), game
             cleared[side] = used[:done]
         pairs[game] = list(zip(cleared[''], cleared['memory2_']))
         tokens = usage[game]
@@ -70,6 +77,10 @@ def check(run_games):
     print(f"Verified 25 games: score {mean(float(r['score']) for r in scores.values()):.2f} against "
           f"{mean(float(r['memory2_score']) for r in scores.values()):.2f}, levels 181 against 179 of 183, "
           'moves 7,701 against 10,113')
+    assert card['total_actions'] == 7701 and card['total_levels_completed'] == 181
+    assert card['total_environments_completed'] == 24
+    assert isclose(card['score'], mean(float(r['score']) for r in scores.values()))
+    print(f"ARC scorecard {card['card_id']}: {card['score']:.4f}%, equal in every game")
     gaps = [float(r['score']) - float(r['memory2_score']) for r in scores.values()]
     gap, error = mean(gaps), stdev(gaps) / sqrt(len(gaps))
     print(f'Score gap {gap:.2f} points ({gap - 2 * error:.1f} to {gap + 2 * error:.1f})')
@@ -78,6 +89,13 @@ def check(run_games):
                         ('Memory.2 at 100', full)):
         (centre, low, high), n = ratio([pairs[g] for g in games])
         print(f'{name} ({len(games)}): moves per level {centre} times Memory.2 ({low} to {high}) on {n} levels')
+    v5 = {}
+    for r in table(HERE / 'v5_levels.csv'):
+        if r['cleared'] == 'True':
+            v5.setdefault(r['game'], []).append(int(r['moves']))
+    mine = {g: [int(r['moves']) for (name, _), r in levels.items() if name == g and r['cleared'] == 'True'] for g in v5}
+    (centre, low, high), n = ratio([list(zip(mine[g], v5[g])) for g in v5])
+    print(f'Against V5 ({len(v5)}): moves per level {centre} times V5 ({low} to {high}) on {n} levels')
     old = [r for r in table(MEMORY2 / 'usage.csv') if r['scope'] == 'original_caps' and r['game'] != 'TOTAL']
     assert len(old) == 25
     cost = sum(int(r['total_input']) * 4 + int(r['output_tokens']) * 20 for r in old) / 1e6
