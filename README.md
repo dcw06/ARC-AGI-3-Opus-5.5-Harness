@@ -4,6 +4,10 @@ This harness plays the 25 public [ARC-AGI-3](https://arcprize.org) games with Cl
 The model chooses actions from board observations and the evidence it collects during play.
 Its memory carries across levels and resets within a game. Each new game starts with empty memory.
 
+## Memory.2.2 · One conversation per level
+
+[Build and check Memory.2.2](research/level_brief_v1/memory2_2/README.md) with Python 3.12 and Git. It is Memory.2 with longer reply limits after a timeout and an optional switch, `--keep-reasoning`, that keeps the model's own reasoning in view within a level. The switch is off by default. A comparison with Memory.2 on the 25 public games is still running, so no score is claimed yet. Run `python -B research/level_brief_v1/memory2_2/check.py` for offline checks without game files or a model.
+
 ## Memory.8 · Four experimental players
 
 [Build and check A, B, C and D](research/level_brief_v1/memory8/README.md) with Python 3.12 and Git. A is the unchanged Memory.4 control with short routes and retry plans. B adds a general evidence reminder, C asks whether earlier negative conclusions still apply, and D can retain one unresolved question across route changes. Each player builds separately. Run `python -B research/level_brief_v1/memory8/check.py` for offline checks without game files or a model.

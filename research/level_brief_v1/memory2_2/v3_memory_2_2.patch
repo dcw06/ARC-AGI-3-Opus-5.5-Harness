@@ -1,0 +1,58 @@
+--- a/research/level_brief_v1/alternative_runs.py
++++ b/research/level_brief_v1/alternative_runs.py
+@@ -27,7 +27,7 @@
+ 
+ from research.claude_arc_v1 import audit, policy, run
+ from research.level_brief_v1 import (alternatives, experiments, interactions, learning, review,
+-                                     v3_reply_limit, whole_games as W)
++                                     v3_conversation, v3_reply_limit, whole_games as W)
+ 
+ 
+ def card(number):
+@@ -252,21 +252,24 @@
+     last = getattr(args, 'through_level', None) or args.level
+     if last and last > len(row['level_actions']):
+         raise ValueError('Requested final level is outside this game')
+-    cfg = replace(W.settings(game, cap), stop_after_levels=last or 0)
+-    arm = 'control' if args.control else 'v3-memory-2.1'
++    keep = getattr(args, 'keep_reasoning', False)
++    cfg = replace(W.settings(game, cap), stop_after_levels=last or 0,
++                  **(dict(max_input_tokens=v3_conversation.MOST) if keep else {}))
++    arm = 'control' if args.control else 'v3-memory-2.2-reasoning' if keep else 'v3-memory-2.2'
+     span = str(args.level) if last == args.level else f'{args.level}-{last}'
+     suffix = f'-L{span}-opening' if args.from_opening else ''
+     name = f'{arm}-{game.split("-")[0]}{suffix}-{time.strftime("%Y%m%dT%H%M%SZ", time.gmtime())}'
+     folder = W.L.RUNS / name
+     budget = W.Budget(cfg)
+     with nullcontext() if args.control else variant(budget, start):
+-        model = (W.ClaudeCodeBackend if args.control else v3_reply_limit.Backend)(cfg, budget)
++        model = (W.ClaudeCodeBackend if args.control else
++                 (v3_conversation if keep else v3_reply_limit).Backend)(cfg, budget)
+         backend = Trial(cfg, row, folder, cue, args.control, model)
+         evidence = run.Evidence(folder)
+         files = (Path(__file__), Path(alternatives.__file__), Path(interactions.__file__),
+                  Path(experiments.__file__), Path(learning.__file__), Path(review.__file__),
+                  Path(learning.rule_checks.__file__), Path(learning.v3_memory.__file__),
+-                 Path(v3_reply_limit.__file__))
++                 Path(v3_reply_limit.__file__), Path(v3_conversation.__file__))
+         hashes = {**W.code_hashes(), **{str(p.relative_to(W.ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
+                                       for p in files}}
+         evidence.write('source_bindings', arm=arm, restored=start, source=row['source'] if start else None,
+@@ -296,6 +299,8 @@
+     p.add_argument('--actions', type=int)
+     p.add_argument('--from-opening', action='store_true',
+                    help='Restore only prior levels. Count --actions from the first move on --level.')
++    p.add_argument('--keep-reasoning', action='store_true',
++                   help='One conversation with the model per level. Without it the player is Memory.2.1.')
+     p.add_argument('--send', action='store_true', required=True)
+     args = parser.parse_args()
+     if args.command == 'check':
+@@ -303,6 +308,8 @@
+     else:
+         if any(v is not None and v < 1 for v in (args.actions, args.level)):
+             parser.error('Level and actions must be positive')
++        if args.control and args.keep_reasoning:
++            parser.error('--control is the unmodified policy and takes no switches')
+         if args.from_opening and not (args.level and args.actions):
+             parser.error('--from-opening requires --level and --actions')
+         if args.through_level is not None and (not args.from_opening or args.through_level < args.level):

@@ -1,0 +1,44 @@
+--- a/research/level_brief_v1/alternative_runs.py
++++ b/research/level_brief_v1/alternative_runs.py
+@@ -26,7 +26,8 @@
+ import numpy as np
+ 
+ from research.claude_arc_v1 import audit, policy, run
+-from research.level_brief_v1 import alternatives, experiments, interactions, learning, review, whole_games as W
++from research.level_brief_v1 import (alternatives, experiments, interactions, learning, review,
++                                     v3_reply_limit, whole_games as W)
+ 
+ 
+ def card(number):
+@@ -252,25 +253,27 @@
+     if last and last > len(row['level_actions']):
+         raise ValueError('Requested final level is outside this game')
+     cfg = replace(W.settings(game, cap), stop_after_levels=last or 0)
+-    arm = 'control' if args.control else 'v3-memory-2'
++    arm = 'control' if args.control else 'v3-memory-2.1'
+     span = str(args.level) if last == args.level else f'{args.level}-{last}'
+     suffix = f'-L{span}-opening' if args.from_opening else ''
+     name = f'{arm}-{game.split("-")[0]}{suffix}-{time.strftime("%Y%m%dT%H%M%SZ", time.gmtime())}'
+     folder = W.L.RUNS / name
+     budget = W.Budget(cfg)
+     with nullcontext() if args.control else variant(budget, start):
+-        model = W.ClaudeCodeBackend(cfg, budget)
++        model = (W.ClaudeCodeBackend if args.control else v3_reply_limit.Backend)(cfg, budget)
+         backend = Trial(cfg, row, folder, cue, args.control, model)
+         evidence = run.Evidence(folder)
+         files = (Path(__file__), Path(alternatives.__file__), Path(interactions.__file__),
+                  Path(experiments.__file__), Path(learning.__file__), Path(review.__file__),
+-                 Path(learning.rule_checks.__file__), Path(learning.v3_memory.__file__))
++                 Path(learning.rule_checks.__file__), Path(learning.v3_memory.__file__),
++                 Path(v3_reply_limit.__file__))
+         hashes = {**W.code_hashes(), **{str(p.relative_to(W.ROOT)): hashlib.sha256(p.read_bytes()).hexdigest()
+                                       for p in files}}
+         evidence.write('source_bindings', arm=arm, restored=start, source=row['source'] if start else None,
+                        card=args.card, level=args.level, through_level=last,
+                        from_opening=args.from_opening, action_allowance=cap-start,
+-                       code_sha256=hashes)
++                       code_sha256=hashes,
++                       reply_limits_seconds=list(getattr(model, 'limits', (cfg.request_timeout_seconds,))))
+         print(json.dumps(dict(run=name, restored=start, action_allowance=cap-start)), flush=True)
+         result = run.evaluate(cfg, backend, W.L.LocalGame(game), evidence)
+     audit.audit(folder)
