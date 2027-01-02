@@ -6,7 +6,11 @@ Its memory carries across levels and resets within a game. Each new game starts 
 
 ## Memory.2.2 · One conversation per level
 
-[Build and check Memory.2.2](research/level_brief_v1/memory2_2/README.md) with Python 3.12 and Git. It is Memory.2 with longer reply limits after a timeout and an optional switch, `--keep-reasoning`, that keeps the model's own reasoning in view within a level. The switch is off by default. A comparison with Memory.2 on the 25 public games is still running, so no score is claimed yet. Run `python -B research/level_brief_v1/memory2_2/check.py` for offline checks without game files or a model.
+**98.10% in local scoring** · [Results and limits](reports/level_brief_v1/memory2_2_final_20270102/) · [Build and run](research/level_brief_v1/memory2_2/README.md) · [Tokens and cost](reports/level_brief_v1/memory2_2_final_20270102/usage.csv)
+
+With its reasoning kept, Memory.2.2 won 24 of 25 public games and cleared 181 of 183 levels in 7,701 moves, using Opus 5.5 at high effort. Memory.2 scored 94.51% at the same move limits, in 10,113 moves. Memory.2.2 took 11% fewer moves per level (range 2.8% to 18.5%) and cost 36% less at list prices. This is one run on the development games, without an official ARC scorecard. The score gap alone could be chance, so the comparison rests on moves per level. The best official scorecard is Memory.2's 95.66%, below.
+
+[Build and check Memory.2.2](research/level_brief_v1/memory2_2/README.md) with Python 3.12 and Git. It is Memory.2 with longer reply limits after a timeout and an optional switch, `--keep-reasoning`, that keeps the model's own reasoning in view within a level. The switch is off by default. Run `python -B research/level_brief_v1/memory2_2/check.py` for offline checks without game files or a model.
 
 ## Memory.8 · Four experimental players
 

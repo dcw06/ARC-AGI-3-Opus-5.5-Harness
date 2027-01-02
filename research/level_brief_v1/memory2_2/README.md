@@ -2,7 +2,7 @@
 
 Does the player do better when it can still see its own earlier reasoning? In [Memory.2](../memory2/) every move is a separate call. The model sees the board, recent moves and its written notes, but its earlier thinking is gone. Memory.2.2 adds a switch, `--keep-reasoning`, that plays each level as one conversation. Notes, lessons, rules and action limits are those of Memory.2.
 
-**Status, January 2, 2027.** Experimental. The switch is off by default. A comparison with Memory.2 on the 25 public games is still running, so no score is claimed here. The scores published in this repository belong to earlier players.
+**Result, January 2, 2027.** In one run of the 25 public games with the switch on, it took 11% fewer moves per level than Memory.2 (range 2.8% to 18.5%) and scored 98.10% against 94.51% in local scoring. It did worse on three games and has no official ARC scorecard. [Full results and limits](../../../reports/level_brief_v1/memory2_2_final_20270102/README.md). The switch is off by default. Turn it on to reproduce this result.
 
 ## What changes
 
@@ -42,7 +42,7 @@ The [check](check.py) plays a made-up game through the real runner with a stand-
 - new conversations start only in the four cases above, and
 - the reply limits rise only after lost replies.
 
-The [builder](prepare.py) starts from the verified Memory.2 sources, applies the [reply-limit](v3_memory_2_1.patch) and [conversation](v3_memory_2_2.patch) patches, checks the [source hashes](source_hashes.json) and prints a new directory under `.cache/alternatives/`. The hashes match the player used in the running comparison.
+The [builder](prepare.py) starts from the verified Memory.2 sources, applies the [reply-limit](v3_memory_2_1.patch) and [conversation](v3_memory_2_2.patch) patches, checks the [source hashes](source_hashes.json) and prints a new directory under `.cache/alternatives/`. The hashes match the player used in all 25 runs.
 
 ## Fresh play
 
@@ -52,4 +52,4 @@ Install and sign in to the Claude CLI and add the public game files as described
 (cd "$TREE" && "$PY" -B -m research.level_brief_v1.alternative_runs play sc25 --keep-reasoning --send)
 ```
 
-Fresh play uses Opus 5.5 at high effort. The running comparison uses Claude Code 2.1.318. Each run writes `$TREE/.cache/claude_arc_runs/<run>/events.jsonl`, which holds the full request for every move, the text really sent, the conversation id and its size. With the switch on, the Claude CLI also saves each conversation under `~/.claude/projects`. In these logs `notional_cost_usd` is a running total for each conversation, so add up the last value of each one.
+Fresh play uses Opus 5.5 at high effort. The 25 published runs used Claude Code 2.1.318. Each run writes `$TREE/.cache/claude_arc_runs/<run>/events.jsonl`, which holds the full request for every move, the text really sent, the conversation id and its size. With the switch on, the Claude CLI also saves each conversation under `~/.claude/projects`. In these logs `notional_cost_usd` is a running total for each conversation, so add up the last value of each one.
