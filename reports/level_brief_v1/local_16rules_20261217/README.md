@@ -2,7 +2,7 @@
 
 The 16-rule harness scored **94.01%** across 25 public ARC-AGI-3 games on December 17–18, 2026. It completed 181 of 183 levels, solved 23 games and scored 100% on 15 games. It used 10,951 actions out of a combined allowance of 17,675.
 
-The [ARC scorecard](https://arcprize.org/scorecards/31de0c83-5db9-4ab9-8b3c-f098aaab1d69) tracks the replay of these recorded actions on ARC's servers. The scores below were calculated locally.
+The [ARC scorecard](https://arcprize.org/scorecards/31de0c83-5db9-4ab9-8b3c-f098aaab1d69) tracks the replay of these recorded actions on ARC's servers. The scores below were calculated locally. The [recorded actions and observation hashes](../data/recorded_actions_16rules_20261218.json) are included.
 
 These scores come from local play with Claude Opus 5.5 at high effort. Each game started at level 1. The table lists the action budget for each game. The counts include each action once, including resets and moves from saved histories. Only BP35 level 9 and LS20 level 7 remained unsolved.
 
